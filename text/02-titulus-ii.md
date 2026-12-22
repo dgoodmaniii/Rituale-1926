@@ -1073,4 +1073,702 @@ Accipe lámpadem ardéntem, et irreprehensíbilis custódi Baptísmum tuum: serv
 
 * * *
 
-[[50]{.num #t2-c4-n50} Postea Sacerdos dicit *(in plurali pro pluribus)*:]{.rubric} N. Vade (Ite) in pace, et Dóminus sit tecum (vobíscum). ℟. Amen.
+[[50]{.num #t2-c4-n50} Postea Sacerdos dicit *(in plurali pro pluribus)*:]{.rubric} N. Vade (Ite) in pace, et Dóminus sit tecum (vobíscum). ℟. Amen. \
+<!-- pdf 49 (rit-01.pdf p. 49) = p. 41 -->[]{#pg-41}[51 Ritus superius descriptus servandus est etiam a Diacono Baptismum sollemnem ministrante, qui tamen sale et aqua utetur a Sacerdote ad hunc usum rite prius benedictis.]{.rubric}
+
+[[52]{.num #t2-c4-n52} Si adsit Episcopus, qui id legitime præstare possit, ab eo Neophyti Sacramento Confirmationis initiantur.]{.rubric}
+
+[Deinde si hora sit congruens, celebratur Missa, cui Neophyti intersunt, et sanctissimam Eucharistiam devote suscipiunt.]{.rubric}
+
+[[53]{.num #t2-c4-n53} Si vero ob baptizandorum multitudinem, ut quandoque contingit, in singulorum Baptismo præscripti ritus ad Baptismi essentiam non pertinentes adhiberi non possint, tunc vel pluribus simul adhibeantur, vel urgente necessitate omittantur.]{.rubric}
+
+::: heading
+[CAPUT 5]{.caput #t2-c5}
+
+[ORDO SUPPLENDI OMISSA SUPER INFANTEM BAPTIZATUM]{.title}
+:::
+
+[[C]{.lettrine}um, urgente mortis periculo, vel alia cogente necessitate, parvulus, sacris precibus ac cæremoniis prætermissis, fuerit baptizatus, ubi convaluerit, vel cessaverit periculum, et ad ecclesiam delatus fuerit, omissa omnia suppleantur.]{.rubric}
+
+[[2]{.num #t2-c5-n2} Sacerdos itaque, lotis manibus, superpelliceo et stola violacea indutus, accedat: Clericum unum, seu plures, si potest, secum adhibeat, superpelliceo pariter indutos, qui sibi ministrent.]{.rubric}
+
+[[3]{.num #t2-c5-n3} Ita paratus accedat ad limen ecclesiæ, extra quam exspectant, qui infantem *(vel infantes)* detulerunt. Tum illum proprio nomine eidem imposito appellat, et dicit *(si plures sint, singulariter singulis)*:]{.rubric}
+
+[4]{.num #t2-c5-n4} N. Quid petis ab Ecclésia Dei?
+
+[Patrinus respondet:]{.rubric} Fidem.
+
+[Sacerdos:]{.rubric} Fides, quid tibi præstat?
+
+[Patrinus respondet:]{.rubric} Vitam ætérnam.
+
+[[5]{.num #t2-c5-n5} Sacerdos *(etiam singulariter singulis)*:]{.rubric} Si ígitur vis ad vitam íngredi, serva mandáta. Díliges Dóminum Deum tuum ex toto corde tuo, et ex tota ánima tua, et ex tota mente tua, et próximum tuum sicut te ipsum.
+
+[[6]{.num #t2-c5-n6} Deinde ter exsufflat leniter in faciem infantis, et dicit semel *(singulariter singulis)*:]{.rubric}
+
+Exi ab eo (ea), immúnde spíritus, et da locum Spirítui Sancto Paráclito.
+
+<!-- pdf 50 (rit-01.pdf p. 50) = p. 42 -->[]{#pg-42}[[7]{.num #t2-c5-n7} Postea pollice facit signum crucis in fronte, et in pectore infantis dicens *(singulariter singulis)*:]{.rubric}
+
+Accipe signum Crucis tam in fron ✠ te, quam in cor ✠ de, sume fidem cæléstium præceptórum, et talis esto móribus, ut templum Dei jam esse possis.
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[P]{.lettrine}reces nostras, quǽsumus, Dómine, cleménter exáudi, et hunc Eléctum tuum N. (hanc Eléctam tuam N.) Crucis Domínicæ impressióne signátum (-am) perpétua virtúte custódi: ut, magnitúdinis glóriæ tuæ rudiménta servans, per custódiam mandatórum tuórum ad regeneratiónis glóriam perveníre mereátur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[[8]{.num #t2-c5-n8} Deinde imponit manum super caput infantis *(singulorum infantium)*, et postea manum extensam tenens dicit:]{.rubric}
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens sempitérne Deus, Pater Dómini nostri Jesu Christi, respícere dignáre super hunc fámulum tuum N., quem (hanc fámulam tuam N., quam) dudum ad rudiménta fídei vocáre dignátus es: omnem cæcitátem cordis ab eo (ea) expélle: disrúmpe omnes láqueos sátanæ, quibus fúerat colligátus (-a): áperi ei, Dómine, jánuam pietátis tuæ, ut, signo sapiéntiæ tuæ imbútus (-a), ómnium cupiditátum fœtóribus cáreat, et ad suávem odórem præceptórum tuórum lætus (-a) tibi in Ecclésia tua desérviat, et profíciat de die in diem, ut idóneus (-a) sit frui grátia Baptísmi tui, quem suscépit, salis percépta medicína. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[[9]{.num #t2-c5-n9} Deinde Sacerdos benedicit sal, quod semel benedictum, alias ad eundem usum deservire potest.]{.rubric}
+
+::: heading
+[Benedictio salis]{.blessing #benedictio-salis-supplendi-infantem}
+:::
+
+[E]{.lettrine}xorcízo te, creatúra salis, in nómine Dei ✠ Patris omnipoténtis, et in caritáte Dómini nostri Jesu ✠ Christi, et in virtúte Spíritus ✠ Sancti. Exorcízo te per Deum ✠ vivum, per Deum ✠ verum, per Deum ✠ sanctum, per Deum ✠, qui te ad tutélam humáni géneris procreávit, et pópulo veniénti ad credulitátem per servos suos consecrári præcépit, <!-- pdf 51 (rit-01.pdf p. 51) = p. 43 -->[]{#pg-43}ut in nómine sanctæ Trinitátis efficiáris salutáre sacraméntum ad effugándum inimícum. Proínde rogámus te, Dómine, Deus noster, ut hanc creatúram salis sanctificándo sanctí ✠ fices, et benedicéndo bene ✠ dícas, ut fiat ómnibus accipiéntibus perfécta medicína, pérmanens in viscéribus eórum, in nómine ejúsdem Dómini nostri Jesu Christi, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+[[10]{.num #t2-c5-n10} Deinde immittit modicum salis benedicti in os infantis, dicens *(singulariter singulis)*:]{.rubric}
+
+N. Accipe sal sapiéntiæ: propitiátio sit tibi in vitam ætérnam. ℟. Amen.
+
+[Sacerdos:]{.rubric} Pax tecum. ℟. Et cum spíritu tuo.
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[D]{.lettrine}eus patrum nostrórum, Deus univérsæ cónditor veritátis, te súpplices exorámus, ut hunc fámulum tuum N. (hanc fámulam tuam N.) respícere dignéris propítius, et hoc pábulum salis gustántem, non diútius esuríre permíttas, quo minus cibo expleátur cælésti, quátenus sit semper spíritu fervens, spe gaudens, tuo semper nómini sérviens: et quem (quam) ad novæ regeneratiónis lavácrum perduxísti, quǽsumus, Dómine, ut cum fidélibus tuis promissiónum tuárum ætérna prǽmia cónsequi mereátur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+Exorcízo te, immúnde spíritus, in nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti, ut éxeas, et recédas ab hoc fámulo (hac fámula) Dei N.: Ipse enim tibi ímperat, maledícte damnáte, qui pédibus super mare ambulávit, et Petro mergénti déxteram porréxit.
+
+Ergo, maledícte diábole, recognósce senténtiam tuam, et da honórem Deo vivo et vero, da honórem Jesu Christo, Fílio ejus, et Spirítui Sancto, et recéde ab hoc fámulo (hac fámula) Dei N., quia istum (istam) sibi Deus et Dóminus noster Jesus Christus ad suam sanctam grátiam, et benedictiónem, fontémque Baptísmatis vocáre dignátus est.
+
+<!-- pdf 52 (rit-01.pdf p. 52) = p. 44 -->[]{#pg-44}[[11]{.num #t2-c5-n11} Hic pollice in fronte signat infantem, dicens *(singulariter singulis)*:]{.rubric}
+
+Et hoc signum sanctæ Cru ✠ cis, quod nos fronti ejus damus, tu, maledícte diábole, numquam áudeas violáre. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[[12]{.num #t2-c5-n12} Mox imponit manum super caput infantis *(singulorum infantium)*, et postea manum extensam tenens dicit:]{.rubric}
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[Æ]{.lettrine}térnam, ac justíssimam pietátem tuam déprecor, Dómine sancte, Pater omnípotens, ætérne Deus, auctor lúminis et veritátis, super hunc fámulum tuum N. (hanc fámulam tuam N.), ut dignéris eum (eam) illumináre lúmine intellegéntiæ tuæ: munda eum (eam) et sanctífica: da ei sciéntiam veram, ut dignus (-a) sit frui grátia Baptísmi tui quem suscépit: téneat firmam spem, consílium rectum, doctrínam sanctam, ut aptus (-a) sit ad retinéndam grátiam Baptísmi tui. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[[13]{.num #t2-c5-n13} Postea Sacerdos imponit extremam partem stolæ pendentem a suo humero sinistro super primum infantem, et introducit eum *(quem sequuntur ceteri)* in ecclesiam, dicens *(in plurali pro pluribus)*:]{.rubric}
+
+N. Ingrédere in templum Dei, ut hábeas partem cum Christo in vitam ætérnam. ℟. Amen.
+
+[[14]{.num #t2-c5-n14} Cum fuerint ecclesiam ingressi, Sacerdos procedens ad Fontem, cum susceptoribus conjunctim clara voce dicit:]{.rubric}
+
+[C]{.lettrine}redo in Deum, Patrem omnipoténtem, Creatórem cæli et terræ. Et in Jesum Christum, Fílium ejus únicum, Dóminum nostrum: qui concéptus est de Spíritu Sancto, natus ex María Vírgine, passus sub Póntio Piláto, crucifíxus, mórtuus, et sepúltus: descéndit ad ínferos; tértia die resurréxit a mórtuis; ascéndit ad cælos; sedet ad déxteram Dei Patris omnipoténtis: inde ventúrus est judicáre vivos et mórtuos. Credo in Spíritum Sanctum, sanctam Ecclésiam cathólicam, Sanctórum communiónem, remissiónem peccatórum, carnis resurrectiónem, vitam ætérnam. Amen.
+
+[P]{.lettrine}ater noster, qui es in cælis, sanctificétur nomen tuum. Advéniat regnum tuum. Fiat volúntas tua, <!-- pdf 53 (rit-01.pdf p. 53) = p. 45 -->[]{#pg-45}sicut in cælo, et in terra. Panem nostrum cotidiánum da nobis hódie. Et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem: sed líbera nos a malo. Amen.
+
+[[15]{.num #t2-c5-n15} Ac deinde, antequam accedat ad Baptisterium, versis renibus ostio cancellorum Baptisterii, dicit *(in plurali pro pluribus)*:]{.rubric}
+
+::: heading
+[Exorcismus]{.exorcism}
+:::
+
+[E]{.lettrine}xorcízo te, omnis spíritus immúnde, in nómine Dei ✠ Patris omnipoténtis, et in nómine Jesu ✠ Christi Fílii ejus, Dómini et Júdicis nostri, et in virtúte Spíritus ✠ Sancti, ut discédas ab hoc plásmate Dei N., quod Dóminus noster ad templum sanctum suum vocáre dignátus est, ut fíeret templum Dei vivi, et Spíritus Sanctus hábitet in eo. Per eúndem Christum, Dóminum nostrum, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+[[16]{.num #t2-c5-n16} Postea Sacerdos pollice accipit de saliva oris sui, et tangit aures et nares infantis: tangendo vero aurem dexteram et sinistram dicit *(singulariter singulis)*:]{.rubric}
+
+Ephphetha, quod est adaperíre.
+
+[Deinde tangit nares, dicens:]{.rubric}
+
+In odórem suavitátis. Tu autem effugáre, diábole, appropinquábit enim judícium Dei.
+
+[[17]{.num #t2-c5-n17} Postea interrogat baptizatum nominatim, dicens *(singulariter singulis)*:]{.rubric}
+
+N. Abrenúntias sátanæ?
+
+[Respondet patrinus:]{.rubric} Abrenúntio.
+
+[Sacerdos:]{.rubric} Et ómnibus opéribus ejus?
+
+[Patrinus:]{.rubric} Abrenúntio.
+
+[Sacerdos:]{.rubric} Et ómnibus pompis ejus?
+
+[Patrinus:]{.rubric} Abrenúntio.
+
+[[18]{.num #t2-c5-n18} Deinde Sacerdos intingit pollicem in oleo Catechumenorum, et infantem ungit in pectore, et inter scapulas in modum crucis, dicens semel *(singulariter singulis)*:]{.rubric}
+
+Ego te línio ✠ óleo salútis in Christo Jesu Dómino nostro, ut hábeas vitam ætérnam. ℟. Amen.
+
+[[19]{.num #t2-c5-n19} Subinde pollicem, et inuncta loca abstergit bombacio, vel re simili.]{.rubric}
+
+<!-- pdf 54 (rit-01.pdf p. 54) = p. 46 -->[]{#pg-46}[[20]{.num #t2-c5-n20} Stans ibidem extra cancellos, deponit stolam violaceam, et sumit stolam albi coloris. Tunc ingreditur Baptisterium, in quod intrat etiam patrinus cum infante.]{.rubric}
+
+[Sacerdos ad Fontem interrogat, expresso nomine, baptizatum *(singulos baptizatos)*, patrino respondente:]{.rubric}
+
+N. Credis in Deum Patrem omnipoténtem, creatórem cæli et terræ? ℟. Credo.
+
+Credis in Jesum Christum, Fílium ejus únicum, Dóminum nostrum, natum, et passum? ℟. Credo.
+
+Credis et in Spíritum Sanctum, sanctam Ecclésiam Cathólicam, Sanctórum communiónem, remissiónem peccatórum, carnis resurrectiónem, et vitam ætérnam? ℟. Credo.
+
+[[21]{.num #t2-c5-n21} Sacerdos intingit pollicem in sacro Chrismate, et ungit infantem *(quem patrinus vel matrina, vel uterque simul tenet)* in summitate capitis in modum crucis, dicens *(singulariter singulis)*:]{.rubric}
+
+[D]{.lettrine}eus omnípotens, Pater Dómini nostri Jesu Christi, qui te regenerávit ex aqua et Spíritu Sancto, quique dedit tibi remissiónem ómnium peccatórum [(hic inungit)]{.rubric}, ipse te líniat ✠ Chrísmate salútis in eódem Christo Jesu, Dómino nostro, in vitam ætérnam. ℟. Amen.
+
+[Sacerdos:]{.rubric} Pax tibi. ℟. Et cum spíritu tuo.
+
+[[22]{.num #t2-c5-n22} Tum bombacio, vel re simili, abstergit pollicem, et locum inunctum, et imponit capiti infantis linteolum candidum loco vestis albæ, dicens *(singulariter singulis)*:]{.rubric}
+
+Accipe vestem cándidam, quam pérferas immaculátam ante tribúnal Dómini nostri Jesu Christi, ut hábeas vitam ætérnam. ℟. Amen.
+
+[[23]{.num #t2-c5-n23} Postea dat ei, vel patrino, candelam accensam, dicens *(singulariter singulis)*:]{.rubric}
+
+Accipe lámpadem ardéntem, et irreprehensíbilis custódi Baptísmum tuum: serva Dei mandáta, ut, cum Dóminus vénerit ad núptias, possis occúrrere ei una cum ómnibus Sanctis in aula cælésti, et vivas in sǽcula sæculórum. ℟. Amen.
+
+[[24]{.num #t2-c5-n24} Postremo dicit *(in plurali pro pluribus)*:]{.rubric} N. Vade (Ite) in pace, et Dóminus sit tecum (vobíscum). ℟. Amen.
+
+<!-- pdf 55 (rit-01.pdf p. 55) = p. 47 -->[]{#pg-47}[[25]{.num #t2-c5-n25} Ritus superius descriptus servandus est etiam a Diacono Baptismi cæremonias supplente, qui tamen sale utetur a Sacerdote ad hunc usum rite prius benedicto.]{.rubric}
+
+[[26]{.num #t2-c5-n26} Si vero sint plures infantes, masculi seu feminæ, in catechismo masculi statuantur ad dexteram, feminæ vero ad sinistram; et omnia pariter dicantur, ut supra, in proprio genere, et numero plurali. Verum prima nominis interrogatio, exsufflatio, crucis impressio, seu signatio, tactus aurium et narium cum saliva, abrenuntiationis interrogatio, unctio Olei Catechumenorum, interrogatio de Fide, seu Symbolo, inunctio Chrismatis, candidæ vestis impositio, atque candelæ accensæ traditio singulariter singulis, et primum masculis, deinde feminis fieri debent.]{.rubric}
+
+[Sed pro majori commoditate adnotatum est propriis locis in rubricis parenthesi notatis; ita ut, quando dicitur in tali rubrica *singulariter singulis*, intellegatur, quod illa verba, vel actiones, usque ad aliam rubricam dici, vel fieri debent singulariter singulis, et primum masculis, deinde feminis, mutato solum genere, ut dictum est supra. Quando vero in simili rubrica dicitur *in plurali pro pluribus*, intellegatur, quod illa verba usque ad aliam rubricam dici debent semel, sed pro pluribus in plurali, mutato solum genere, si omnes sint feminæ.]{.rubric}
+
+::: heading
+[CAPUT 6]{.caput #t2-c6}
+
+[ORDO SUPPLENDI OMISSA SUPER ADULTUM BAPTIZATUM]{.title}
+:::
+
+[[I]{.lettrine}n primis Sacerdos, indutus superpelliceo et stola, vel etiam pluviali violacei coloris, cum suis Clericis accedit ad gradus Altaris, et genibus flexis, pias mente ad Deum preces effundit, ut sacram actionem digne valeat explere; et ad implorandum divinum auxilium surgens se signat, et si temporis ratio ferat, dicit]{.rubric} ℣. Deus, in adjutórium, etc., [cum Antiphona, Psalmis, Versiculis et Orationibus, ut [supra in Baptismo adultorum notatur](#t2-c4)<!-- orig. pag. 22 et sequ. -->]{.rubric}
+
+[[2]{.num #t2-c6-n2} Deinde Sacerdos procedit ad fores ecclesiæ, et stat in limine, catechizandus vero extra limen. Et si sint plures, mares et feminæ, illi ad dexteram Sacerdotis, hæ vero ad sinistram statuantur. Tum Sacerdos interrogat Electum *(singulariter singulos, si plures, usque ad Orationem [Te déprecor](#te-deprecor-supplendi)<!-- orig. pag. 49 --> exclusive).*]{.rubric}
+
+Quo nómine vocáris?
+
+[Electus respondet:]{.rubric} N.
+
+<!-- pdf 56 (rit-01.pdf p. 56) = p. 48 -->[]{#pg-48}[Sacerdos:]{.rubric} N. Quid petis ab Ecclésia Dei?
+
+℟. Fidem.
+
+[Sacerdos:]{.rubric} Fides, quid tibi præstat?
+
+℟. Vitam ætérnam.
+
+[Sacerdos:]{.rubric} Si vis habére vitam ætérnam, serva mandáta. Díliges Dóminum, Deum tuum, ex toto corde tuo, et ex tota ánima tua, et ex tota mente tua, et próximum tuum sicut te ipsum. In his duóbus mandátis tota Lex pendet, et Prophétæ. Fides autem est, ut unum Deum in Trinitáte, et Trinitátem in unitáte veneréris, neque confundéndo persónas, neque substántiam separándo. Alia est enim persóna Patris, ália Fílii, ália Spíritus Sancti; sed horum trium una est substántia, et nónnisi una Divínitas.
+
+[[3]{.num #t2-c6-n3} Et rursus interrogat:]{.rubric} N. Abrenúntias sátanæ?
+
+[Respondet Electus:]{.rubric} Abrenúntio.
+
+[Interrogat:]{.rubric} Et ómnibus opéribus ejus?
+
+[Respondet:]{.rubric} Abrenúntio.
+
+[Interrogat:]{.rubric} Et ómnibus pompis ejus?
+
+[Respondet:]{.rubric} Abrenúntio.
+
+[[4]{.num #t2-c6-n4} Deinde Sacerdos interrogat de Symbolo Fidei, dicens:]{.rubric}
+
+Credis in Deum Patrem omnipoténtem, creatórem cæli et terræ? ℟. Credo.
+
+[Interrogat:]{.rubric} Credis in Jesum Christum, Fílium ejus únicum, Dóminum nostrum, natum, et passum?
+
+℟. Credo.
+
+[Interrogat:]{.rubric} Credis et in Spíritum Sanctum, sanctam Ecclésiam Cathólicam, Sanctórum communiónem, remissiónem peccatórum, carnis resurrectiónem, et vitam ætérnam? ℟. Credo.
+
+[[5]{.num #t2-c6-n5} Tunc Sacerdos exsufflat ter in faciem ejus, et dicit semel:]{.rubric}
+
+Exi ab eo (ea), spíritus immúnde, et da locum Spirítui Sancto Paráclito.
+
+[[6]{.num #t2-c6-n6} Hic in modum crucis halat in faciem ipsius, et dicit:]{.rubric}
+
+N. Accipe Spíritum bonum per istam insufflatiónem, et Dei bene ✠ dictiónem.
+
+Pax tibi. ℟. Et cum spíritu tuo.
+
+[[7]{.num #t2-c6-n7} Deinde pollice facit crucem in ejus fronte, et in pectore, dicens:]{.rubric}
+
+<!-- pdf 57 (rit-01.pdf p. 57) = p. 49 -->[]{#pg-49}N. Accipe signum Crucis tam in fron ✠ te, quam in cor ✠ de: sume fidem cæléstium præceptórum. Talis esto móribus, ut templum Dei jam esse possis: ingressúsque (ingréssaque) ecclésiam Dei, evasísse te láqueos mortis, lætus (-a) agnósce.
+
+[Et si Electus venerit de gentilitatis errore, sive de ethnicis et idololatris, Sacerdos dicat:]{.rubric}
+
+Horrésce idóla, réspue simulácra.
+
+[Si ex Hebræis, dicat:]{.rubric}
+
+Horrésce Judáicam perfídiam, réspue Hebráicam superstitiónem.
+
+[Si ex Mahumetanis, dicat:]{.rubric}
+
+Horrésce Mahuméticam perfídiam, réspue pravam sectam infidelitátis.
+
+[Si ex Hæreticis, et in ejus Baptismo debita forma servata non sit, dicat:]{.rubric}
+
+Horrésce hæréticam pravitátem, réspue nefárias sectas impiórum N., [exprimens proprio nomine sectam, de qua venit.]{.rubric}
+
+[Inde prosequitur:]{.rubric}
+
+Cole Deum Patrem omnipoténtem, et Jesum Christum, Fílium ejus únicum, Dóminum nostrum, qui ventúrus est judicáre vivos, et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[]{#te-deprecor-supplendi}[T]{.lettrine}e déprecor, Dómine sancte, Pater omnípotens, ætérne Deus: ut huic fámulo tuo N., qui (fámulæ tuæ N., quæ) in hujus sǽculi nocte vagátur incértus (-a) ac dúbius (-a), viam veritátis et agnitiónis tuæ júbeas demonstrári: quátenus, reserátis óculis cordis sui, te unum Deum Patrem in Fílio, et Fílium in Patre cum Spíritu Sancto recognóscat, atque hujus confessiónis fructum, et hic, et in futúro sǽculo percípere mereátur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[[8]{.num #t2-c6-n8} Deinde pollice signat Electum *(singulos Electos)* signo crucis in fronte, dicens *(singulariter singulis)*:]{.rubric}
+
+Signo tibi fron ✠ tem, ut suscípias Crucem Dómini.
+
+[In auribus:]{.rubric} Signo tibi au ✠ res, ut áudias divína præcépta.
+
+<!-- pdf 58 (rit-01.pdf p. 58) = p. 50 -->[]{#pg-50}[In oculis:]{.rubric} Signo tibi ócu ✠ los, ut vídeas claritátem Dei.
+
+[In naribus:]{.rubric} Signo tibi na ✠ res, ut odórem suavitátis Christi séntias.
+
+[In ore:]{.rubric} Signo tibi os ✠, ut loquáris verba vitæ.
+
+[In pectore:]{.rubric} Signo tibi pec ✠ tus, ut credas in Deum.
+
+[In scapulis:]{.rubric} Signo tibi scá ✠ pulas, ut suscípias jugum servitútis ejus.
+
+[In toto corpore, illud non tangens, manu producit signum crucis, et dicit:]{.rubric}
+
+Signo te totum in nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti, ut hábeas vitam ætérnam, et vivas in sǽcula sæculórum. ℟. Amen.
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[P]{.lettrine}reces nostras, quǽsumus, Dómine, cleménter exáudi, et hunc Eléctum tuum N. (hanc Eléctam tuam N.) Crucis Domínicæ impressióne signátum (-am), perpétua virtúte custódi: ut, magnitúdinis glóriæ tuæ rudiménta servans, per custódiam mandatórum tuórum ad regeneratiónis glóriam perveníre mereátur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui humáni géneris ita es cónditor, ut sis étiam reformátor, propitiáre pópulis adoptívis, et novo testaménto sóbolem novæ prolis adscríbe: ut, fílii promissiónis, quod non potuérunt ássequi per natúram, gáudeant se recepísse per grátiam. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[[9]{.num #t2-c6-n9} Tunc imponit manum super caput Electi *(singulorum Electorum)*, et postea manum extensam tenens dicit:]{.rubric}
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens, sempitérne Deus, Pater Dómini nostri Jesu Christi, respícere dignéris super hunc fámulum tuum N., quem (hanc fámulam tuam N., quam) dudum ad rudiménta fídei vocáre dignátus es: omnem cæcitátem cordis ab eo (ea) expélle: disrúmpe omnes láqueos sátanæ, quibus fúerat colligátus (-a): áperi ei, Dómine, jánuam pietátis tuæ, ut, signo sapiéntiæ tuæ imbútus (-a), ómnium cupiditátum fetóribus cáreat, et ad suávem odórem præceptórum tuórum lætus (-a) tibi in Ecclésia tua desérviat, et profíciat de <!-- pdf 59 (rit-01.pdf p. 59) = p. 51 -->[]{#pg-51}die in diem, tu idóneus <!-- sic: for "ut idóneus" --> (-a) sit frui grátia Baptísmi tui, quem suscépit, salis percépta medicína. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[[10]{.num #t2-c6-n10} Deinde Sacerdos benedicit sal.]{.rubric}
+
+::: heading
+[Benedictio Salis]{.blessing #benedictio-salis-supplendi-adultum}
+:::
+
+[E]{.lettrine}xorcízo te, creatúra salis, in nómine Dei ✠ Patris omnipoténtis, et in caritáte Dómini nostri Jesu ✠ Christi, et in virtúte Spíritus ✠ Sancti. Exorcízo te per Deum ✠ vivum, per Deum ✠ verum, per Deum ✠ sanctum, per Deum ✠, qui te ad tutélam humáni géneris procreávit, et pópulo veniénti ad credulitátem per servos suos consecrári præcépit, ut in nómine sanctæ Trinitátis efficiáris salutáre sacraméntum ad effugándum inimícum. Proínde rogámus te, Dómine, Deus noster, ut hanc creatúram salis sanctificándo sanctí ✠ fices, et benedicéndo bene ✠ dícas, ut fiat ómnibus accipiéntibus perfécta medicína, pérmanens in viscéribus eórum, in nómine ejúsdem Dómini nostri Jesu Christi, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+[[11]{.num #t2-c6-n11} Quod si Electus fuerit gentilis, seu ex idololatris venerit ad fidem, benedicto sale, antequam ejus medicinam gustet, Sacerdos addat sequentem Orationem, quæ tamen pro venientibus ex Hebræis vel aliis, ut supra, non dicitur.]{.rubric}
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[D]{.lettrine}ómine sancte, Pater omnípotens, ætérne Deus, qui es, et qui eras, et qui pérmanes usque in finem, cujus orígo nescítur, nec finis comprehéndi potest: te súpplices invocámus super hunc fámulum tuum N., quem (hanc fámulam tuam N., quam) liberásti de erróre gentílium et conversatióne turpíssima: dignáre exaudíre eum, qui (eam, quæ) tibi cervíces suas humíliat ad lavácri fontem, ut, renátus (-a) ex aqua et Spíritu Sancto, exspoliátus (-a) véterem hóminem, índuat novum, qui secúndum te creátus est; accípiat vestem incorrúptam, et immaculátam, tibíque Deo nostro servíre mereátur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+<!-- pdf 60 (rit-01.pdf p. 60) = p. 52 -->[]{#pg-52}[[12]{.num #t2-c6-n12} Tunc pollice et indice accipit de ipso sale benedicto, et immittit in os Electi, dicens *(singulariter singulis)*:]{.rubric}
+
+N. Accipe sal sapiéntiæ: propitiátio sit tibi in vitam ætérnam. ℟. Amen.
+
+[Sacerdos:]{.rubric} Pax tibi. ℟. Et cum spíritu tuo.
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[D]{.lettrine}eus patrum nostrórum, Deus univérsæ cónditor veritátis, te súpplices exorámus, ut hunc fámulum tuum N. (hanc fámulam tuam N.) respícere dignéris propítius, et hoc pábulum salis gustántem, non diútius esuríre permíttas, quo minus cibo expleátur cælésti, quátenus sit semper spíritu fervens, spe gaudens, tuo semper nómini sérviens: et quem (quam) ad novæ regeneratiónis lavácrum perduxísti, quǽsumus, Dómine, ut cum fidélibus tuis promissiónum tuárum ætérna prǽmia cónsequi mereátur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[[13]{.num #t2-c6-n13} Si inter Electos adsint feminæ, recedant ipsæ in partem, quoadusque dictus fuerit pro masculis uterque Exorcismus, ut [infra sub n. 19](#t2-c6-n19)<!-- orig. pag. 54 -->.]{.rubric}
+
+* * *
+
+[[14]{.num #t2-c6-n14} Deinde Sacerdos dicit super masculum stantem *(in plurali pro pluribus)*:]{.rubric}
+
+Ora, Elécte, flecte génua, et dic: Pater noster.
+
+[Et Electus, genu flexo, orat, et dicit:]{.rubric} Pater noster, [usque ad]{.rubric} Sed líbera nos a malo, [inclusive.]{.rubric}
+
+[Sacerdos subjungit:]{.rubric} Leva, comple oratiónem tuam, et dic: Amen.
+
+[Et ille surgens respondet:]{.rubric} Amen.
+
+[Sacerdos dicit Patrino:]{.rubric} Signa eum.
+
+[Deinde Electo:]{.rubric} Accéde.
+
+[Et patrinus pollice signat eum in fronte, dicens:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
+[[15]{.num #t2-c6-n15} Tum Sacerdos quoque facit crucem in fronte ejus *(singulorum)*, dicens:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
+[Deinde imponit manum super eum *(singulos)*, et postea manum extensam tenens dicit:]{.rubric}
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[D]{.lettrine}eus Abraham, Deus Isaac, Deus Jacob, Deus, qui Móysi fámulo tuo in monte Sínai apparuísti, et <!-- pdf 61 (rit-01.pdf p. 61) = p. 53 -->[]{#pg-53}fílios Israel de terra Ægýpti eduxísti, députans eis Angelum pietátis tuæ, qui custodíret eos die ac nocte: te quǽsumus, Dómine; ut míttere dignéris sanctum Angelum tuum de cælis, qui simíliter custódiat et hunc fámulum tuum N., et perdúcat eum ad grátiam Baptísmi tui. Per Christum, Dóminum nostrum. ℟. Amen.
+
+::: heading
+[Exorcismus]{.exorcism} [(In plurali pro pluribus)]{.rubric}
+:::
+
+[E]{.lettrine}rgo, maledícte diábole, recognósce senténtiam tuam, et da honórem Deo vivo et vero, da honórem Jesu Christo, Fílio ejus, et Spirítui Sancto, et recéde ab hoc fámulo Dei N., quia istum sibi Deus et Dóminus noster Jesus Christus ad suam sanctam grátiam, fontémque Baptísmatis vocáre dignátus est: et hoc signum sanctæ cru ✠ cis [(signat singulos)]{.rubric}, quod nos fronti ejus damus, tu, maledícte diábole, numquam áudeas violáre. Per eúndem Christum, Dóminum nostrum, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+[[16]{.num #t2-c6-n16} Sacerdos iterum dicit Electo *(in plurali pro pluribus)*:]{.rubric}
+
+Ora, Elécte, flecte génua, et dic: Pater noster.
+
+[Et Electus, genu flexo, orat, et dicit:]{.rubric} Pater noster, [usque ad]{.rubric} Sed líbera nos a malo, [inclusive.]{.rubric}
+
+[Sacerdos subjungit:]{.rubric} Leva, comple oratiónem tuam, et dic: Amen.
+
+[Et ille surgens respondet:]{.rubric} Amen.
+
+[Sacerdos dicit patrino:]{.rubric} Signa eum.
+
+[Deinde Electo:]{.rubric} Accéde.
+
+[Et patrinus pollice signat eum in fronte, dicens:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
+[[17]{.num #t2-c6-n17} Tum Sacerdos quoque facit crucem in fronte ejus *(singulorum)*, dicens:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
+[Deinde imponit manum super eum *(singulos)*, et postea manum extensam tenens dicit:]{.rubric}
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[D]{.lettrine}eus, immortále præsídium ómnium postulántium, liberátio súpplicum, pax rogántium, vita credéntium, resurréctio mortuórum: te ínvoco super hunc fámulum tuum N., qui, Baptísmi tui donum petens, <!-- pdf 62 (rit-01.pdf p. 62) = p. 54 -->[]{#pg-54}ætérnam cónsequi grátiam spirituáli regeneratióne desíderat: áccipe eum, Dómine, et quia dignátus es dícere: Pétite, et accipiétis; quǽrite, et inveniétis; pulsáte, et aperiétur vobis: peténti prǽmium pórrige, et jánuam pande pulsánti, ut, ætérnam cæléstis lavácri benedictiónem consecútus, promíssa tui múneris regna percípiat: Qui cum Patre, et Spíritu Sancto vivis et regnas Deus, in sǽcula sæculórum. ℟. Amen.
+
+::: heading
+[Exorcismus]{.exorcism} [(In plurali pro pluribus)]{.rubric}
+:::
+
+[A]{.lettrine}udi, maledícte sátana, adjurátus per nomen ætérni Dei, et Salvatóris nostri Jesu Christi, Fílii ejus, cum tua victus invídia, tremens, geménsque discéde: nihil tibi sit commúne cum servo Dei N., jam cæléstia cogitánte, renuntiatúro tibi et sǽculo tuo, et beátæ immortalitáti victúro. Da ígitur honórem adveniénti Spirítui Sancto, qui ex summa cæli arce descéndens, proturbátis fráudibus tuis, divíno fonte purgátum pectus, sanctificátum Deo templum et habitáculum perfécit: ut, ab ómnibus pénitus nóxiis præteritórum críminum liberátus, servus Dei grátias perénni Deo réferat semper, et benedícat nomen sanctum ejus in sǽcula sæculórum. ℟. Amen.
+
+[[18]{.num #t2-c6-n18} Sacerdos tertium dicit Electo *(in plurali pro pluribus)*:]{.rubric}
+
+Ora, Elécte, flecte génua, et dic: Pater noster.
+
+[Et Electus, genu flexo, orat, et dicit:]{.rubric} Pater noster, [usque ad]{.rubric} Sed líbera nos a malo, [inclusive.]{.rubric}
+
+[Sacerdos subjungit:]{.rubric} Leva, comple oratiónem tuam, et dic: Amen.
+
+[Et ille surgens respondet:]{.rubric} Amen.
+
+[Sacerdos dicit patrino:]{.rubric} Signa eum.
+
+[Deinde Electo:]{.rubric} Accéde.
+
+[Et patrinus pollice signat Electum in fronte, dicens:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
+[[19]{.num #t2-c6-n19} Tum Sacerdos quoque facit crucem in fronte ejus *(singulorum)*, dicens:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
+<!-- pdf 63 (rit-01.pdf p. 63) = p. 55 -->[]{#pg-55}[Deinde imponit manum super eum *(singulos)*, et postea manum extensam tenens dicit:]{.rubric}
+
+::: heading
+[Exorcismus]{.exorcism} [(In plurali pro pluribus)]{.rubric}
+:::
+
+[E]{.lettrine}xorcízo te, immúnde spíritus, in nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti, ut éxeas, et recédas ab hoc fámulo Dei N.: Ipse enim tibi ímperat, maledícte damnáte, qui pédibus super mare ambulávit, et Petro mergénti déxteram porréxit.
+
+::: heading
+[Exorcismus]{.exorcism} [(In plurali pro pluribus)]{.rubric}
+:::
+
+[E]{.lettrine}rgo, maledícte diábole, recognósce senténtiam tuam, et da honórem Deo vivo et vero, da honórem Jesu Christo, Fílio ejus, et Spirítui Sancto, et recéde ab hoc fámulo Dei N., quia istum sibi Deus et Dóminus noster Jesus Christus ad suam sanctam grátiam, fontémque Baptísmatis vocáre dignátus est: et hoc signum sanctæ cru ✠ cis [(signat singulos)]{.rubric}, quod nos fronti ejus damus, tu, maledícte diábole, numquam áudeas violáre. Per eúndem Christum, Dóminum nostrum, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+[Si inter Electos adsint feminæ, retrahunt se masculi in partem, et accedunt feminæ.]{.rubric}
+
+* * *
+
+[[20]{.num #t2-c6-n20} Sacerdos dicit super Electam stantem *(in plurali pro pluribus)*:]{.rubric}
+
+Ora, Elécta, flecte génua, et dic: Pater noster.
+
+[Et Electa, genu flexo, orat, et dicit:]{.rubric} Pater noster [usque ad]{.rubric} Sed líbera nos a malo, [inclusive.]{.rubric}
+
+[Sacerdos subjungit:]{.rubric} Leva, comple oratiónem tuam, et dic: Amen.
+
+[Et illa surgens respondet:]{.rubric} Amen.
+
+[Sacerdos dicit patrino vel matrinæ:]{.rubric} Signa eam.
+
+[Deinde Electæ:]{.rubric} Accéde.
+
+[Et patrinus vel matrina pollice signat eam in fronte, dicens:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
+[[21]{.num #t2-c6-n21} Tum Sacerdos quoque facit crucem in fronte ejus *(singularum)*, et dicit:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
+<!-- pdf 64 (rit-01.pdf p. 64) = p. 56 -->[]{#pg-56}[Deinde imponit manum super eam *(singulas)*, et postea manum extensam tenens dicit:]{.rubric}
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[D]{.lettrine}eus cæli, Deus terræ, Deus Angelórum, Deus Archangelórum, Deus Patriarchárum, Deus Prophetárum, Deus Apostolórum, Deus Mártyrum, Deus Confessórum, Deus Vírginum, Deus ómnium bene vivéntium, Deus, cui omnis lingua confitétur, et omne genu fléctitur, cæléstium, terréstrium, et infernórum: te ínvoco, Dómine, super hanc fámulam tuam N., ut eam custodíre, et perdúcere dignéris ad grátiam Baptísmi tui. Per Christum, Dóminum nostrum. ℟. Amen.
+
+::: heading
+[Exorcismus]{.exorcism} [(In plurali pro pluribus)]{.rubric}
+:::
+
+[E]{.lettrine}rgo, maledícte diábole, recognósce senténtiam tuam, et da honórem Deo vivo et vero, da honórem Jesu Christo, Fílio ejus, et Spirítui Sancto, et recéde ab hac fámula Dei N., quia istam sibi Deus, et Dóminus noster Jesus Christus ad suam sanctam grátiam, fontémque Baptísmatis vocáre dignátus est: et hoc signum sanctæ cru ✠ cis [(signat singulas)]{.rubric}, quod nos fronti ejus damus, tu, maledícte diábole, numquam áudeas violáre. Per eúndem Christum, Dóminum nostrum, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+[[22]{.num #t2-c6-n22} Sacerdos iterum dicit Electæ *(in plurali pro pluribus)*:]{.rubric}
+
+Ora, Elécta, flecte génua, et dic: Pater noster.
+
+[Et Electa, genu flexo, orat, et dicit:]{.rubric} Pater noster, [usque ad]{.rubric} Sed líbera nos a malo, [inclusive.]{.rubric}
+
+[Sacerdos subjungit:]{.rubric} Leva, comple oratiónem tuam, et dic: Amen.
+
+[Et illa surgens respondet:]{.rubric} Amen.
+
+[Sacerdos dicit patrino vel matrinæ:]{.rubric} Signa eam.
+
+[Deinde Electæ:]{.rubric} Accéde.
+
+[Et patrinus vel matrina pollice signat eam in fronte, dicens:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
+[[23]{.num #t2-c6-n23} Tum Sacerdos quoque facit crucem in fronte ejus *(singularum)*, dicens:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti. \
+<!-- pdf 65 (rit-01.pdf p. 65) = p. 57 -->[]{#pg-57}[Deinde imponit manum super eam *(singulas)*, et postea manum extensam tenens dicit:]{.rubric}
+
+Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}
+
+[D]{.lettrine}eus Abraham, Deus Isaac, Deus Jacob, Deus, qui Móysi fámulo tuo in monte Sínai apparuísti, et fílios Israel de terra Ægýpti eduxísti, députans eis Angelum pietátis tuæ, qui custodíret eos die ac nocte: te quǽsumus, Dómine; ut míttere dignéris sanctum Angelum tuum de cælis, qui simíliter custódiat et hanc fámulam tuam N. et perdúcat eam ad grátiam Baptísmi tui. Per Christum, Dóminum nostrum. ℟. Amen.
+
+::: heading
+[Exorcismus]{.exorcism} [(In plurali pro pluribus)]{.rubric}
+:::
+
+[E]{.lettrine}rgo, maledícte diábole, recognósce senténtiam tuam, et da honórem Deo vivo et vero, da honórem Jesu Christo, Fílio ejus, et Spirítui Sancto, et recéde ab hac fámula Dei N., quia istam sibi Deus et Dóminus noster Jesus Christus ad suam sanctam grátiam, fontémque Baptísmatis vocáre dignátus est: et hoc signum sanctæ cru ✠ cis [(signat singulas)]{.rubric}, quod nos fronti ejus damus, tu, maledícte diábole, numquam áudeas violáre. Per eúndem Christum, Dóminum nostrum, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+[[24]{.num #t2-c6-n24} Sacerdos tertio dicit Electæ *(in plurali pro pluribus)*:]{.rubric}
+
+Ora, Elécta, flecte génua, et dic: Pater noster.
+
+[Et Electa, genu flexo, orat, et dicit:]{.rubric} Pater noster, [usque ad]{.rubric} Sed líbera nos a malo, [inclusive.]{.rubric}
+
+[Sacerdos subjungit:]{.rubric} Leva, comple oratiónem tuam, et dic: Amen.
+
+[Et illa surgens respondet:]{.rubric} Amen.
+
+[Sacerdos dicit patrino vel matrinæ:]{.rubric} Signa eam.
+
+[Deinde Electæ:]{.rubric} Accéde.
+
+[Et patrinus vel matrina pollice signat eam in fronte, dicens:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
+[[25]{.num #t2-c6-n25} Tum Sacerdos quoque facit crucem in fronte ejus *(singularum)*, dicens:]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
+<!-- pdf 66 (rit-01.pdf p. 66) = p. 58 -->[]{#pg-58}[Deinde imponit manum super eam *(singulas)*, et postea manum extensam tenens dicit:]{.rubric}
+
+::: heading
+[Exorcismus]{.exorcism} [(In plurali pro pluribus)]{.rubric}
+:::
+
+[E]{.lettrine}xorcízo te, immúnde spíritus, per Pa ✠ trem, et Fí ✠ lium, et Spíritum ✠ Sanctum, ut éxeas, et recédas ab hac fámula Dei N.: Ipse enim tibi ímperat, maledícte damnáte, qui cæco nato óculos apéruit, et quatriduánum Lázarum de monuménto suscitávit.
+
+::: heading
+[Exorcismus]{.exorcism} [(In plurali pro pluribus)]{.rubric}
+:::
+
+[E]{.lettrine}rgo, maledícte diábole, recognósce senténtiam tuam, et da honórem Deo vivo et vero: da honórem Jesu Christo, Fílio ejus, et Spirítui Sancto, et recéde ab hac fámula Dei N., quia istam sibi Deus et Dóminus noster Jesus Christus ad suam sanctam grátiam, fontémque Baptísmatis vocáre dignátus est: et hoc signum sanctæ cru ✠ cis [(signat singulas)]{.rubric}, quod nos fronti ejus damus, tu, maledícte diábole, numquam áudeas violáre. Per eúndem Christum, Dóminum nostrum, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+* * *
+
+[Postmodum accedunt iterum masculi, qui se retraxerant, et ipsi ad dexteram, feminæ vero ad sinistram Sacerdotis, ut in principio, disponuntur.]{.rubric}
+
+[[26]{.num #t2-c6-n26} Tum Sacerdos imponit manum super Electum, vel, si sint plures, super singulos, tam masculos, quam feminas, et postea manum extensam tenens dicit *(in plurali pro pluribus, tam masculis quam feminis)*:]{.rubric}
+
+Orémus. [Oratio]{.oration}
+
+[Æ]{.lettrine}térnam ac justíssimam pietátem tuam déprecor, Dómine sancte, Pater omnípotens, ætérne Deus, auctor lúminis et veritátis, super hunc fámulum tuum N. (hanc fámulam tuam N.), ut dignéris eum (eam) illumináre lúmine intellegéntiæ tuæ: munda eum (eam), et sanctífica: da ei sciéntiam veram, ut dignus (-a) sit frui grátia Baptísmi tui, quem suscépit; téneat firmam spem, consílium rectum, doctrínam sanctam, ut aptus (-a) sit ad retinéndam grátiam Baptísmi tui. Per Christum, Dóminum nostrum. ℟. Amen.
+
+<!-- pdf 67 (rit-01.pdf p. 67) = p. 59 -->[]{#pg-59}[[27]{.num #t2-c6-n27} His peractis, Sacerdos sinistra manu apprehendens dexteram Electi prope brachium, vel ei porrigens extremam partem stolæ, ex humero sinistro pendentem, introducit eum in ecclesiam; et si Electi sint plures, primus sinistra manu trahit secundum, et secundus tertium, etc.]{.rubric}
+
+[Dum autem Sacerdos illum vel illos introducit, dicit *(in plurali pro pluribus)*:]{.rubric}
+
+N. Ingrédere in sanctam Ecclésiam Dei, ut accípias benedictiónem cæléstem a Dómino Jesu Christo, et hábeas partem cum illo et sanctis ejus. ℟. Amen.
+
+[[28]{.num #t2-c6-n28} Et ingressus Electus procumbit, seu prosternit se in pavimento, et adorat *(si plures, omnes simul).*]{.rubric}
+
+[[29]{.num #t2-c6-n29} Deinde surgit *(si plures, omnes simul)*, et Sacerdos imponit manum super caput ejus *(singulorum, si plures)*, et Electus cum eo recitat Symbolum Apostolorum, et Orationem Dominicam.]{.rubric}
+
+[[30]{.num #t2-c6-n30} Ita etiam, si plures sint, omnes simul recitant:]{.rubric}
+
+[]{#credo-supplendi}[C]{.lettrine}redo in Deum, Patrem omnipoténtem, Creatórem cæli et terræ. Et in Jesum Christum, Fílium ejus únicum, Dóminum nostrum: qui concéptus est de Spíritu Sancto, natus ex María Vírgine, passus sub Póntio Piláto, crucifíxus, mórtuus, et sepúltus: descéndit ad ínferos; tértia die resurréxit a mórtuis; ascéndit ad cælos; sedet ad déxteram Dei Patris omnipoténtis: inde ventúrus est judicáre vivos, et mórtuos. Credo in Spíritum Sanctum, sanctam Ecclésiam cathólicam, Sanctórum communiónem, remissiónem peccatórum, carnis resurrectiónem, vitam ætérnam. ℟. Amen.
+
+[]{#pater-noster-supplendi}[P]{.lettrine}ater noster, qui es in cælis, sanctificétur nomen tuum. Advéniat regnum tuum. Fiat volúntas tua, sicut in cælo, et in terra. Panem nostrum cotidiánum da nobis hódie. Et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem: sed líbera nos a malo. Amen.
+
+[[31]{.num #t2-c6-n31} Tunc Sacerdos, versis renibus ostio cancellorum Baptisterii, rursus imponit manum super caput Electi *(singulorum Electorum)*, et postea manum extensam tenens dicit:]{.rubric}
+
+::: heading
+[Exorcismus]{.exorcism} [(In plurali pro pluribus)]{.rubric}
+:::
+
+[N]{.lettrine}ec te latet, sátana, imminére tibi pœnas, imminére tibi torménta, imminére tibi diem judícii, <!-- pdf 68 (rit-01.pdf p. 68) = p. 60 -->[]{#pg-60}diem supplícii sempitérni; diem, qui ventúrus est velut clíbanus ardens, in quo tibi, atque univérsis ángelis tuis præparátus sempitérnus erit intéritus. Proínde, damnáte, atque damnánde, da honórem Deo vivo et vero, da honórem Jesu Christo, Fílio ejus, da honórem Spirítui Sancto Paráclito, in cujus nómine, atque virtúte præcípio tibi, quicúmque es, spíritus immúnde, ut éxeas, et recédas ab hoc fámulo Dei N., quem (hac fámula Dei N., quam) hódie idem Deus et Dóminus noster Jesus Christus ad suam sanctam grátiam et benedictiónem, fontémque Baptísmatis dono vocáre dignátus est, ut fíeret ejus templum per aquam regeneratiónis in remissiónem ómnium peccatórum. In nómine ejúsdem Dómini nostri Jesu Christi, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+[[32]{.num #t2-c6-n32} Postea Sacerdos pollice accipit de saliva oris sui, et tangit aures et nares Electi *(singulorum Electorum)*; tangendo vero aurem dexteram et sinistram, dicit:]{.rubric}
+
+Ephphetha, quod est, Adaperíre.
+
+[Deinde, tangendo nares, dicit:]{.rubric}
+
+In odórem suavitátis. Tu autem effugáre, diábole; appropinquábit enim judícium Dei.
+
+[[33]{.num #t2-c6-n33} Deinde interrogat Electum *(singulos, si plures)*:]{.rubric}
+
+Quis vocáris?
+
+[Et ipse respondet:]{.rubric} N.
+
+[Interrogat:]{.rubric} N. Abrenúntias sátanæ?
+
+℟. Abrenúntio.
+
+[Interrogat:]{.rubric} Et ómnibus opéribus ejus?
+
+℟. Abrenúntio.
+
+[Interrogat:]{.rubric} Et ómnibus pompis ejus?
+
+℟. Abrenúntio.
+
+[[34]{.num #t2-c6-n34} Tunc Sacerdos intingit pollicem dexteræ manus in Oleo sancto Catechumenorum, et inungit Electum *(singulos Electos)* primum in pectore, deinde inter scapulas in modum crucis, dicens *(singulariter singulis)*:]{.rubric}
+
+Ego te línio ✠ Oleo salútis in Christo Jesu, Dómino nostro, in vitam ætérnam. ℟. Amen.
+
+℣. Pax tibi. ℟. Et cum spíritu tuo.
+
+<!-- pdf 69 (rit-01.pdf p. 69) = p. 61 -->[]{#pg-61}[[35]{.num #t2-c6-n35} Mox bombacio, vel re simili, tergit pollicem et loca inuncta, et subjungit, dicens *(singulis, si plures)*:]{.rubric}
+
+Exi, immúnde spíritus, et da honórem Deo vivo et vero. Fuge, immúnde spíritus, et da locum Jesu Christo, Fílio ejus. Recéde, immúnde spíritus, et da locum Spirítui Sancto Paráclito.
+
+[[36]{.num #t2-c6-n36} Stans ibidem extra cancellos, Sacerdos deponit pluviale ac stolam coloris violacei, et sumit stolam ac pluviale albi coloris.]{.rubric}
+
+[[37]{.num #t2-c6-n37} Tunc ducitur Electus ad Baptisterium, ubi Sacerdos interrogat Electum *(singulos, si plures)*:]{.rubric} Quis vocáris?
+
+[Respondet:]{.rubric} N.
+
+[[38]{.num #t2-c6-n38} Interrogat *(singulos, si plures)*:]{.rubric} N. Credis in Deum Patrem omnipoténtem, creatórem cæli et terræ?
+
+℟. Credo.
+
+[Interrogat *(singulos, si plures)*:]{.rubric} Credis in Jesum Christum, Fílium ejus únicum, Dóminum nostrum, natum, et passum? ℟. Credo.
+
+[Interrogat *(singulos, si plures)*:]{.rubric} Credis et in Spíritum Sanctum, sanctam Ecclésiam Cathólicam, Sanctórum communiónem, remissiónem peccatórum, carnis resurrectiónem, et vitam ætérnam? ℟. Credo.
+
+[[39]{.num #t2-c6-n39} Deinde Sacerdos intingit pollicem dexterum in sacro Chrismate, et perungit verticem Electi *(singulorum Electorum)* in modum crucis, dicens:]{.rubric}
+
+[D]{.lettrine}eus omnípotens, Pater Dómini nostri Jesu Christi, qui te regenerávit ex aqua et Spíritu Sancto, quique dedit tibi remissiónem ómnium peccatórum, [(hic inungit)]{.rubric} ipse te líniat ✠ Chrísmate salútis in eódem Christo Jesu, Dómino nostro, in vitam ætérnam. ℟. Amen.
+
+℣. Pax tecum. ℟. Et cum spíritu tuo.
+
+[[40]{.num #t2-c6-n40} Tunc bombacio, vel re simili, pollicem tergit, et imponit capiti Electi chrismale, seu candidum linteolum, et dat illi vestem candidam, dicens *(singulis, si plures)*:]{.rubric}
+
+Accipe vestem cándidam, quam pérferas immaculátam ante tribúnal Dómini nostri Jesu Christi, ut hábeas vitam ætérnam. ℟. Amen.
+
+<!-- pdf 70 (rit-01.pdf p. 70) = p. 62 -->[]{#pg-62}[[41]{.num #t2-c6-n41} Et Electus deponit priores vestes, et induitur novis albi coloris, vel saltem exteriore candida, quam a Sacerdote accepit.]{.rubric}
+
+[Postea dat ei Sacerdos cereum, seu candelam accensam in manu dextera, dicens *(singulis, si plures)*:]{.rubric}
+
+Accipe lámpadem ardéntem, et irreprehensíbilis custódi Baptísmum tuum: serva Dei mandáta, ut, cum Dóminus vénerit ad núptias, possis occúrrere ei una cum ómnibus Sanctis, in aula cælésti et vivas in sǽcula sæculórum. ℟. Amen.
+
+[[42]{.num #t2-c6-n42} Ipse vero Neophytus eundem cereum accensum manu tenet usque in finem, præterquam dum confirmatur.]{.rubric}
+
+[[43]{.num #t2-c6-n43} Postea Sacerdos dicit *(in plurali pro pluribus)*:]{.rubric}
+
+N. Vade (Ite) in pace, et Dóminus sit tecum (vobíscum). ℟. Amen.
+
+[[44]{.num #t2-c6-n44} Ritus superius descriptus servandus est etiam a Diacono Baptismi cæremonias supplente, qui tamen sale utetur a Sacerdote ad hunc usum rite prius benedicto.]{.rubric}
+
+[[45]{.num #t2-c6-n45} Si adsit Episcopus, qui id legitime præstare possit, ab eo Neophyti, si sint confirmandi, præmissa, si opus sit, sacramentali confessione, Sacramento Confirmationis initiantur.]{.rubric}
+
+[Deinde si hora sit congruens, celebratur Missa, cui Neophyti intersunt, et sanctissimam Eucharistiam devote suscipiunt.]{.rubric}
+
+::: heading
+[CAPUT 7]{.caput #t2-c7}
+
+[RITUS SERVANDUS CUM EPISCOPUS BAPTIZAT]{.title}
+:::
+
+[[S]{.lettrine}i Episcopus, vel S. R. E. Cardinalis parvulos vel adultos baptizare voluerit, parantur et servantur omnia, ut [superius de ordine Baptismi](#t2-c2) dictum est, atque præterea hæc, quæ infra notantur.]{.rubric}
+
+[[2]{.num #t2-c7-n2} Adsint Capellani, vel alii Presbyteri, et Clerici superpelliceis induti, qui ei assistant, ac ministrent.]{.rubric}
+
+[[3]{.num #t2-c7-n3} Ipse vero super rochettum accipiat amictum, albam, cingulum, stolam, et pluviale violacei coloris, ac mitram auriphrygiatam, atque, ita paratus, cum ministris procedat ad Baptismi ministerium. Et dum interrogat:]{.rubric} N. Quid petis ab Ecclésia Dei? [ac dum facit reliquas interrogationes, sedet cum mitra: cum vero exsufflat, dicendo:]{.rubric} Exi ab eo, immúnde spíritus, [surgit cum mitra. Rursus sedet, cum signat Catechumenum Signo crucis in fronte, et in pectore, vel dicit:]{.rubric} Accipe signum Crucis, etc. [Et cum dicit Orationes, quæ præcedunt, vel sequuntur <!-- pdf 71 (rit-01.pdf p. 71) = p. 63 -->[]{#pg-63}benedictionem salis, surgit deposita mitra; similiter cum ipsum sal benedicit. Cum autem sal benedictum immittit in os baptizandi, mitram accipit, et sedet. Cum vero legit Exorcismos, et dum, saliva aures et nares Catechumeni tangens, dicit:]{.rubric} Ephphetha, [ac dum introducit eum in ecclesiam, stat cum mitra. Cum autem dicit:]{.rubric} Credo in Deum Patrem, etc., [et]{.rubric} Pater noster, [super Catechumenum, stat sine mitra. Sed cum nomen quærit, et interrogat:]{.rubric} N. Abrenúntias sátanæ, etc., [et baptizandum Oleo sacro in pectore et inter scapulas inungit, sedet cum mitra; quo facto accipit stolam et pluviale album. Et cum rursus interrogat de fide:]{.rubric} Credis in Deum Patrem, etc., Vis baptizári, etc., [et cum baptizat per infusionem, sedet cum mitra. Si vero baptizet per immersionem, mitram retinens stare debet.]{.rubric}
+
+[[4]{.num #t2-c7-n4} Cum demum Chrismate verticem baptizati linit, et dat ei vestem candidam, et candelam accensam, ac dicit:]{.rubric} Vade in pace, etc., [sedet cum mitra.]{.rubric}
+
+[[5]{.num #t2-c7-n5} Si autem Pontifex quempiam, a Presbytero jam catechizatum, tantum baptizare voluerit, sic paratus vestibus albis incipiat, postquam ad Baptisterium deventum fuerit, dicens:]{.rubric} Quo nómine vocáris? ℟. N. [Episcopus interrogat:]{.rubric} N. Credis in Deum Patrem omnipoténtem, etc., [et prosequitur usque in finem juxta [ordinem Baptismi, ut supra](#t2-c4-n38).]{.rubric}
+
+::: heading
+[CAPUT 8]{.caput #t2-c8}
+
+[BENEDICTIO FONTIS SEU AQUÆ BAPTISMALIS]{.title}
+
+[extra pervigilium Paschæ et Pentecostes, cum aqua consecrata non habetur]{.subtitle}
+:::
+
+[[P]{.lettrine}rimum lavatur, et mundatur vas Baptisterii, deinde limpida aqua repletur. Tum Sacerdos cum suis Clericis, vel etiam aliis Presbyteris, cruce et duobus cereis præcedentibus, ac thuribulo et incenso, et cum vasculis Chrismatis, et Olei Catechumenorum accedit ad Fontem, et ibi, vel ante Altare Baptisterii, dicit [Litanias ordinarias, prout habentur infra](#litaniae-sanctorum)<!-- orig. pag. 104 -->, post septem Psalmos Pænitentiales.]{.rubric}
+
+[[2]{.num #t2-c8-n2} Potest etiam dicere Litanias breviores, ut in Missali in Sabbato Sancto.]{.rubric}
+
+[[3]{.num #t2-c8-n3} Sed ante]{.rubric} ℣. [Ut nos exaudíre dignéris](#litaniae-sanctorum-ut-nos-exaudire), [dicat et secundo repetat sequentem versum:]{.rubric}
+
+Ut Fontem istum ad regenerándam tibi novam prolem bene ✠ dícere, et conse ✠ cráre dignéris. ℟. Te rogámus, audi nos.
+
+<!-- pdf 72 (rit-01.pdf p. 72) = p. 64 -->[]{#pg-64}[[4]{.num #t2-c8-n4} Dicto autem ultimo]{.rubric} Kýrie, eléison, [Sacerdos dicit:]{.rubric} [Pater noster](#pater-noster-supplendi)<!-- orig. pag. 59 --> [et]{.rubric} [Credo in Deum](#credo-supplendi)<!-- orig. pag. 59 -->, etc., [omnia clara voce: quibus finitis dicit:]{.rubric}
+
+℣. Apud te, Dómine, est fons vitæ. \
+℟. Et in lúmine tuo vidébimus lumen. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. ℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens sempitérne Deus, adésto magnæ pietátis tuæ mystériis, adésto sacraméntis: et ad recreándos novos pópulos, quos tibi fons Baptísmatis párturit, spíritum adoptiónis emítte; ut, quod nostræ humilitátis geréndum est ministério, virtútis tuæ impleátur efféctu. Per Dóminum nostrum Jesum Christum, Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+::: heading
+[Exorcismus aquæ]{.exorcism}
+:::
+
+[E]{.lettrine}xorcízo te, creatúra aquæ, per Deum ✠ vivum, per Deum ✠ verum, per Deum ✠ sanctum, per Deum, qui te in princípio verbo separávit ab árida: cujus Spíritus super te ferebátur, qui te de paradíso manáre jussit.
+
+[[5]{.num #t2-c8-n5} Hic manu aquam dividit, et deinde effundit eam extra marginem Fontis, versus quatuor mundi partes, prosequens:]{.rubric}
+
+Et in quátuor flumínibus totam terram rigáre præcépit: qui te in desérto amáram per lignum, dulcem fecit atque potábilem; qui te de petra prodúxit, ut pópulum, quem ex Ægýpto liberáverat, siti fatigátum recreáret. Exorcízo te per Jesum Christum, Fílium ejus únicum, Dóminum nostrum: qui te in Cana Galilǽæ signo admirábili sua poténtia convértit in vinum: qui super te pédibus ambulávit, et a Joánne in Jordáne in te baptizátus est. Qui te una cum sánguine de látere suo prodúxit: et discípulis suis jussit, ut credéntes baptizárent in te, dicens: Ite, docéte omnes gentes, baptizántes eos in nómine Patris, et Fílii, et Spíritus Sancti; ut efficiáris aqua sancta, aqua benedícta, aqua, quæ lavat sordes, et <!-- pdf 73 (rit-01.pdf p. 73) = p. 65 -->[]{#pg-65}mundat peccáta. Tibi ígitur præcípio, omnis spíritus immúnde, omne phantásma, omne mendácium, eradicáre, et effugáre ab hac creatúra aquæ, ut qui in ipsa baptizándi erunt, fiat eis fons aquæ saliéntis in vitam ætérnam, regénerans eos Deo Patri, et Fílio, et Spirítui Sancto, in nómine ejúsdem Dómini nostri Jesu Christi, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine sancte, Pater omnípotens, ætérne Deus, aquárum spirituálium sanctificátor, te supplíciter deprecámur: ut ad hoc ministérium humilitátis nostræ respícere dignéris, et super has aquas, abluéndis et purificándis homínibus præparátas, Angelum sanctitátis emíttas, quo, peccátis vitæ prióris ablútis, reatúque detérso, purum Sancto Spirítui habitáculum regeneráti éffici mereántur. Per Dóminum nostrum Jesum Christum etc. ℟. Amen.
+
+[[6]{.num #t2-c8-n6} Tunc sufflat ter in aquam versus tres partes secundum hanc figuram Ψ; deinde imponit incensum in thuribulo, et Fontem incensat. Postea infundens de Oleo Catechumenorum in aquam in modum crucis, clara voce dicit:]{.rubric}
+
+Sanctificétur, et fecundétur fons iste óleo salútis renascéntibus ex eo in vitam ætérnam, in nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti. ℟. Amen.
+
+[[7]{.num #t2-c8-n7} Deinde infundit de Chrismate, modo quo supra, dicens:]{.rubric}
+
+Infúsio Chrísmatis Dómini nostri Jesu Christi, et Spíritus Sancti Parácliti, fiat in nómine sanctæ Trinitátis. ℟. Amen.
+
+[[8]{.num #t2-c8-n8} Postea accipit ambas ampullas dicti Olei sancti et Chrismatis, et de utroque simul in modum crucis infundendo, dicit:]{.rubric}
+
+Commíxtio Chrísmatis sanctificatiónis, et Olei unctiónis, et aquæ Baptísmatis páriter fiat in nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti. ℟. Amen.
+
+[[9]{.num #t2-c8-n9} Tum, depositis ampullis, dextera manu Oleum sanctum, et Chrisma infusum miscet cum aqua et spargit per totum Fontem. Deinde medulla panis manum tergit; et si quis baptizandus sit, eum baptizat, ut supra. Quod si neminem baptizet, statim manus abluat, et ablutio effundatur in sacrarium.]{.rubric}
