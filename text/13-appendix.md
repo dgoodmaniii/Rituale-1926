@@ -592,4 +592,1156 @@ Fílii tui sicut novéllæ olivárum, \* in circúitu mensæ tuæ. \
 Ecce, sic benedicétur homo, \* qui timet Dóminum. \
 Benedícat tibi Dóminus ex Sion: \* et vídeas bona Jerúsalem ómnibus diébus vitæ tuæ. \
 Et vídeas fílios filiórum tuórum, \* pacem super Israel. \
-Glória Patri, et Fílio, \* et Spirítui Sancto.
+Glória Patri, et Fílio, \* et Spirítui Sancto. \
+<!-- pdf 393 (rit-02.pdf p. 93) = p. 385 -->[]{#pg-385}Sicut erat in princípio, et nunc, et semper, \* et in sǽcula sæculórum. Amen.
+
+Kýrie, eléison. Christe, eléison. Kýrie, eléison. \
+Pater noster [secreto usque ad]{.rubric} \
+℣. Et ne nos indúcas in tentatiónem. \
+℟. Sed líbera nos a malo. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[P]{.lettrine}ræténde, quǽsumus, Dómine, fidélibus tuis déxteram cæléstis auxílii, ut te toto corde perquírant, et quæ digne póstulant, assequántur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+::: heading
+[DE CONSECRATIONE ALTARIUM EXSECRATORUM]{.part #app-altaria-exsecrata}
+
+[I]{.section #app-altaria-exsecrata-1}
+
+[Ritus seu formula brevior consecrationis altaris immobilis]{.title}
+
+[quod amisit consecrationem ob separationem, etsi momentaneam, tabulæ seu mensæ a stipite: uti in casu de quo agit Codex Juris Canonici in can. 1200, § 1.]{.subtitle}
+:::
+
+[Instaurato altari immobili, et mensa, integrum Reliquiarum sepulcrum habente, cum stipite conjuncta, Pontifex, indutus rochetto et stola alba, vel Presbyter ab Ordinario delegatus, indutus superpelliceo et stola alba, accedit versus altare, et pollice dexteræ manus Chrismate intincto inungat, ad modum crucis, conjunctiones mensæ cum stipite in quatuor angulis, quasi illas conjungens, ad singulas cruces dicens:]{.rubric}
+
+In nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti.
+
+[Dein recitet sequentes Orationes:]{.rubric}
+
+Orémus. [Oratio]{.oration}
+
+[M]{.lettrine}ajestátem tuam, Dómine, humíliter implorámus, ut altáre hoc sacræ unctiónis libámine ad suscipiénda pópuli tui múnera inúnctum poténter bene ✠ <!-- pdf 394 (rit-02.pdf p. 94) = p. 386 -->[]{#pg-386}dícere et sancti ✠ ficáre dignéris; ut quod nunc a nobis indígnis, sub tui nóminis invocatióne, in honórem beatíssimæ Vírginis Maríæ, et ómnium Sanctórum, atque in memóriam sancti tui N. sacrosáncti Chrísmatis unctióne delibútum est, pláceat tibi, atque altáre máneat perpétuum; ut quidquid deínceps super illud oblátum sacratúmve fúerit, dignum tibi fiat holocáustum; atque ómnium hic offeréntium sacrifícia a te pio Dómino benígne suscipiántur, et per ea víncula peccatórum nostrórum absolvántur; máculæ deleántur; véniæ impetréntur; et grátiæ acquirántur: quátenus una cum Sanctis, et Eléctis tuis vitam percípere mereámur ætérnam. Per Christum, Dóminum nostrum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[S]{.lettrine}úpplices te deprecámur, omnípotens ætérne Deus, per unigénitum Fílium tuum, Dóminum nostrum Jesum Christum, ut altáre hoc sanctis úsibus præparátum, cælésti bene ✠ dictióne sanctífices; et, sicut Melchísedech sacerdótis præcípui oblatiónem dignatióne mirábili suscepísti, ita impósita huic novo altári múnera, semper accépta ferre dignéris; ut pópulus, qui in hanc Ecclésiæ domum sanctam convéniet, per hæc libámina cælésti sanctificatióne salvátus, animárum quoque suárum salútem perpétuam consequátur. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[Subinde scripto declaret ac testetur præfatum altare a se, ordinaria vel delegata auctoritate, rite consecratum, uti tale habendum esse et sub eodem titulo quo ipsum ante exsecrationem gaudebat.]{.rubric}
+
+::: heading
+[II]{.section #app-altaria-exsecrata-2}
+
+[Ritus seu formula brevior consecrationis altaris]{.title}
+
+[quod amisit consecrationem: uti in casu de quo agit Codex Jur. Can. in canone 1200, § 2, nn. 1 et 2]{.subtitle}
+:::
+
+[Pontifex, indutus rochetto et stola alba, vel Presbyter ab Ordinario delegatus, indutus superpelliceo et stola alba, accedit versus altare, et loco congruenti stans, benedicit aquam cum sale, cinere et vino, incipiens absolute exorcismum salis.]{.rubric}
+
+[E]{.lettrine}xorcízo te, creatúra salis, in nómine Dómini nostri Jesu Christi, qui Apóstolis suis ait: Vos <!-- pdf 395 (rit-02.pdf p. 95) = p. 387 -->[]{#pg-387}estis sal terræ, et per Apóstolum dicit: Sermo vester semper in grátia sale sit condítus; ut sancti ✠ ficéris ad consecratiónem hujus altáris, ad expelléndas omnes dǽmonum tentatiónes; et ómnibus, qui ex te súmpserint, sis ánimæ et córporis tutaméntum, sánitas, protéctio et confirmátio salútis. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+[Deinde dicit:]{.rubric}
+
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Deus, Pater omnípotens, qui hanc grátiam cǽlitus sali tribúere dignátus es, ut ex illo possint univérsa condíri, quæ homínibus ad escam procreásti, béne ✠ dic hanc creatúram salis, ad effugándum inimícum; et ei salúbrem medicínam immítte, ut profíciat suméntibus ad ánimæ et córporis sanitátem. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Tum procedit absolute ad exorcismum aquæ:]{.rubric}
+
+[E]{.lettrine}xorcízo te, creatúra aquæ, in nómine Dei Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti, ut repéllas diábolum a término justórum, ne sit in umbráculis hujus ecclésiæ et altáris. Et tu, Dómine Jesu Christe, infúnde Spíritum Sanctum in hanc ecclésiam tuam et altáre; ut profíciat ad sanitátem córporum animarúmque adorántium te, et magnificétur nomen tuum in géntibus: et incréduli corde convertántur ad te, et non hábeant álium Deum, præter te, Dóminum solum, qui ventúrus es judicáre vivos et mórtuos, et sǽculum per ignem. ℟. Amen.
+
+[Deinde dicit:]{.rubric}
+
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Deus, Pater omnípotens, statútor ómnium elementórum, qui per Jesum Christum, Fílium tu<!-- pdf 396 (rit-02.pdf p. 96) = p. 388 -->[]{#pg-388}um, Dóminum nostrum, eleméntum hoc aquæ in salútem humáni géneris esse voluísti, te súpplices deprecámur, ut, exaudítis oratiónibus nostris, eam tuæ pietátis aspéctu sanctí ✠ fices; atque ita ómnium spirítuum immundórum ab ea recédat incúrsio, ut ubicúmque fúerit in nómine tuo aspérsa, grátia tuæ benedictiónis advéniat, et mala ómnia, te propitiánte, procul recédant. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+[Tum dicit super cineres:]{.rubric}
+
+::: heading
+[Benedictio cinerum]{.blessing}
+:::
+
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens sempitérne Deus, parce pæniténtibus, propitiáre supplicántibus, et míttere dignéris sanctum Angelum tuum de cælis, qui bene ✠ dícat et sanctí ✠ ficet hos cíneres, ut sint remédium salúbre ómnibus, nomen sanctum tuum humíliter implorántibus, ac semetípsos pro consciéntia delictórum suórum accusántibus, ante conspéctum divínæ cleméntiæ tuæ facínora sua deplorántibus, vel sereníssimam pietátem tuam supplíciter obnixéque flagitántibus; et præsta, per invocatiónem sanctíssimi nóminis tui, ut quicúmque eos super se aspérserint, pro redemptióne peccatórum suórum, córporis sanitátem et ánimæ tutélam percípiant. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Tum accipit sal, et miscet cineri in modum crucis, dicens:]{.rubric}
+
+[C]{.lettrine}ommíxtio salis et cíneris páriter fiat. In nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti. ℟. Amen.
+
+[Deinde, accipiens pugillum de mixtura salis et cinerum, mittit in aquam in modum crucis, dicens:]{.rubric}
+
+[C]{.lettrine}ommíxtio salis, cíneris et aquæ páriter fiat. In nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti. ℟. Amen.
+
+<!-- pdf 397 (rit-02.pdf p. 97) = p. 389 -->[]{#pg-389}[Deinde dicit super vinum:]{.rubric}
+
+::: heading
+[Benedictio vini.]{.blessing}
+:::
+
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Jesu Christe, qui in Cana Galilǽæ ex aqua vinum fecísti, quique es vitis vera, multíplica super nos misericórdiam tuam; et bene ✠ dícere et sancti ✠ ficáre dignéris hanc creatúram vini, ut ubicúmque fusum fúerit, vel aspérsum, divínæ id benedictiónis tuæ opuléntia repleátur, et sanctificétur: Qui cum Patre, et Spíritu Sancto, vivis et regnas Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+[Deinde mittit in modum crucis vinum in aquam ipsam, dicens:]{.rubric}
+
+[C]{.lettrine}ommíxtio vini, salis, cíneris et aquæ páriter fiat. In nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti. ℟. Amen.
+
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens sempitérne Deus, creátor et conservátor humáni géneris, et dator grátiæ spirituális, ac largítor ætérnæ salútis, emítte Spíritum Sanctum tuum super hoc vinum cum aqua, sale et cínere mixtum; ut armátum cæléstis defensióne virtútis, ad consecratiónem hujus altáris tui profíciat. Per Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+[Postea cum præmissa aqua benedicta facit maltam, seu cæmentum, quod benedicit, dicens:]{.rubric}
+
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[S]{.lettrine}umme Deus, qui summa et média ímaque custódis, qui omnem creatúram intrínsecus ambiéndo <!-- pdf 398 (rit-02.pdf p. 98) = p. 390 -->[]{#pg-390}conclúdis, sanctí ✠ fica et béne ✠ dic has creatúras calcis et sábuli. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Cæmentum benedictum reservatur, et residuum aquæ benedictæ funditur in sacrarium.]{.rubric}
+
+[Deinde consecrator, accedens ad altare, signat pollice dexteræ manus ex Chrismate confessionem, id est sepulcrum altaris, a quo ablatæ sunt Reliquiæ, in quatuor angulis, faciens in singulis signum crucis, et dicens, dum unamquamque crucem facit:]{.rubric}
+
+[C]{.lettrine}onse ✠ crétur et sancti ✠ ficétur hoc sepúlcrum. In nómine Pa ✠ tris et Fí ✠ lii, et Spíritus ✠ Sancti. Pax huic dómui.
+
+[Deinde recondit ibi vasculum cum Reliquiis et aliis in eo inclusis veneranter, atque accipiens lapidem, seu tabulam, qua debet claudi sepulcrum, facit pollice crucem ex Chrismate subtus in medio ejus, dicens:]{.rubric}
+
+[C]{.lettrine}onse ✠ crétur et sancti ✠ ficétur hæc tábula (vel hic lapis), per istam unctiónem et Dei benedictiónem. In nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti. Pax tibi.
+
+[Et mox, cæmento benedicto adhibito, adjuvante, si opus sit, cæmentario, ponit et coaptat tabulam, seu lapidem, super sepulcrum, claudens illud, et dicit:]{.rubric}
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui ex ómnium cohabitatióne Sanctórum, ætérnum majestáti tuæ condis habitáculum, da ædificatióni tuæ increménta cæléstia: et præsta; ut quorum hic Relíquias pio amóre compléctimur, eórum semper méritis adjuvémur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Tunc, cæmentario adjuvante, cum eodem cæmento firmat ipsam tabulam, seu lapidem, super sepulcrum: deinde ipse facit crucem desuper ex Chrismate pollice dexteræ manus, dicens:]{.rubric}
+
+[S]{.lettrine}igné ✠ tur et sancti ✠ ficétur hoc altáre. In nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti. Pax tibi.
+
+* * *
+
+<!-- pdf 399 (rit-02.pdf p. 99) = p. 391 -->[]{#pg-391}![Sancti Petrus et Paulus Apostoli](images/head-0399.jpg){.plate}
+
+::: heading
+[DE BENEDICTIONIBUS]{.part #app-de-benedictionibus}
+
+[BENEDICTIONES NON RESERVATÆ]{.part #app-benedictiones-non-reservatae}
+:::
+
+::: heading
+[1]{.item #app-bnr-1}
+
+[BENEDICTIO POPULI CUM AQUA BENEDICTA]{.title #ordo-aspersionis-dominicalis}
+
+[diebus Dominicis impertienda]{.subtitle}
+:::
+
+[[S]{.lettrine}acerdos celebraturus, indutus pluviali coloris Officio convenientis, accedit ad Altare, et ibi ad gradus cum Ministris genuflexus, etiam Tempore Paschali, accipit a Diacono aspersorium, et primo ter aspergit Altare, deinde se, et erectus Ministros incipiens Antiphonam:]{.rubric} Aspérges me. [Et chorus prosequitur:]{.rubric} Dómine, hyssópo, etc., [ut infra. Interim Celebrans aspergit clerum, deinde populum, dicens submissa voce cum Ministris Psalmum]{.rubric} Miserére mei, Deus.
+
+::: chant
+![Cantus](images/chant/0399-1.png){.staves}
+
+[Antiphona]{.antiphon} [VII]{.mode} Aspérges me, \* Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealbábor.
+:::
+
+[Ps\. 50, 3]{.rubric} Miserére mei, Deus, secúndum magnam misericórdiam tuam. ℣. Glória Patri.
+
+[Et repetitur Antiphona]{.rubric} Aspérges me.
+
+[Hæc Antiphona prædicto modo dicitur ad aspersionem aquæ benedictæ in Dominicis per totum annum: excepta Dominica de Passione, et Dominica Palmarum, in quibus non <!-- pdf 400 (rit-02.pdf p. 100) = p. 392 -->[]{#pg-392}dicitur]{.rubric} Glória Patri; [sed post Psalmum]{.rubric} Miserére [repetitur immediate Antiphona]{.rubric} Aspérges me. [Excepto etiam Tempore Paschali, scilicet a Dominica Paschæ usque ad Pentecosten inclusive, quo tempore cantatur sequens]{.rubric}
+
+::: chant
+![Cantus](images/chant/0400-1.png){.staves}
+
+[Antiphona]{.antiphon} [VIII]{.mode} Vidi aquam \* egrediéntem de templo, a látere dextro, allelúja: et omnes, ad quos pervénit aqua ista, salvi facti sunt, et dicent: allelúja, allelúja.
+:::
+
+[Ps\. 117, 1]{.rubric} Confitémini Dómino, quóniam bonus: quóniam in sǽculum misericórdia ejus.
+
+℣. Glória Patri.
+
+[Repetitur Antiphona:]{.rubric} Vidi aquam egrediéntem.
+
+[In Dominica vero Trinitatis resumitur Antiphona]{.rubric} Aspérges me, Dómine, etc., [ut supra.]{.rubric}
+
+[In die sancto Paschæ, et Pentecostes, ubi est fons baptismalis, fit aspersio cum aqua pridie benedicta in fonte Baptismi, et ante infusionem Olei et Chrismatis accepta.]{.rubric}
+
+[Finita Antiphona supradicto modo, Sacerdos qui aspersit aquam, reversus ad Altare, stans ante gradus Altaris junctis manibus dicat:]{.rubric}
+
+℣. Osténde nobis, Dómine, misericórdiam tuam (T. P. Allelúja). \
+℟. Et salutáre tuum da nobis (T. P. Allelúja). \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[E]{.lettrine}xáudi nos, Dómine sancte, Pater omnípotens, ætérne Deus: et míttere dignéris sanctum Angelum tuum de cælis; qui custódiat, fóveat, prótegat, vísitet, atque deféndat omnes habitántes in hoc habitáculo. Per Christum, Dóminum nostrum. ℟. Amen.
+
+<!-- pdf 401 (rit-02.pdf p. 101) = p. 393 -->[]{#pg-393}
+
+::: heading
+[2]{.item #app-bnr-2}
+
+[BENEDICTIO VINI]{.title}
+
+[in Festo S. Joannis Apostoli et Evangelistæ]{.subtitle}
+:::
+
+[In Festo sancti Joannis Ap. et Evang., expleta omnino Missa majore, hoc est post ultimum Evangelium, Sacerdos, retentis omnibus paramentis, excepto manipulo, vinum a populo oblatum, in memoriam et honorem S. Joannis, qui venenum innocue sumpsit, benedicit hoc modo:]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[B]{.lettrine}ene ✠ dícere et conse ✠ cráre dignéris, Dómine Deus, déxtera tua hunc cálicem vini, et cujúslibet potus: et præsta; ut per mérita sancti Joánnis Apóstoli et Evangelístæ, omnes in te credéntes et de cálice isto bibéntes benedicántur, et protegántur. Et sicut beátus Joánnes de cálice bibens venénum, illǽsus omníno permánsit, ita omnes, hac die in honórem beáti Joánnis de cálice isto bibéntes, méritis ipsíus ab omni ægritúdine venéni, et nóxiis quibúsvis absolvántur, et córpore ac ánima se offeréntes, ab omni culpa liberéntur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+Béne ✠ dic, Dómine, hanc creatúram potus: ut sit remédium salutáre ómnibus suméntibus: et præsta per invocatiónem sancti nóminis tui; ut, quicúmque ex eo gustáverint, tam ánimæ quam córporis sanitátem te donánte percípiant. Per Christum, Dóminum nostrum. ℟. Amen.
+
+Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super hanc creatúram vini, et cujúslibet potus, et máneat semper. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+[¶ Quod si benedictio illa fiat privatim extra Missam, Sacerdos, superpelliceo et stola indutus, eam conficiat modo superius tradito.]{.rubric}
+
+<!-- pdf 402 (rit-02.pdf p. 102) = p. 394 -->[]{#pg-394}
+
+::: heading
+[3]{.item #app-bnr-3}
+
+[ALIA BENEDICTIO VINI]{.title}
+
+[in Festo S. Joannis Apostoli et Evangelistæ]{.subtitle}
+:::
+
+[In fine Missæ post Evangelium sancti Joannis,]{.rubric} In princípio erat Verbum, [dicitur:]{.rubric}
+
+::: heading
+[Psalmus 22]{.psalm #ps-22-p394}
+:::
+
+[D]{.lettrine}óminus regit me, et nihil mihi déerit: \* in loco páscuæ ibi me collocávit. \
+Super aquam refectiónis educávit me: \* ánimam meam convértit. \
+Dedúxit me super sémitas justítiæ, \* propter nomen suum. \
+Nam, et si ambulávero in médio umbræ mortis, non timébo mala: \* quóniam tu mecum es. \
+Virga tua, et báculus tuus: \* ipsa me consoláta sunt. \
+Parásti in conspéctu meo mensam, \* advérsus eos, qui tríbulant me. \
+Impinguásti in óleo caput meum: \* et calix meus inébrians quam præclárus est! \
+Et misericórdia tua subsequétur me \* ómnibus diébus vitæ meæ: \
+Et ut inhábitem in domo Dómini, \* in longitúdinem diérum. \
+Glória Patri.
+
+Kýrie, eléison. Christe, eléison. Kýrie, eléison. \
+Pater noster [secreto usque ad]{.rubric} \
+℣. Et ne nos indúcas in tentatiónem. \
+℟. Sed líbera nos a malo. \
+℣. Salvos fac servos tuos. \
+℟. Deus meus, sperántes in te. \
+℣. Mitte eis, Dómine, auxílium de sancto. \
+℟. Et de Sion tuére eos. \
+℣. Nihil profíciat inimícus in eis. \
+℟. Et fílius iniquitátis non appónat nocére eis. \
+℣. Et si mortíferum quid bíberint. \
+℟. Non eis nocébit. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+<!-- pdf 403 (rit-02.pdf p. 103) = p. 395 -->[]{#pg-395}Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine sancte, Pater omnípotens, ætérne Deus: qui Fílium tuum tibi coætérnum et consubstantiálem de cælis descéndere, et de sacratíssima Vírgine María in hoc témpore plenitúdinis incarnári temporáliter voluísti, ut ovem pérditam et errántem quǽreret, et in húmeris própriis ad ovíle reportáret; nec non ut eum, qui in latrónes íncidit, a vúlnerum suórum dolóre, infúndens ipsi vinum et óleum, curáret; béne ✠ dic et sanctí ✠ fica hoc vinum: quod de vite in potum hóminum produxísti, et præsta: ut, quisquis in hac sacra sollemnitáte de eo súmpserit vel bíberit, salútem ánimæ et córporis consequátur: et si in peregrinatióne fúerit, ab eódem, tua grátia mediánte, confortétur; ut via ejus in omni prosperitáte dirigátur. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Jesu Christe, qui te vitem veram, et sanctos Apóstolos tuos pálmites appellári, et de ómnibus te diligéntibus víneam eléctam plantáre voluísti; béne ✠ dic hoc vinum, et virtútem ei tuæ benedictiónis infúnde: ut, quicúmque ex eo súmpserit vel bíberit, intercedénte dilécto discípulo tuo Joánne Apóstolo et Evangelísta, síngulis morbis et venénis pestíferis effugátis, sanitátem inde córporis et ánimæ consequátur: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui humáno géneri panem in cibum, et vinum in potum procreásti, ut panis corpus confórtet, et vinum cor hóminis lætíficet; quique beáto Joánni prædilécto discípulo tuo tantam grátiam contulísti, ut non solum haustum venéni illǽsus eváderet, sed étiam in tua virtúte venéno prostrátos a morte resuscitáret: præsta ómnibus hoc vinum bibéntibus, ut spirituálem lætítiam et vitam cónsequi mereántur ætérnam. Per Dóminum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+<!-- pdf 404 (rit-02.pdf p. 104) = p. 396 -->[]{#pg-396}
+
+::: heading
+[4]{.item #app-bnr-4}
+
+[BENEDICTIO AURI, THURIS ET MYRRHÆ]{.title}
+
+[in Festo Epiphaniæ]{.subtitle}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[S]{.lettrine}úscipe, sancte Pater, a me indígno fámulo tuo hæc múnera, quæ in honórem nóminis tui sancti, et in títulum omnipoténtiæ tuæ majestátis, humíliter tibi óffero: sicut suscepísti sacrifícium Abel justi, et sicut éadem múnera a tribus Magis tibi quondam offeréntibus suscepísti.
+
+Exorcízo te, creatúra auri, thuris et myrrhæ, per Pa ✠ trem omnipoténtem, per Jesum ✠ Christum, Fílium ejus unigénitum, et per Spíritum ✠ Sanctum Paráclitum: ut a te discédat omnis fraus, dolus, et nequítia diáboli, et sis remédium salutáre humáno géneri contra insídias inimíci: et quicúmque divíno freti auxílio te in suis lóculis, dómibus, aut circa se habúerint, per virtútem et mérita Dómini et Salvatóris nostri, ac intercessiónem ejus sanctíssimæ Genetrícis et Vírginis Maríæ, ac eórum, qui hódie simílibus munéribus Christum Dóminum veneráti sunt, omniúmque Sanctórum, ab ómnibus perículis ánimæ et córporis liberéntur, et bonis ómnibus pérfrui mereántur. ℟. Amen.
+
+[D]{.lettrine}eus invisíbilis et interminábilis, pietátem tuam per sanctum et treméndum Fílii tui nomen, supplíciter deprecámur: ut in hanc creatúram auri, thuris, myrrhæ bene ✠ dictiónem ac operatiónem tuæ virtútis infúndas: ut, qui ea penes se habúerint, ab omni ægritúdinis et læsiónis incúrsu tuti sint; et omnes morbos córporis et ánimæ effúgiant, nullum dominétur eis perículum, et læti, ac incólumes tibi in Ecclésia tua desérviant: Qui in Trinitáte perfécta vivis et regnas Deus per ómnia sǽcula sæculórum. ℟. Amen.
+
+<!-- pdf 405 (rit-02.pdf p. 105) = p. 397 -->[]{#pg-397}Et benedíctio Dei omnipoténtis, Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti, descéndat super hanc creatúram auri, thuris et myrrhæ, et máneat semper. ℟. Amen.
+
+[Et aspergantur aqua benedicta.]{.rubric}
+
+::: heading
+[5]{.item #app-bnr-5}
+
+[BENEDICTIO CRETÆ]{.title}
+
+[in Festo Epiphaniæ]{.subtitle}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+[B]{.lettrine}éne ✠ dic, Dómine Deus, creatúram istam cretæ: ut sit salutáris humáno géneri; et præsta per invocatiónem nóminis tui sanctíssimi, ut, quicúmque ex ea súmpserint, vel in ea in domus suæ portis scrípserint nómina sanctórum tuórum Gásparis, Melchióris et Baltássar, per eórum intercessiónem et mérita, córporis sanitátem, et ánimæ tutélam percípiant. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+::: heading
+[6]{.item #app-bnr-6}
+
+[BENEDICTIO DOMORUM]{.title}
+
+[in Festo Epiphaniæ]{.subtitle}
+:::
+
+[In ingressu:]{.rubric} ℣. Pax huic dómui. \
+℟. Et ómnibus habitántibus in ea.
+
+[Antiphona]{.antiphon} Ab Oriénte venérunt Magi in Béthlehem, adoráre Dóminum: et apértis thesáuris suis pretiósa múnera obtulérunt, aurum Regi magno, thus Deo vero, myrrham sepultúræ ejus. Allelúja.
+
+::: heading
+[Canticum beatæ Mariæ Virginis]{.canticle #magnificat-p397}
+
+[Luc. 1, 46-55]{.citation}
+:::
+
+[M]{.lettrine}agníficat \* ánima mea Dóminum: \
+Et exsultávit spíritus meus \* in Deo, salutári meo. \
+Quia respéxit humilitátem ancíllæ suæ: \* ecce enim, ex hoc beátam me dicent omnes generatiónes. \
+<!-- pdf 406 (rit-02.pdf p. 106) = p. 398 -->[]{#pg-398}Quia fecit mihi magna qui potens est: \* et sanctum nomen ejus. \
+Et misericórdia ejus a progénie in progénies \* timéntibus eum. \
+Fecit poténtiam in bráchio suo: \* dispérsit supérbos mente cordis sui. \
+Depósuit poténtes de sede, \* et exaltávit húmiles. \
+Esuriéntes implévit bonis: \* et dívites dimísit inánes. \
+Suscépit Israel, púerum suum, \* recordátus misericórdiæ suæ. \
+Sicut locútus est ad patres nostros, \* Abraham, et sémini ejus in sǽcula. \
+Glória Patri.
+
+[Interea aspergitur, et incensatur domus, et in fine repetitur Antiphona:]{.rubric} Ab oriénte venérunt, etc.
+
+Pater noster [secreto usque ad]{.rubric} \
+℣. Et ne nos indúcas in tentatiónem. \
+℟. Sed líbera nos a malo. \
+℣. Omnes de Saba vénient. \
+℟. Aurum et thus deferéntes. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui hodiérna die Unigénitum tuum géntibus stella duce revelásti: concéde propítius; ut, qui jam te ex fide cognóvimus, usque ad contemplándam spéciem tuæ celsitúdinis perducámur. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+[Responsorium]{.responsory} Illumináre, illumináre, Jerúsalem, quia venit lux tua: et glória Dómini super te orta est, Jesus Christus ex María Vírgine.
+
+℣. Et ambulábunt gentes in lúmine tuo: et reges in splendóre ortus tui. \
+℟. Et glória Dómini super te orta est.
+
+Orémus. [Oratio]{.oration}
+
+[B]{.lettrine}éne ✠ dic, Dómine, Deus omnípotens, locum istum (vel domum istam): ut sit in eo (ea) sánitas, cástitas, victóriæ virtus, humílitas, bónitas, et mansue<!-- pdf 407 (rit-02.pdf p. 107) = p. 399 -->[]{#pg-399}túdo, plenitúdo legis, et gratiárum áctio Deo Patri, et Fílio, et Spirítui Sancto; et hæc benedíctio máneat super hunc locum (vel hanc domum), et super habitántes in eo (ea). Per Christum, Dóminum nostrum. ℟. Amen.
+
+::: heading
+[7]{.item #app-bnr-7}
+
+[BENEDICTIO CANDELARUM]{.title}
+
+[in Festo S. Blasii Episcopi et Martyris]{.subtitle}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens et mitíssime Deus, qui ómnium mundi rerum diversitátes solo Verbo creásti, et ad hóminum reformatiónem illud idem Verbum, per quod facta sunt ómnia, incarnári voluísti: qui magnus es, et imménsus, terríbilis atque laudábilis, ac fáciens mirabília: pro cujus fídei confessióne gloriósus Martyr et Póntifex Blásius, diversórum tormentórum génera non pavéscens, martýrii palmam felíciter est adéptus: quique eídem, inter céteras grátias, hanc prærogatívam contulísti, ut, quoscúmque gútturis morbos tua virtúte curáret; majestátem tuam supplíciter exorámus, ut non inspéctu reátus nostri, sed ejus placátus méritis et précibus, hanc ceræ creatúram bene ✠ dícere, ac sancti ✠ ficáre tua venerábili pietáte dignéris, tuam grátiam infundéndo; ut omnes, quorum colla per eam ex bona fide tacta fúerint, a quocúmque gútturis morbo ipsíus passiónis méritis liberéntur, et in Ecclésia sancta tua sani et hílares tibi gratiárum réferant actiónes, laudéntque nomen tuum gloriósum, quod est benedíctum in sǽcula sæculórum. Per Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+[Et aspergantur aqua benedicta.]{.rubric}
+
+[Deinde Sacerdos duos cereos in modum crucis aptatos apponit sub mento gutturi singulorum, qui benedicendi sunt, ipsis ante Altare genuflectentibus, dicens:]{.rubric}
+
+<!-- pdf 408 (rit-02.pdf p. 108) = p. 400 -->[]{#pg-400}Per intercessiónem sancti Blásii, Epíscopi et Mártyris, líberet te Deus a malo gútturis, et a quólibet álio malo. In nómine Patris, et Fílii, ✠ et Spíritus Sancti. ℟. Amen.
+
+::: heading
+[8]{.item #app-bnr-8}
+
+[BENEDICTIO PANIS, VINI, AQUÆ ET FRUCTUUM]{.title}
+
+[contra gutturis ægritudinem in Festo S. Blasii Episcopi et Martyris]{.subtitle}
+
+[(Approbata a S. R. C. die 25 Sept. 1883)]{.approval}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[S]{.lettrine}alvátor mundi Deus, qui hodiérnam diem beatíssimi Blásii martýrio consecrásti, quique eídem inter céteras grátias, hanc prærogatívam contulísti, ut, quoscúmque gútturis morbos tua virtúte curáret: ineffábilem misericórdiam tuam supplíciter exorámus, et pétimus; ut hos panes, vinum, aquam et fructus, quæ plebs fidélis tibi devóte hódie ad sanctificándum áttulit, tua pietáte bene ✠ dícere et sancti ✠ ficáre dignéris: ut, qui ex his gustáverint, ab omni gútturis plaga, et quavis ália ánimæ et córporis infirmitáte, méritis et intercessióne ejúsdem beáti Blásii Mártyris tui atque Pontíficis, plenam recípiant sanitátem: Qui vivis et regnas Deus in sǽcula sæculórum. ℟. Amen.
+
+[Et aspergantur aqua benedicta.]{.rubric}
+
+::: heading
+[9]{.item #app-bnr-9}
+
+[BENEDICTIO CRUCIUM]{.title}
+
+[in agris, vineis, etc., plantandarum quæ fit in Festo Inventionis S. Crucis vel Dominica proxima]{.subtitle}
+
+[(Approbata a S. R. C. die 10 Febr. 1888)]{.approval}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+<!-- pdf 409 (rit-02.pdf p. 109) = p. 401 -->[]{#pg-401}℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens sempitérne Deus, Pater totíus consolatiónis et pietátis, per unigéniti Fílii tui Dómini nostri Jesu Christi acerbíssimæ Passiónis méritum, quam pro nobis peccatóribus in ligno Crucis sustinére dignátus est: béne ✠ dic has Cruces, quas tui fidéles in hortis, víneis, agris, aliísve locis plantándas áfferunt, ut a prǽdiis quibus defíxæ fúerint, fragor absit grándinum, procélla túrbinum, ímpetus tempestátum, et omnis infestátio inimíci: quátenus eórum fructus ad maturitátem perdúcti, in tui nóminis honórem colligántur a sperántibus in virtúte sanctæ Crucis ejúsdem Fílii tui Dómini nostri Jesu Christi, qui tecum vivit et regnat in sǽcula sæculórum. ℟. Amen.
+
+[Et aspergantur aqua benedicta.]{.rubric}
+
+::: heading
+[10]{.item #app-bnr-10}
+
+[BENEDICTIO ROGI]{.title}
+
+[quæ fit a Clero extra ecclesiam in Vigilia Nativitatis S. Joannis Baptistæ]{.subtitle}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Deus, Pater omnípotens, lumen indefíciens, qui es cónditor ómnium lúminum: novum hunc ignem sanctí ✠ fica, et præsta; ut ad te, qui es lumen indefíciens, puris méntibus post hujus sǽculi calíginem perveníre valeámus. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergatur aqua benedicta. Deinde a Clero cantetur sequens Hymnus:]{.rubric}
+
+[U]{.lettrine}t queant laxis resonáre fibris \
+Mira gestórum fámuli tuórum, \
+<!-- pdf 410 (rit-02.pdf p. 110) = p. 402 -->[]{#pg-402}Solve pollúti lábii reátum, \
+Sancte Joánnes.
+
+Núntius celso véniens Olýmpo, \
+Te patri magnum fore nascitúrum, \
+Nomen, et vitæ sériem geréndæ, \
+Ordine promit.
+
+Ille promíssi dúbius supérni, \
+Pérdidit promptæ módulos loquélæ; \
+Sed reformásti génitus perémptæ \
+Organa vocis.
+
+Ventris obstrúso récubans cubíli, \
+Sénseras Regem thálamo manéntem; \
+Hinc parens nati méritis utérque \
+Abdita pandit.
+
+Sit decus Patri, genitǽque Proli, \
+Et tibi compar utriúsque virtus \
+Spíritus semper, Deus unus, omni \
+Témporis ævo. Amen.
+
+℣. Fuit homo missus a Deo. \
+℟. Cui nomen erat Joánnes.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui præséntem diem honorábilem nobis in beáti Joánnis nativitáte fecísti: da pópulis tuis spirituálium grátiam gaudiórum; et ómnium fidélium mentes dírige in viam salútis ætérnæ. Per Christum, Dóminum nostrum. ℟. Amen.
+
+::: heading
+[11]{.item #app-bnr-11}
+
+[BENEDICTIO HERBARUM]{.title}
+
+[in Festo Assumptionis B. Mariæ V.]{.subtitle}
+:::
+
+[Absoluta aspersione, si Festum venerit in Dominica, alioquin immediate ante Missam, Sacerdos stans ante Altare, conversus ad populum tenentem herbas vel fructus, dicit voce intellegibili:]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram.
+
+<!-- pdf 411 (rit-02.pdf p. 111) = p. 403 -->[]{#pg-403}
+
+::: heading
+[Psalmus 64]{.psalm #ps-64-p403}
+:::
+
+[T]{.lettrine}e decet hymnus, Deus, in Sion: \* et tibi reddétur votum in Jerúsalem. \
+Exáudi oratiónem meam: \* ad te omnis caro véniet. \
+Verba iniquórum prævaluérunt super nos: \* et impietátibus nostris tu propitiáberis. \
+Beátus, quem elegísti, et assumpsísti: \* inhabitábit in átriis tuis. \
+Replébimur in bonis domus tuæ: \* sanctum est templum tuum, mirábile in æquitáte. \
+Exáudi nos, Deus, salutáris noster, \* spes ómnium fínium terræ, et in mari longe. \
+Prǽparans montes in virtúte tua, accínctus poténtia: \* qui contúrbas profúndum maris sonum flúctuum ejus. \
+Turbabúntur gentes, et timébunt qui hábitant términos a signis tuis: \* éxitus matutíni, et véspere delectábis. \
+Visitásti terram, et inebriásti eam: \* multiplicásti locupletáre eam. \
+Flumen Dei replétum est aquis, parásti cibum illórum: \* quóniam ita est præparátio ejus. \
+Rivos ejus inébria, multíplica genímina ejus: \* in stillicídiis ejus lætábitur gérminans. \
+Benedíces corónæ anni benignitátis tuæ: \* et campi tui replebúntur ubertáte. \
+Pinguéscent speciósa desérti: \* et exsultatióne colles accingéntur. \
+Indúti sunt aríetes óvium, et valles abundábunt fruménto: \* clamábunt, étenim hymnum dicent. \
+Glória Patri.
+
+℣. Dóminus dabit benignitátem. \
+℟. Et terra nostra dabit fructum suum. \
+℣. Rigans montes de superióribus suis. \
+℟. De fructu óperum tuórum satiábitur terra. \
+℣. Prodúcens fænum juméntis. \
+℟. Et herbam servitúti hóminum. \
+℣. Ut edúcas panem de terra. \
+℟. Et vinum lætíficet cor hóminis. \
+℣. Ut exhílaret fáciem in óleo. \
+℟. Et panis cor hóminis confírmet. \
+℣. Misit verbum suum, et sanávit eos. \
+℟. Et erípuit eos de ómnibus interitiónibus eórum. \
+<!-- pdf 412 (rit-02.pdf p. 112) = p. 404 -->[]{#pg-404}℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens sempitérne Deus, qui cælum, terram, mare, visibília et invisibília verbo tuo ex níhilo creásti, quique herbas, arborésque ad usus hóminum animaliúmque terram gígnere, et unumquódque juxta seméntem in semetípso fructum habére præcepísti; atque non solum ut herbæ animántibus ad victum, sed ægris étiam corpóribus prodéssent ad medicaméntum, tua ineffábili pietáte concessísti: te súpplici mente et ore deprecámur, ut has divérsi géneris herbas et fructus tua cleméntia bene ✠ dícas, et supra naturálem a te índitam virtútem, eis benedictiónis tuæ novæ grátiam infúndas; ut ad usum homínibus et juméntis in nómine tuo applicátæ, ómnium morbórum et adversitátum efficiántur præsídium. Per Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui per Móysen fámulum tuum mandásti fíliis Israel, ut manípulos novórum frúctuum benedicéndos deférrent ad sacerdótes, tolleréntque fructus árboris pulchérrimæ, et lætaréntur coram te Dómino Deo suo: adésto propítius invocatiónibus nostris, et infúnde tuæ bene ✠ dictiónis abundántiam super nos, et super manípulos novárum frugum, novárum herbárum, et frúctuum collectiónem, quæ cum gratiárum actióne tibi repræsentámus, et in nómine tuo in hac sollemnitáte bene ✠ dícimus; et concéde, ut homínibus, pecóribus, pecúdibus et juméntis contra morbos, pestes, úlcera, malefícia, incantatiónes, venefícia serpéntum, et aliórum venenosórum animálium et bestiárum morsus, nec non quæcúmque venéna, remédium præstent; atque contra diabólicas illusiónes, et machinatiónes, et fraudes tutámen ferant, in quocúmque loco pósitum vel portátum aut hábitum áliquid ex eis fúerit: quátenus cum manípulis bonórum óperum, <!-- pdf 413 (rit-02.pdf p. 113) = p. 405 -->[]{#pg-405}méritis beátæ Maríæ Vírginis, cujus assumptiónis festum cólimus, quo ipsa assúmpta est, súscipi mereámur. Per Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui virgam Jesse, Genetrícem Fílii tui Dómini nostri Jesu Christi, hodiérna die ad cælórum fastígia ídeo evexísti, ut per ejus suffrágia et patrocínia fructum ventris illíus, eúndem Fílium tuum, mortalitáti nostræ communicáres: te súpplices exorámus; ut ejúsdem Fílii tui virtúte, ejúsque Genetrícis glorióso patrocínio, istórum terræ frúctuum præsídiis per temporálem ad ætérnam salútem disponámur. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super has creatúras, et máneat semper. ℟. Amen.
+
+[Et aspergantur aqua benedicta, et thurificentur.]{.rubric}
+
+::: heading
+[12]{.item #app-bnr-12}
+
+[BENEDICTIO SEMINUM ET SEGETUM]{.title}
+
+[in Festo Nativitatis B. Mariæ Virg.]{.subtitle}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine sancte, Pater omnípotens, sempitérne Deus: pétimus ac rogámus, ut hos fructus ségetum ac séminum tuis serénis óculis, hilaríque vultu aspícere dignéris: et sicut testátus es Móysi fámulo tuo in terra Ægýpti, dicens: Dic fíliis Israel, cum ingréssi fúerint terram promissiónis, quam eis <!-- pdf 414 (rit-02.pdf p. 114) = p. 406 -->[]{#pg-406}dabo, ut primítias frúctuum suórum ófferant sacerdótibus, et erunt benedícti; sic et nos rogámus te, Dómine, ut per auxílium misericórdiæ tuæ emíttas super hunc fructum ségetum déxteræ tuæ bene ✠ dictiónem, quem ad exhibéndum proférre dignéris, ut non súbruat grando, nec áëris inundátio extérminet, sed semper incólumis permáneat, propter usum animárum et córporum, et ad bene abundántem et pleníssimam maturitátem perdúcere dignéris: Qui in Trinitáte perfécta vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens sempitérne Deus, cæléstis verbi seminátor et cultor, qui nostri cordis áream spiritálibus rastris exérces: adésto propítius précibus nostris, et super agros, quibus si fúerint sémina ínsita, tuam largam benedictiónem infúnde, ac ab eis omnem vim procellárum grátia tuæ defensiónis avérte; ut omnis hic fructus et tua bene ✠ dictióne repleátur, et ad hórrea sine impediménto pervéniat. Per Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+[Et aspergantur aqua benedicta, et, si fieri potest, thurificentur.]{.rubric}
+
+::: heading
+[13]{.item #app-bnr-13}
+
+[BENEDICTIO INSTRUMENTORUM ORGANI IN ECCLESIA]{.title}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram.
+
+::: heading
+[Psalmus 150]{.psalm #ps-150-p406}
+:::
+
+[L]{.lettrine}audáte Dóminum in sanctis ejus: \* laudáte eum in firmaménto virtútis ejus. \
+Laudáte eum in virtútibus ejus: \* laudáte eum secúndum multitúdinem magnitúdinis ejus. \
+Laudáte eum in sono tubæ: \* laudáte eum in psaltério, et cíthara. \
+Laudáte eum in týmpano, et choro: \* laudáte eum in chordis, et órgano. \
+<!-- pdf 415 (rit-02.pdf p. 115) = p. 407 -->[]{#pg-407}Laudáte eum in cýmbalis benesonántibus: laudáte eum in cýmbalis jubilatiónis: \* omnis spíritus laudet Dóminum. \
+Glória Patri.
+
+℣. Laudáte Dóminum in týmpano et choro. \
+℟. Laudáte eum in chordis et órgano. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui per Móysen fámulum tuum tubas ad canéndum super sacrifíciis, nómini tuo offeréndis, fácere præcepísti, quique per fílios Israel in tubis et cýmbalis laudem tui nóminis decantári voluísti: béne ✠ dic, quǽsumus, hoc instruméntum órgani, cúltui tuo dedicátum; et præsta, ut fidéles tui in cánticis spirituálibus jubilántes in terris, ad gáudia ætérna perveníre mereántur in cælis. Per Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+::: heading
+[14]{.item #app-bnr-14}
+
+[BENEDICTIO VEXILLI PROCESSIONALIS]{.title}
+
+[cujuslibet Societatis]{.subtitle}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Jesu Christe, cujus Ecclésia est véluti castrórum ácies ordináta: béne ✠ dic hoc vexíllum; ut omnes sub eo tibi Dómino Deo exercítuum militántes, per intercessiónem beáti N. (vel beátæ N.) inimícos suos visíbiles et invisíbiles in hoc sǽculo superáre, et post victóriam in cælis triumpháre mereántur. Per te, Jesu Christe: Qui vivis et regnas cum Deo Patre et Spíritu Sancto, in sǽcula sæculórum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+<!-- pdf 416 (rit-02.pdf p. 116) = p. 408 -->[]{#pg-408}
+
+::: heading
+[15]{.item #app-bnr-15}
+
+[BENEDICTIO METALLI PRO CAMPANA]{.title}
+
+[dum ære conflatur]{.subtitle}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Deus omnípotens, qui creatúris étiam inanimátis hunc honórem tríbuis, ut ad cultum tuum destinéntur: tuam, quǽsumus, bene ✠ dictiónem effúnde super hoc metállum; et præsta, ut, cum jam in rívulos ignítos prófluet, tua dirigénte déxtera et protegénte grátia, apte et conveniénter disponátur ad efformándum tintinnábulum, quo (efformánda tintinnábula, quibus) fidéles ad laudem et glóriam nóminis tui in ecclésia congregéntur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+[Postquam autem feliciter completum fuerit opus, Sacerdos dicit:]{.rubric}
+
+::: heading
+[Psalmus 116]{.psalm #ps-116-p408}
+:::
+
+[L]{.lettrine}audáte Dóminum, omnes gentes: \* laudáte eum, omnes pópuli: \
+Quóniam confirmáta est super nos misericórdia ejus: \* et véritas Dómini manet in ætérnum. \
+Glória Patri. \
+Sicut erat.
+
+[Postea adjungit Orationem sequentem:]{.rubric}
+
+Orémus. [Oratio]{.oration}
+
+[A]{.lettrine}ctiónes nostras, quǽsumus, Dómine, aspirándo prǽveni, et adjuvándo proséquere: ut cuncta nostra orátio et operátio a te semper incípiat, et per te cœpta finiátur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+::: heading
+[16]{.item #app-bnr-16}
+
+[BENEDICTIO ORATORII PRIVATI SEU DOMESTICI]{.title}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+<!-- pdf 417 (rit-02.pdf p. 117) = p. 409 -->[]{#pg-409}Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui loca nómini tuo dicánda sanctíficas, effúnde super hanc oratiónis domum grátiam tuam: ut ab ómnibus hic nomen tuum invocántibus auxílium tuæ misericórdiæ sentiátur. Per Dóminum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+::: heading
+[17]{.item #app-bnr-17}
+
+[BENEDICTIO OFFICINÆ LIBRARIÆ ET MACHINÆ TYPOGRAPHICÆ]{.title}
+
+[(Approbata a S. R. C. die 12 Maji 1909)]{.approval}
+:::
+
+[Sacerdos stans ad valvas, dicit:]{.rubric}
+
+[A]{.lettrine}ctiónes nostras, quǽsumus, Dómine, aspirándo prǽveni, et adjuvándo proséquere: ut cuncta nostra orátio et operátio a te semper incípiat, et per te cœpta finiátur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Ingrediens dicit:]{.rubric}
+
+℣. Pax huic dómui. \
+℟. Et ómnibus habitántibus in ea.
+
+[Deinde, dicens Antiphonam]{.rubric} [Aspérges me, Dómine](#ordo-aspersionis-dominicalis), etc., [varias officinæ partes aqua benedicta aspergit, usquedum perveniat ad aulam principalem ejusdem, ubi sistit et dicit:]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Jesu Christe, qui dixísti discípulis tuis: In quamcúmque domum intravéritis, salutáte eam, dicéntes: Pax huic dómui: véniat, quǽsumus, pax illa super hanc domum et officínam ad libros impriméndos (evulgándos) præparátam, et super omnes degéntes in ea; et cunctos, Dómine, in ea laborántes ab omni calamitáte ánimæ et córporis erípere et liberáre dignéris; reple scriptóres, rectóres et operários spíritu sciéntiæ, consílii et fortitúdinis, et adímple eos spíritu timóris tui, ut mandáta Ecclésiæ fidé<!-- pdf 418 (rit-02.pdf p. 118) = p. 410 -->[]{#pg-410}liter custodiéntes, tibi digne et próximo suo salutáriter váleant inservíre. Béne ✠ dic ergo, bone Jesu, qui es via, véritas et vita, hunc locum, et præsta, ut omnes illum inhabitántes, intercedénte gloriósa et immaculáta Vírgine matre tua María, ad immarcescíbilem glóriæ corónam felíciter pervéniant: Qui vivis et regnas Deus per ómnia sǽcula sæculórum. ℟. Amen.
+
+[Deinde benedicit instrumenta et machinas, dicens:]{.rubric}
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Deus, únice fons scientiárum, qui hóminum ingénium ita illumináre dignátus es, ut nova artificiósa instruménta invenírent ad páginas typis scribéndas; béne ✠ dic, quǽsumus, has máchinas (hanc máchinam), ut per libros ad utilitátem nostram prodeúntes nihil áliud te opitulánte discámus, præter sciéntiam tuam, quæ vere ducit ad vitam. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergantur aqua benedicta. Finita aspersione, Sacerdos dicit:]{.rubric}
+
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[E]{.lettrine}xáudi nos, Dómine sancte, Pater omnípotens, ætérne Deus; et míttere dignéris sanctum Angelum tuum de cælis, qui custódiat, fóveat, prótegat, vísitet atque deféndat omnes in hac domo habitántes. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Si benedicenda sit tantum officina libraria, omittitur secunda Oratio cum aspersione pro instrumentis et machinis. Quando autem benedicenda sint solummodo instrumenta vel machinæ, præmissis versiculis:]{.rubric} Adjutórium nostrum, etc., [et]{.rubric} Dóminus vobíscum, etc., [adhibetur tantum secunda Oratio cum aspersione.]{.rubric}
+
+::: heading
+[18]{.item #app-bnr-18}
+
+[BENEDICTIO BIBLIOTHECÆ]{.title}
+
+[(Approbata a S. R. C. die 23 Julii 1924)]{.approval}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+<!-- pdf 419 (rit-02.pdf p. 119) = p. 411 -->[]{#pg-411}Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, scientiárum Dóminus, bene ✠ dictiónem tuam super hanc bibliothécam benígnus infúnde; ut ipsa ab incéndiis aliísque perículis tuta consístat, et in dies congruénter augeátur, et omnes qui vel offícii vel studiórum ratióne huc convéniunt, in divinárum humanarúmque rerum sciéntia tuíque páriter dilectióne profíciant. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+::: heading
+[19]{.item #app-bnr-19}
+
+[BENEDICTIO ARCHIVI]{.title}
+
+[(Approbata a S. R. C. die 23 Julii 1924)]{.approval}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, veritátis et justítiæ amátor, super hoc archívum, rerum gestárum documéntis juriúmque instruméntis a témporum hominúmque injúria servándis constrúctum, bene ✠ dictiónem tuam benígnus infúnde; ut ab incéndiis aliísque perículis tutum consístat, et omnes qui huc studiórum ratióne convéniunt, veritáti et justítiæ hauriéndæ fidéliter incúmbant, in tuíque dilectióne profíciant. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+::: heading
+[20]{.item #app-bnr-20}
+
+[BENEDICTIO DOMUS SCHOLARIS]{.title}
+:::
+
+[Sacerdos ingrediens aspergat cubicula aqua benedicta, dicens:]{.rubric}
+
+℣. Pax huic dómui. \
+℟. Et ómnibus habitántibus in ea. \
+<!-- pdf 420 (rit-02.pdf p. 120) = p. 412 -->[]{#pg-412}℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Jesu Christe, qui Apóstolis tuis præcepísti, ut, in quamcúmque domum intrárent, pacem illi adprecaréntur, sancti ✠ fica, quǽsumus, per ministérium nostrum hanc domum púeris (vel puéllis) educándis destinátam; effúnde super eam tuæ bene ✠ dictiónis et pacis abundántiam, fiat eis salus, sicut dómui Zachǽi, te intránte, facta est; manda Angelis tuis, ut eam custódiant, et ab ea omnem inimíci repéllant potestátem; reple docéntes in ea spíritu sciéntiæ, sapiéntiæ et timóris tui; discéntes cælésti grátia fove, ut, quæ salutáriter edocéntur, intelléctu cápiant, corde retíneant, ópere exsequántur; atque omnes habitatóres ejus virtútum ómnium opéribus tibi pláceant, ut in ætérnam domum in cælis aliquándo récipi mereántur. Per te, Jesu Christe, Salvátor mundi, qui vivis et regnas Deus in sǽcula sæculórum. ℟. Amen.
+
+::: heading
+[21]{.item #app-bnr-21}
+
+[ALIA BENEDICTIO DOMUS SCHOLARIS]{.title}
+:::
+
+[Die Dominicali vel festiva, a Parocho et Patrono constituta et rite promulgata, Officians et qui adsunt Sacerdotes et Ministri, in domo parœciali, vel, si in loco, ubi schola benedicenda sit, domus parœcialis non adsit, in aliqua alia decenti domo, paramentis coloris albi induti, omnibus bene paratis, hora statuta, præcedente scholari juventute cum vexillo suo, choro et Subdiacono cum Cruce, et sequente Patrono vel ejus commissario, cum reliquis fidelibus ad hanc sollemnitatem invitatis, bono ordine in sollemni processione, sub pulsu campanarum et cantu Litaniarum ad omnes Sanctos vel piorum Hymnorum, ex domo parœciali in ecclesiam se conferunt, ubi Officians ad aram majorem in infimo gradu genuflexus, tono consueto intonat sequentem Hymnum, quem chorus prosequitur. Quod si nulla ecclesia sit in loco, sequentia dicantur in domo, e qua egrediuntur.]{.rubric}
+
+::: heading
+[Hymnus]{.hymn #veni-creator-p412}
+:::
+
+[V]{.lettrine}eni, Creátor Spíritus, \
+Mentes tuórum vísita, \
+<!-- pdf 421 (rit-02.pdf p. 121) = p. 413 -->[]{#pg-413}Imple supérna grátia, \
+Quæ tu creásti péctora.
+
+Qui díceris Paráclitus, \
+Altíssimi donum Dei, \
+Fons vivus, ignis, cáritas, \
+Et spiritális únctio.
+
+Tu septifórmis múnere, \
+Dígitus Patérnæ déxteræ, \
+Tu rite promíssum Patris, \
+Sermóne ditans gúttura.
+
+Accénde lumen sénsibus, \
+Infúnde amórem córdibus, \
+Infírma nostri córporis \
+Virtúte firmans pérpeti.
+
+Hostem repéllas lóngius, \
+Pacémque dones prótinus: \
+Ductóre sic te prǽvio \
+Vitémus omne nóxium.
+
+Per te sciámus da Patrem, \
+Noscámus atque Fílium: \
+Teque utriúsque Spíritum \
+Credámus omni témpore.
+
+Deo Patri sit glória, \
+Et Fílio, qui a mórtuis \
+Surréxit, ac Paráclito, \
+In sæculórum sǽcula. Amen.
+
+[Hoc finito, cantatur:]{.rubric}
+
+℣. Kýrie, eléison. ℟. Christe, eléison. ℣. Kýrie, eléison. \
+Pater noster [secreto usque ad]{.rubric} \
+℣. Et ne nos indúcas in tentatiónem. \
+℟. Sed líbera nos a malo. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui corda fidélium Sancti Spíritus illustratióne docuísti: da nobis in eódem Spíritu recta sápere, et de ejus semper consolatióne gaudére.
+
+<!-- pdf 422 (rit-02.pdf p. 122) = p. 414 -->[]{#pg-414}[D]{.lettrine}eus, cui omne cor patet, et omnis volúntas lóquitur, et quem nullum latet secrétum: purífica per infusiónem Sancti Spíritus cogitatiónes cordis nostri; ut hanc nostram benedictiónem digne perfícere, et tuis fidélibus perínde optátam salútem procuráre valeámus.
+
+[A]{.lettrine}ctiónes nostras, quǽsumus, Dómine, aspirándo prǽveni, et adjuvándo proséquere: ut cuncta nostra orátio et operátio a te semper incípiat, et per te cœpta finiátur. Per Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+℣. Sínite párvulos veníre ad me. \
+℟. Tálium est enim regnum cælórum.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens sempitérne Deus, te supplíciter deprecámur, ut respícere dignéris super infántulos tuos: infúnde in corda eórum grátiam Spíritus Sancti; ut per eúndem illumináti et edócti sciant, quid accéptum sit coram te omni témpore, et profíciant sapiéntia, ætáte et grátia. Per Christum, Dóminum nostrum. ℟. Amen.
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+[Diaconus: ℣.]{.rubric} Procedámus in pace. \
+℟. In nómine Christi. Amen.
+
+[Nunc Officians in processione sollemni, sub cantu scholaris juventutis et pulsu campanarum, vadit ad scholam benedicendam. Quo cum pervenerit, stans ante januam exteriorem, cantat solus:]{.rubric}
+
+℣. Pax huic dómui. \
+℟. Et ómnibus habitántibus in ea.
+
+[Tunc intonat Antiphonam:]{.rubric} []{#asperges-domus-scholaris}Aspérges me. [Et chorus prosequitur tono Psalmi:]{.rubric}
+
+Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealbábor.
+
+Miserére mei, Deus, secúndum magnam misericórdiam tuam.
+
+<!-- pdf 423 (rit-02.pdf p. 123) = p. 415 -->[]{#pg-415}Glória Patri, et Fílio, et Spirítui Sancto.
+
+Sicut erat in princípio, et nunc, et semper: et in sǽcula sæculórum. ℟. Amen.
+
+[Deinde repetitur Antiph.]{.rubric} Aspérges me, Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealbábor.
+
+[Interim dum hæc cantantur, Officians aspergit parietes exteriores, saltem in anteriori parte, aqua benedicta.]{.rubric}
+
+[His finitis, cantat:]{.rubric}
+
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens et miséricors Deus, qui sacerdótibus tuis tantam præ céteris grátiam contulísti, ut, quidquid in tuo nómine digne, perfectéque ab iis ágitur, a te fíeri credátur: quǽsumus imménsam cleméntiam tuam; ut, quidquid modo visitatúri sumus, vísites, et, quidquid benedictúri sumus, bene ✠ dícas, sitque ad nostræ humilitátis intróitum, Sanctórum tuórum méritis, fuga inimíci, Angeli pacis ingréssus.
+
+[D]{.lettrine}ómine sancte, Pater omnípotens, per intercessiónem sanctórum Ignátii et Aloísii béne ✠ dic domum istam, béne ✠ dic intróitum nostrum, béne ✠ dic ingréssum pedum nostrórum: sicut dignátus es domum Patriarchárum Abraham, Isaac, et Jacob benedícere. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Nunc sequitur ingressus. Officians intrando amplius scholæ cubiculum, cantat:]{.rubric}
+
+℣. Pax huic dómui.
+
+[Chorus respondet:]{.rubric}
+
+℟. Et ómnibus habitántibus in ea.
+
+[Progrediens cum Clero et choro ad mensam linteo albo tectam, in qua inter duos cereos accensos Crucifixi imago est posita, cantat:]{.rubric}
+
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+<!-- pdf 424 (rit-02.pdf p. 124) = p. 416 -->[]{#pg-416}Orémus. [Oratio]{.oration}
+
+[E]{.lettrine}xáudi nos, Dómine sancte, Pater omnípotens, ætérne Deus: et míttere dignéris sanctum Angelum tuum de cælis, qui custódiat, fóveat, prótegat, vísitet, atque deféndat omnes habitántes, docéntes et discéntes in hoc habitáculo. Per Christum, Dóminum nostrum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Jesu Christe, qui discípulis tuis dixísti: In quamcúmque domum intravéritis, salutáte eam, dicéntes: Pax huic dómui; véniat, quǽsumus, pax illa super hanc domum, instituéndæ juventúti destinátam, et super omnes habitántes, docéntes et discéntes in ea; et eos, Dómine, ab omni infirmitáte erípere, et liberáre dignéris: reple docéntes in ea spíritu sciéntiæ, sapiéntiæ, et timóris tui; reple discéntes in ea grátia tua, ut, quæ salutáriter et utíliter edocéntur, intelléctu cápiant, corde retíneant, ópere exsequántur, et in ómnibus nomen tuum honorificétur. Ad intróitum ergo nostrum bene ✠ dícere, et sancti ✠ ficáre dignéris hanc scholam, et intra paríetes domus istíus Angeli tuæ lucis hábitent, eámque et in ea habitántes, docéntes et discéntes custódiant: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+[Postea Officians intonat Antiphonam:]{.rubric} [Aspérges me](#asperges-domus-scholaris)<!-- orig. pag. 415 --> [et chorus prosequitur, [ut supra, ad ingressum scholæ](#asperges-domus-scholaris)<!-- orig. pag. 415 -->. Interim fit aspersio cubiculi aqua benedicta. Reversus ad mensam, Officians imponit thus in thuribulum, et benedicit illud, dicens:]{.rubric}
+
+Per intercessiónem sancti Michaélis Archángeli, stantis a dextris altáris incénsi, et ómnium sanctórum Angelórum, incénsum istud dignéris, Dómine, bene ✠ dícere, et in odórem suavitátis accípere. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Hoc dicto, sumit Officians thuribulum, et incensat cubiculum, choro cantante tono Psalmi:]{.rubric}
+
+Incénsum istud, a te benedíctum, ascéndat ad te, Dómine: et descéndat super nos misericórdia tua.
+
+::: heading
+[Psalmus 140, 2-4]{.psalm #ps-140-p416}
+:::
+
+[D]{.lettrine}irigátur, Dómine, orátio mea, sicut incénsum in conspéctu tuo: \* elevátio mánuum meárum sacrifícium vespertínum. \
+<!-- pdf 425 (rit-02.pdf p. 125) = p. 417 -->[]{#pg-417}Pone, Dómine, custódiam ori meo: \* et óstium circumstántiæ lábiis meis. \
+Non declínet cor meum in verba malítiæ, \* ad excusándas excusatiónes in peccátis. \
+Glória Patri.
+
+[Incensatione peracta, Officians stans coram imagine Crucifixi, cantat:]{.rubric}
+
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[V]{.lettrine}ísita, quǽsumus, Dómine, habitatiónem istam, et omnes insídias inimíci ab ea longe repélle: Angeli tui sancti hábitent in ea, qui omnes hic habitántes, docéntes et discéntes in pace custódiant, et benedíctio tua super illos sit semper.
+
+[B]{.lettrine}éne ✠ dic, Dómine, domum istam, et sit ibi sánitas, sánctitas, virtus et glória, humílitas, bónitas, mansuetúdo, lénitas, docílitas, et plenitúdo legis, obœdiéntia et gratiárum áctio Deo Patri, et Fílio, et Spirítui Sancto. Et hæc benedíctio sit super hanc domum et locum istum: atque super omnes habitántes, docéntes et discéntes in eo descéndat septifórmis grátia Spíritus Sancti. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[Officians nunc affigit sanctam Crucem in loco apto cubiculi, dicendo:]{.rubric}
+
+Signum salútis impóne, Dómine, super hanc domum: et non permíttas introíre in eam ángelum percutiéntem. In nómine Patris, et Fílii, ✠ et Spíritus Sancti. ℟. Amen.
+
+[Versus Crucem:]{.rubric}
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens, sempitérne Deus, qui in omni loco dominatiónis tuæ totus assístis, solus operáris: adésto supplicatiónibus nostris, ut hujus domus sis protéctor, et nulla hic nequítia contráriæ potestátis obsístat; sed in virtúte sanctæ Crucis et operatióne Spíritus Sancti fiat tibi hic purum servítium, et devóta libértas exsístat. Per Christum, Dóminum nostrum. ℟. Amen.
+
+<!-- pdf 426 (rit-02.pdf p. 126) = p. 418 -->[]{#pg-418}Orémus. [Oratio]{.oration}
+
+[A]{.lettrine}désto nobis, Dómine, Deus noster: et eos, qui in sanctæ Crucis præsídio confídunt, perpétuis defénde auxíliis. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Tandem benedicit Officians cubiculo et omnibus præsentibus manu dextera, formans signum crucis, et dicens:]{.rubric}
+
+Benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super hanc domum, super omnes habitántes, docéntes et discéntes in ea, super nos omnes, et máneat semper. ℟. Amen.
+
+[His finitis, sub cantu juventutis et pulsu campanarum processionaliter fit reditus in ecclesiam statuto ordine, ubi celebratur Missa conveniens Officio diei.]{.rubric}
+
+::: heading
+[22]{.item #app-bnr-22}
+
+[BENEDICTIO PRIMARII LAPIDIS ÆDIFICII]{.title}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, a quo omne bonum sumit inítium, et semper ad potióra progrédiens pércipit increméntum: concéde, quǽsumus, supplicántibus nobis; ut, quod ad laudem nóminis tui inchoáre aggrédimur, ætérno tuæ patérnæ sapiéntiæ múnere perducátur ad términum. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+::: heading
+[23]{.item #app-bnr-23}
+
+[BENEDICTIO SOLLEMNIS NAVIS PISCATORIÆ]{.title}
+
+[(Approbata a S. R. C. die 10 Aprilis 1912)]{.approval}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+<!-- pdf 427 (rit-02.pdf p. 127) = p. 419 -->[]{#pg-419}℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+[Ant.]{.rubric} Dómine, Dóminus noster.
+
+::: heading
+[Psalmus 8]{.psalm #ps-8-p419}
+:::
+
+[D]{.lettrine}ómine, Dóminus noster, \* quam admirábile est nomen tuum in univérsa terra! \
+Quóniam eleváta est magnificéntia tua, \* super cælos. \
+Ex ore infántium et lacténtium perfecísti laudem propter inimícos tuos, \* ut déstruas inimícum et ultórem. \
+Quóniam vidébo cælos tuos, ópera digitórum tuórum: \* lunam et stellas, quæ tu fundásti. \
+Quid est homo, quod memor es ejus? \* aut fílius hóminis, quóniam vísitas eum? \
+Minuísti eum paulo minus ab Angelis, glória et honóre coronásti eum: \* et constituísti eum super ópera mánuum tuárum. \
+Omnia subjecísti sub pédibus ejus, \* oves et boves univérsas: ínsuper et pécora campi. \
+Vólucres cæli, et pisces maris, \* qui perámbulant sémitas maris. \
+Dómine, Dóminus noster, \* quam admirábile est nomen tuum in univérsa terra! \
+Glória Patri. \
+Sicut erat.
+
+[Ant.]{.rubric} Dómine, Dóminus noster, quam admirábile est nomen tuum in univérsa terra!
+
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[P]{.lettrine}ropitiáre, Dómine, supplicatiónibus nostris, et béne ✠ dic navem istam déxtera tua sancta, et omnes, qui in ea vehéntur, sicut dignátus es benedícere arcam Noe ambulántem in dilúvio: pórrige eis, Dómine, déxteram tuam, sicut porrexísti beáto Petro ambulánti supra mare; et mitte sanctum Angelum tuum de cælis, qui líberet, et custódiat eam semper a perículis univérsis, cum ómnibus, quæ in ea erunt: et fámulos tuos, repúlsis adversitátibus portu semper optábili cursúque tranquíllo tueáris, transactísque ac recte perféctis negótiis ómnibus, iteráto témpore ad própria cum omni gáudio revocáre dignéris: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+<!-- pdf 428 (rit-02.pdf p. 128) = p. 420 -->[]{#pg-420}✠ Sequéntia sancti Evangélii secúndum Joánnem. \
+[(Cap. 21, 1-24)]{.rubric} \
+℟. Glória tibi, Dómine.
+
+[I]{.lettrine}n illo témpore: Manifestávit se íterum Jesus discípulis ad mare Tiberíadis. Manifestávit autem sic: Erant simul Simon Petrus, et Thomas, qui dícitur Dídymus, et Nathánael, qui erat a Cana Galilǽæ, et fílii Zebedǽi, et álii ex discípulis ejus duo. Dicit eis Simon Petrus: Vado piscári. Dicunt ei: Venímus et nos tecum. Et exiérunt, et ascendérunt in navim: et illa nocte nihil prendidérunt. Mane autem facto stetit Jesus in lítore: non tamen cognovérunt discípuli quia Jesus est. Dixit ergo eis Jesus: Púeri, numquid pulmentárium habétis? Respondérunt ei: Non. Dicit eis: Míttite in déxteram navígii rete: et inveniétis. Misérunt ergo: et jam non valébant illud tráhere præ multitúdine píscium. Dixit ergo discípulus ille, quem diligébat Jesus, Petro: Dóminus est. Simon Petrus cum audísset quia Dóminus est, túnica succínxit se (erat enim nudus) et misit se in mare. Alii autem discípuli navígio venérunt: (non enim longe erant a terra, sed quasi cúbitis ducéntis) trahéntes rete píscium. Ut ergo descendérunt in terram, vidérunt prunas pósitas, et piscem superpósitum, et panem. Dicit eis Jesus: Afférte de píscibus, quos prendidístis nunc. Ascéndit Simon Petrus, et traxit rete in terram, plenum magnis píscibus centum quinquagínta tribus. Et cum tanti essent, non est scissum rete. Dicit eis Jesus: Veníte, prandéte. Et nemo audébat discumbéntium interrogáre eum: Tu quis es? sciéntes, quia Dóminus est. Et venit Jesus, et áccipit panem, et dat eis, et piscem simíliter. Hoc jam tértio manifestátus est Jesus discípulis suis cum resurrexísset a mórtuis. Cum ergo prandíssent, dicit Simóni Petro Jesus: Simon Joánnis, díligis me plus his? Dicit ei: Etiam, Dómine, tu scis quia amo te. Dicit ei: Pasce agnos meos. Dicit ei íterum: Simon Joánnis, díligis me? Ait illi: Etiam, Dómine, tu scis quia amo te. Dicit ei: Pasce agnos meos. Dicit ei tértio: Simon Joánnis, amas me? Contristátus est Petrus, quia dixit ei tértio, Amas me? et dixit ei: <!-- pdf 429 (rit-02.pdf p. 129) = p. 421 -->[]{#pg-421}Dómine, tu ómnia nosti: tu scis quia amo te. Dixit ei: Pasce oves meas. Amen, amen, dico tibi: cum esses júnior, cingébas te, et ambulábas ubi volébas: cum autem senúeris, exténdes manus tuas, et álius te cinget, et ducet quo tu non vis. Hoc autem dixit signíficans qua morte clarificatúrus esset Deum. Et cum hoc dixísset, dicit ei: Séquere me. Convérsus Petrus vidit illum discípulum, quem diligébat Jesus, sequéntem, qui et recúbuit in cena super pectus ejus, et dixit: Dómine, quis est qui tradet te? Hunc ergo cum vidísset Petrus, dixit Jesu: Dómine, hic autem quid? Dicit ei Jesus: Sic eum volo manére donec véniam, quid ad te? tu me séquere. Exiit ergo sermo iste inter fratres quia discípulus ille non móritur. Et non dixit ei Jesus: Non móritur; sed: Sic eum volo manére donec véniam, quid ad te? Hic est discípulus ille, qui testimónium pérhibet de his, et scripsit hæc: et scimus, quia verum est testimónium ejus.
+
+℟. Laus tibi, Christe. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui dívidens aquas ab árida, omnem ánimam in his vivéntem creásti, hominémque voluísti píscibus maris dominári: qui super marínos vórtices ámbulans ventis et flúctibus imperásti: Apostolorúmque rétia verbo tuo mirabíliter replésti: præsta, quǽsumus, ut in navículis suis fámuli tui ab ómnibus perículis, te comitánte, liberáti, píscium multitúdinem copiósam conclúdant, ac tandem ad ætérnæ felicitátis portum, méritis onústi, pervéniant. Per Christum, Dóminum nostrum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}bsecrámus te, Dómine, Salvátor noster, ut famulórum tuórum labóres benedícere dignéris, quemádmodum Apóstolis tuis benedixísti, dicens: míttite in déxteram navígii rete, et inveniétis: ut de abundántia tuæ benedictiónis læti, te Redemptórem nostrum semper exaltémus benedíctum in sǽcula. ℟. Amen.
+
+<!-- pdf 430 (rit-02.pdf p. 130) = p. 422 -->[]{#pg-422}[R]{.lettrine}éspice, Dómine, ad intercessiónem beatíssimæ Vírginis Maríæ, sancti Petri, ceterorúmque Apostolórum et sancti N. [(Titularis navis benedicendæ)]{.rubric}, ut labóres mánuum nostrárum ne despícias; sed tua sanctíssima bene ✠ dictióne, a nobis cuncta peccáta repéllas, perícula submóveas, et ómnia nobis bona profutúra concédas. Per Dóminum. ℟. Amen.
+
+[Sacerdos navem aspergit aqua benedicta, dicens:]{.rubric}
+
+Pax et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super navem istam, et super omnes, qui in ea erunt, et máneat semper. ℟. Amen.
+
+::: heading
+[24]{.item #app-bnr-24}
+
+[BENEDICTIO VIÆ FERREÆ ET CURRUUM]{.title}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens sempitérne Deus, qui ómnia eleménta ad tuam glóriam, utilitatémque hóminum condidísti: dignáre, quǽsumus, hanc viam férream, ejúsque instruménta bene ✠ dícere, et benígna semper tua providéntia tuéri; ut, dum fámuli tui velóciter próperant in via, in lege tua ambulántes, et viam mandatórum tuórum curréntes, ad cæléstem pátriam felíciter perveníre váleant. Per Christum, Dóminum nostrum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[P]{.lettrine}ropitiáre, Dómine Deus, supplicatiónibus nostris, et béne ✠ dic currus istos déxtera tua sancta: adjúnge ad ipsos sanctos Angelos tuos, ut omnes, qui in eis vehéntur, líberent et custódiant semper a perículis univérsis: et quemádmodum viro Æthíopi super currum suum sedénti, et sacra elóquia legénti, per Levítam tuum Philíppum fidem et grátiam contulísti; ita fámulis tuis viam salútis osténde, qui tua <!-- pdf 431 (rit-02.pdf p. 131) = p. 423 -->[]{#pg-423}grátia adjúti bonísque opéribus júgiter inténti, post omnes viæ et vitæ hujus varietátes, ætérna gáudia cónsequi mereántur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergantur via et currus aqua benedicta.]{.rubric}
+
+::: heading
+[25]{.item #app-bnr-25}
+
+[BENEDICTIO VEHICULI SEU CURRUS]{.title}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[P]{.lettrine}ropitiáre, Dómine Deus, supplicatiónibus nostris, et béne ✠ dic currum istum déxtera tua sancta: adjúnge ad ipsum sanctos Angelos tuos, ut omnes, qui in eo vehéntur, líberent et custódiant semper a perículis univérsis: et quemádmodum viro Æthíopi super currum suum sedénti et sacra elóquia legénti, per Levítam tuum Philíppum fidem et grátiam contulísti; ita fámulis tuis viam salútis osténde, qui tua grátia adjúti bonísque opéribus júgiter inténti, post omnes viæ et vitæ hujus varietátes, ætérna gáudia cónsequi mereántur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+::: heading
+[26]{.item #app-bnr-26}
+
+[BENEDICTIO MACHINÆ ITINERI AËREO DESTINATÆ]{.title}
+
+[(Approbata a S. R. C. die 24 Martii 1920)]{.approval}
+:::
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Bénedic, ánima mea, Dómino. \
+℟. Dómine, Deus meus, magnificátus es veheménter. \
+<!-- pdf 432 (rit-02.pdf p. 132) = p. 424 -->[]{#pg-424}℣. Qui ponis nubem ascénsum tuum. \
+℟. Qui ámbulas super pennas ventórum. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui ómnia propter temetípsum operátus es, et cuncta mundi hujus eleménta in usum humáni géneris destinásti: béne ✠ dic, quǽsumus, hanc máchinam (has máchinas) itíneri aéreo deputátam (-as); ut ad laudem et glóriam nóminis tui látius propagándam, et ad res humánas prómptius expediéndas, damno quovis et perículo remóto, desérviat (-ant), et in ómnium fidélium, eándem máchinam (eásdem máchinas) adhibéntium, ánimis cæléstia fóveat (-ant) desidéria. Per Christum, Dóminum nostrum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui beátæ Maríæ Vírginis domum per Incarnáti Verbi mystérium misericórditer consecrásti, eámque in sinu Ecclésiæ tuæ mirabíliter collocásti: effúnde, quǽsumus, bene ✠ dictiónem tuam super hanc máchinam (has máchinas); ut, qui per eam (eas) itíneri aéreo sub tutéla ejúsdem beátæ Vírginis se commíserint, eo quo tendunt próspere pervéniant, et incólumes ad própria revertántur. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, in te sperántium salus, fámulis tuis iter aéreum peragéntibus ac tuam opem invocántibus, Angelum bonum de cælis cómitem benígnus adjúnge: ut ab eo custodiántur in ómnibus viis, et ad propósitam sibi metam felíciter deducántur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}

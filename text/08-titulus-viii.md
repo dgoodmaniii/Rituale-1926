@@ -91,7 +91,7 @@ Orémus. [Oratio]{.oration}
 
 [D]{.lettrine}eus, invíctæ virtútis auctor, et insuperábilis impérii Rex, ac semper magníficus triumphátor: qui advérsæ dominatiónis vires réprimis: qui inimíci rugiéntis sævítiam súperas: qui hostíles nequítias poténter expúgnas: te, Dómine, treméntes et súpplices deprecámur, ac pétimus: ut hanc creatúram salis et aquæ dignánter aspícias, benígnus illústres, pietátis tuæ rore sanctífices; ut, ubicúmque fúerit aspérsa, per invocatiónem sancti nóminis tui, omnis infestátio immúndi spíritus abigátur: terrórque venenósi serpéntis procul pellátur: et præséntia Sancti Spíritus nobis, misericórdiam tuam poscéntibus, ubíque adésse dignétur. Per Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
 
-[[4]{.num #t8-c2-n4} Post benedictionem aquæ, Sacerdos Dominicis diebus, antequam incipiat Missam, aspergit Altare, deinde se, et Ministros, ac populum, prout in Missali præscribitur, et in [Appendice hujus Ritualis](#ordo-aspersionis-dominicalis)<!-- orig. pag. 391 --> habetur.]{.rubric}
+[[4]{.num #t8-c2-n4} Post benedictionem aquæ, Sacerdos Dominicis diebus, antequam incipiat Missam, aspergit Altare, deinde se, et Ministros, ac populum, prout in Missali præscribitur, et in [Appendice hujus Ritualis](13-appendix.md#ordo-aspersionis-dominicalis)<!-- orig. pag. 391 --> habetur.]{.rubric}
 
 [[5]{.num #t8-c2-n5} Christifideles autem possunt de ista aqua benedicta in vasculis suis accipere, et secum deferre ad aspergendos ægros, domos, agros, vineas, et alia, et ad eam habendam in cubiculis suis, ut ea cotidie et sæpius aspergi possint.]{.rubric}
 
