@@ -1,0 +1,478 @@
+
+
+{{253}}@caput CAPUT 16
+@title ALIA BENEDICTIO PANIS
+
+~A
+~D
+
+~OO
+
+^Dómine sancte, Pater omnípotens, ætérne Deus, bene + dícere dignéris hunc panem tua sancta spirituáli benedictióne: ut sit ómnibus suméntibus salus mentis et córporis; atque contra omnes morbos, et univérsas inimicórum insídias tutámen. Per Dóminum nostrum Jesum Christum, Fílium tuum, panem vivum, qui de cælo descéndit, et dat vitam et salútem mundo: et tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. R/ Amen.
+
+~W
+
+@caput CAPUT 17
+@title BENEDICTIO NOVORUM FRUCTUUM
+
+~A
+~D
+
+~OO
+
+^Béne + dic, Dómine, hos novos fructus N., et præsta: ut, qui ex eis in tuo sancto nómine vescéntur, córporis et ánimæ salúte potiántur. ~G
+
+~WW
+
+@caput CAPUT 18
+@title BENEDICTIO AD QUODCUMQUE COMESTIBILE
+
+~A
+~D
+
+{{254}}~OO
+
+^Béne + dic, Dómine, creatúram istam N., ut sit remédium salutáre géneri humáno: et præsta per invocatiónem sancti nóminis tui; ut quicúmque ex ea súmpserint, córporis sanitátem, et ánimæ tutélam percípiant. ~G
+
+~W
+
+@caput CAPUT 19
+@title BENEDICTIO OLEI
+
+~A
+
+@exorcism Exorcismus
+
+^Exorcízo te, creatúra ólei, per Deum + Patrem omnipoténtem, qui fecit cælum et terram, mare, et ómnia, quæ in eis sunt. Omnis virtus adversárii, omnis exércitus diáboli, et omnis incúrsus, omne phantásma sátanæ eradicáre, et effugáre ab hac creatúra ólei, ut fiat ómnibus, qui eo usúri sunt, salus mentis et córporis, in nómine Dei + Patris omnipoténtis, et Jesu + Christi Fílii ejus Dómini nostri, et Spíritus + Sancti Parácliti, et in caritáte ejúsdem Dómini nostri Jesu Christi, qui ventúrus est judicáre vivos et mórtuos, et sǽculum per ignem. R/ Amen.
+
+~X
+~D
+
+~OO
+
+^Dómine Deus omnípotens, cui astat exércitus Angelórum cum tremóre, quorum servítium spirituále cognóscitur, dignáre respícere, bene + dícere, et sancti + ficáre hanc creatúram ólei, quam ex olivárum succo eduxísti, et ex eo infírmos inúngi mandásti, quátenus sanitáte percépta, tibi Deo vivo et vero grátias ágerent: præsta, quǽsumus; ut hi, qui hoc óleo, quod in tuo nómine bene + dícimus, usi fúe{{255}}rint, ab omni languóre, omníque infirmitáte, atque cunctis insídiis inimíci liberéntur, et cunctæ adversitátes separéntur a plásmate tuo, quod pretióso sánguine Fílii tui redemísti, ut numquam lædátur a morsu antíqui serpéntis. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. R/ Amen.
+
+~W
+
+---
+
+@part BENEDICTIONES AB EPISCOPIS {#benedictiones-ab-episcopis}
+@subtitle VEL AB ALIIS FACULTATEM HABENTIBUS FACIENDÆ
+@caput CAPUT 20
+@title BENEDICTIO SACERDOTALIUM INDUMENTORUM
+
+~A
+~D
+
+~OO
+
+^Omnípotens sempitérne Deus, qui per Móysen fámulum tuum pontificália, et sacerdotália, seu levítica vestiménta, ad expléndum in conspéctu tuo ministérium eórum, ad honórem et decórem nóminis tui fíeri decrevísti: adésto propítius invocatiónibus nostris: ut hæc induménta sacerdotália (hoc induméntum sacerdotále), désuper irrigánte grátia tua, ingénti benedictióne per nostræ humilitátis servítium puri + ficáre, bene + dícere, et conse + cráre dignéris: ut divínis cúltibus et sacris mystériis apta et benedícta exsístant (aptum et benedíctum exsístat): his quoque sacris véstibus (hac quoque sacra veste) Pontífices, et Sacerdótes, seu Levítæ tui indúti, ab ómnibus impulsiónibus, seu tentatiónibus malignórum spirítuum muníti et defénsi esse mereántur: tuísque mystériis apte et condígne servíre et inhærére, atque in his {{256}}tibi plácite et devóte perseveráre tríbue. ~G
+
+~OO
+
+^Deus, invíctæ virtútis triumphátor, et ómnium rerum creátor ac sanctificátor: inténde propítius preces nostras; et hæc induménta (hoc induméntum) levíticæ, sacerdotális, et pontificális glóriæ, minístris tuis fruénda (-éndum), tuo ore próprio bene + dícere, sancti + ficáre, et conse + cráre dignéris: omnésque eis (eo) uténtes, tuis mystériis aptos, et tibi in eis devóte ac laudabíliter serviéntes, gratos effícere dignéris. ~G
+
+~OO
+
+^Dómine Deus omnípotens, qui vestiménta Pontifícibus, Sacerdótibus, et Levítis in usum tabernáculi fœ́deris necessária, Móysen fámulum tuum ágere jussísti, eúmque spíritu sapiéntiæ ad id peragéndum replevísti: hæc vestiménta (hoc vestiméntum) in usum et cultum mystérii tui bene + dícere, sancti + ficáre, et conse + cráre dignéris: atque minístros altáris tui, qui ea (id) indúerint, septifórmis Spíritus grátia dignánter repléri, atque castitátis stola, beáta fácias cum bonórum fructu óperum ministérii congruéntis immortalitáte vestíri. Per Dóminum … in unitáte ejúsdem Spíritus. R/ Amen.
+
+<Et aspergantur (aspergatur) aqua benedicta.>
+
+@caput CAPUT 21
+@title BENEDICTIO MAPPARUM SEU TOBALEARUM ALTARIS
+
+~A
+~D
+
+~OO
+
+^Exáudi, Dómine, preces nostras: et hæc linteámina (hoc linteámen), sacri Altáris úsui præparáta (-um), bene + dícere, et sancti + ficáre dignéris. ~G
+
+{{257}}~OO
+
+^Dómine Deus omnípotens, qui Móysen fámulum tuum ornaménta et linteámina fácere per quadragínta dies docuísti, quæ étiam María téxuit, et fecit in usum ministérii tabernáculi fœ́deris; bene + dícere, sancti + ficáre, et conse + cráre dignéris hæc linteámina (hoc linteámen) ad tegéndum involvendúmque altáre gloriosíssimi Fílii tui Dómini nostri Jesu Christi: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. R/ Amen.
+
+<Et aspergantur (aspergatur) aqua benedicta.>
+
+@caput CAPUT 22
+@title BENEDICTIO PALLÆ ET CORPORALIS
+
+~A
+~D
+
+~OO
+
+^Clementíssime Dómine, cujus inenarrábilis est virtus, cujus mystéria arcánis mirabílibus celebrántur: tríbue, quǽsumus; ut hoc linteámen tuæ propitiatiónis bene + dictióne sanctificétur ad consecrándum super illud Corpus et Sánguinem Dei et Dómini nostri Jesu Christi, Fílii tui: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, etc. R/ Amen.
+
+~OO
+
+^Omnípotens sempitérne Deus, bene + dícere, sancti + ficáre, et conse + cráre dignéris linteámen istud ad tegéndum involvendúmque Corpus et Sánguinem Dómini nostri Jesu Christi, Fílii tui: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, etc. R/ Amen.
+
+~OO
+
+^Omnípotens Deus, mánibus nostris opem tuæ benedictiónis infúnde: ut per nostram bene + dictiónem hoc linteámen sanctificétur, et Córporis ac Sán{{258}}guinis Redemptóris nostri novum sudárium, Spíritus Sancti grátia efficiátur. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti Deus, per ómnia sǽcula sæculórum. R/ Amen.
+
+~W
+
+@caput CAPUT 23
+@title BENEDICTIO TABERNACULI SEU VASCULI
+@subtitle pro sacrosancta Eucharistia conservanda
+
+~A
+~D
+
+~OO
+
+^Omnípotens sempitérne Deus, majestátem tuam súpplices deprecámur: ut tabernáculum (seu vásculum) hoc pro Córpore Fílii tui, Dómini nostri Jesu Christi, in eo condéndo fabricátum, bene + dictiónis tuæ grátia dicáre dignéris. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat, etc. R/ Amen.
+
+~W
+
+@caput CAPUT 24
+@title SOLLEMNIS BENEDICTIO CRUCIS
+
+<Si Cruces, publicæ venerationi expositæ, sollemniter benedicantur, hæc benedictio Ordinario reservatur, qui tamen potest eam cuilibet Sacerdoti committere.>
+
+<Privatim autem hæc benedictio a quolibet Sacerdote fieri potest sine ulla Ordinarii licentia.>
+
+~A
+~D
+
+{{259}}~OO
+
+^Rogámus te, Dómine sancte, Pater omnípotens, ætérne Deus: ut dignéris bene + dícere hoc signum Crucis, ut sit remédium salutáre géneri humáno; sit solíditas fídei, proféctus bonórum óperum, redémptio animárum; sit solámen, et protéctio, ac tutéla contra sæva jácula inimicórum. ~G
+
+~OO
+
+^Béne + dic, Dómine Jesu Christe, hanc Crucem, per quam eripuísti mundum a potestáte dǽmonum, et superásti passióne tua suggestórem peccáti, qui gaudébat in prævaricatióne primi hóminis per ligni vétiti sumptiónem. <Hic aspergatur aqua benedicta.> Sanctificétur hoc signum Crucis in nómine Pa + tris, et Fí + lii, et Spíritus + Sancti; ut orántes, inclinantésque se propter Dóminum ante istam Crucem, invéniant córporis et ánimæ sanitátem. Per eúndem Christum, Dóminum nostrum. R/ Amen.
+
+<2 Postea Sacerdos ante Crucem genuflexus ipsam devote adorat, et osculatur, et idem faciunt quicumque voluerint.>
+
+@caput CAPUT 25
+@title SOLLEMNIS BENEDICTIO IMAGINIS
+@subtitle Jesu Christi Domini nostri vel B. Mariæ Virginis vel alius Sancti
+
+<Si imagines, publicæ venerationi expositæ, sollemniter benedicantur, hæc benedictio Ordinario reservatur, qui tamen potest eam cuilibet Sacerdoti committere.>
+
+<Privatim autem hæc benedictio a quolibet Sacerdote fieri potest sine ulla Ordinarii licentia.>
+
+~A
+~D
+
+~OO
+
+^Omnípotens sempitérne Deus, qui Sanctórum tuórum imágines (sive effígies) sculpi, aut pingi {{260}}non réprobas, ut quóties illas óculis córporis intuémur, tóties eórum actus et sanctitátem ad imitándum memóriæ óculis meditémur: hanc, quǽsumus, imáginem (seu sculptúram) in honórem et memóriam unigéniti Fílii tui Dómini nostri Jesu Christi (vel beatíssimæ Vírginis Maríæ, Matris Dómini nostri Jesu Christi, vel beáti N. Apóstoli tui, vel Mártyris, vel Pontíficis, vel Confessóris, vel beátæ N. Vírginis, vel Mártyris) adaptátam bene + dícere, et sancti + ficáre dignéris: et præsta; ut quicúmque coram illa unigénitum Fílium tuum (vel beatíssimam Vírginem, vel gloriósum Apóstolum, vel Mártyrem, vel Pontíficem, vel Confessórem, vel gloriósam Vírginem, vel Mártyrem) supplíciter cólere et honoráre studúerit, illíus méritis et obténtu a te grátiam in præsénti, et ætérnam glóriam obtíneat in futúrum. Per (eúndem) Christum, Dóminum nostrum. R/ Amen.
+
+~W
+
+@caput CAPUT 26
+@title RITUS BENEDICENDI ET IMPONENDI PRIMARIUM LAPIDEM PRO ECCLESIA ÆDIFICANDA
+
+<^Nulla ecclesia ædificetur sine expresso Ordinarii loci consensu scriptis dato, quem tamen Vicarius Generalis præstare nequit sine mandato speciali.>
+
+<Si Sacerdos, ejus ædificationis primarium lapidem benedicendi potestatem habens ab Ordinario, ejusmodi functionem peragat, hunc ritum servabit.>
+
+<2 Pridie quam primarius lapis benedicatur, ligneam Crucem in loco, ubi debet esse Altare, figat ipse, vel alius Sacerdos. Sequenti vero die lapis in ecclesiæ fundatione ponendus, qui debet esse quadratus, et angularis, benedicatur hoc modo.>
+
+<3 Sacerdos indutus amictu, alba, cingulo, stola et pluviali albi coloris, adhibitis aliquot Clericis, sal et aquam benedicit, nisi prius in promptu habeat aquam jam benedictam, ordinaria {benedictione|t8-c2|232}, ut supra, et interim, dum cantatur a Clericis Antiphona cum Psalmo sequenti, aspergit locum, ubi Crux posita est, aqua benedicta.>
+
+{{261}}[Antiphona]{.antiphon} Signum salútis pone, Dómine Jesu Christe, in loco isto: et non permíttas introíre Angelum percutiéntem.
+
+@psalm Psalmus 83
+
+^Quam dilécta tabernácula tua, Dómine virtútum: * concupíscit, et déficit ánima mea in átria Dómini.
+Cor meum, et caro mea * exsultavérunt in Deum vivum.
+Etenim passer invénit sibi domum: * et turtur nidum sibi, ubi ponat pullos suos.
+Altária tua, Dómine virtútum: * Rex meus, et Deus meus.
+Beáti, qui hábitant in domo tua, Dómine: * in sǽcula sæculórum laudábunt te.
+Beátus vir, cujus est auxílium abs te: * ascensiónes in corde suo dispósuit, in valle lacrimárum in loco, quem pósuit.
+Etenim benedictiónem dabit legislátor, ibunt de virtúte in virtútem: * vidébitur Deus deórum in Sion.
+Dómine, Deus virtútum, exáudi oratiónem meam: * áuribus pércipe, Deus Jacob.
+Protéctor noster, áspice, Deus: * et réspice in fáciem Christi tui:
+Quia mélior est dies una in átriis tuis: * super mília.
+Elégi abjéctus esse in domo Dei mei: * magis quam habitáre in tabernáculis peccatórum.
+Quia misericórdiam, et veritátem díligit Deus: * grátiam et glóriam dabit Dóminus.
+Non privábit bonis eos, qui ámbulant in innocéntia: * Dómine virtútum, beátus homo, qui sperat in te.
+Glória Patri.
+
+<4 Finito Psalmo, Sacerdos versus ad locum a se aspersum, dicit:>
+
+~OO
+
+^Dómine Deus, qui licet cælo et terra non capiáris, domum tamen dignáris habére in terris, ubi nomen tuum júgiter invocétur; locum hunc, quǽsumus, beátæ Maríæ semper Vírginis, et beáti N. <(nominando Sanctum vel Sanctam, in cujus honorem ac nomen fundabitur ecclesia),> omniúmque Sanctórum intercedéntibus méritis, seréno pietátis tuæ intúitu vísita, et per infusiónem grátiæ tuæ ab omni inquinaménto purífica, purifica{{262}}túmque consérva; et qui dilécti tui David devotiónem in fílii sui Salomónis ópere complevísti, in hoc ópere desidéria nostra perfícere dignéris, effugiántque omnes hinc nequítiæ spirituáles. Per Dóminum nostrum Jesum Christum, etc. R/ Amen.
+
+<5 Postea stans benedicit primarium lapidem, dicens:>
+
+~A
+V/ Sit nomen Dómini benedíctum.
+R/ Ex hoc nunc et usque in sǽculum.
+V/ Lápidem, quem reprobavérunt ædificántes.
+R/ Hic factus est in caput ánguli.
+V/ Tu es Petrus.
+R/ Et super hanc petram ædificábo Ecclésiam meam.
+V/ Glória Patri, et Fílio, et Spirítui Sancto.
+R/ Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+
+~OO
+
+^Dómine Jesu Christe, Fili Dei vivi, qui es verus omnípotens Deus, splendor, et imágo ætérni Patris, et vita ætérna: qui es lapis anguláris de monte sine mánibus abscíssus, et immutábile fundaméntum: hunc lápidem collocándum in tuo nómine confírma; et tu, qui es princípium et finis, in quo princípio Deus Pater ab inítio cuncta creávit, sis, quǽsumus, princípium, et increméntum, et consummátio ipsíus óperis, quod debet ad laudem et glóriam tui nóminis inchoári: Qui cum Patre et Spíritu Sancto vivis et regnas Deus, per ómnia sǽcula sæculórum. R/ Amen.
+
+<6 Tunc aspergit lapidem ipsum aqua benedicta, et, accepto cultro, per singulas partes sculpit in eo signum crucis, dicens:>
+
+In nómine Pa + tris, et Fí + lii, et Spíritus + Sancti. R/ Amen.
+
+<Quo facto dicit:>
+
+~OO
+
+^Béne + dic, Dómine, creatúram istam lápidis, et præsta per invocatiónem sancti tui nóminis: ut, qui{{263}}cúmque ad hanc ecclésiam ædificándam pura mente auxílium déderint, córporis sanitátem, et ánimæ medélam percípiant. ~G
+
+<7 Postea dicantur {Litaniæ|litaniae-sanctorum|104} ordinariæ sine Orationibus in fine positis: quibus dictis, parato cæmento, et cæmentario assistente, Sacerdos inchoat, Clericis prosequentibus, Antiphonam:>
+
+Mane surgens Jacob, * erigébat lápidem in títulum: fundens óleum désuper, votum vovit Dómino: Vere locus iste sanctus est, et ego nesciébam.
+
+@psalm Psalmus 126
+
+^Nisi Dóminus ædificáverit domum, * in vanum laboravérunt qui ædíficant eam.
+Nisi Dóminus custodíerit civitátem, * frustra vígilat qui custódit eam.
+Vanum est vobis ante lucem súrgere: * súrgite postquam sedéritis, qui manducátis panem dolóris.
+Cum déderit diléctis suis somnum: * ecce heréditas Dómini fílii: merces, fructus ventris.
+Sicut sagíttæ in manu poténtis: * ita fílii excussórum.
+Beátus vir qui implévit desidérium suum ex ipsis: * non confundétur cum loquétur inimícis suis in porta.
+Glória Patri.
+
+<8 Quo dicto, Sacerdos stans ponit ipsum primarium lapidem in fundamento, vel saltem illum tangit, dicens:>
+
+In fide Jesu Christi collocámus lápidem istum primárium in hoc fundaménto, in nómine Pa + tris, et Fí + lii, et Spíritus + Sancti: ut vígeat vera fides hic, et timor Dei, fratérnaque diléctio; et sit hic locus destinátus oratióni, et ad invocándum, et laudándum nomen ejúsdem Dómini nostri Jesu Christi, qui cum Patre et Spíritu Sancto vivit et regnat Deus, per ómnia sǽcula sæculórum. R/ Amen.
+
+<9 Interim cæmentarius aptat ipsum lapidem cum cæmento: postea Sacerdos spargit super lapidem aquam benedictam, dicens:>
+
+Aspérges me, Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealbábor.
+
+{{264}}<Deinde dicitur totus Psalmus> {Miserére mei, Deus|ps-50-p100|100}, <cum> Glória Patri.
+
+<Quo dicto, Sacerdos spargit aquam benedictam per omnia fundamenta, si sunt aperta: si vero non sunt aperta, circuit aspergendo fundamenta ecclesiæ designata, hoc modo. Incipiens aspergere, inchoat, Clero prosequente, Antiphonam:>
+
+O quam metuéndus est locus iste! * Vere non est hic áliud, nisi domus Dei, et porta cæli.
+
+@psalm Psalmus 86
+
+^Fundaménta ejus in móntibus sanctis: * díligit Dóminus portas Sion super ómnia tabernácula Jacob.
+Gloriósa dicta sunt de te, * cívitas Dei.
+Memor ero Rahab, et Babylónis * sciéntium me.
+Ecce, alienígenæ, et Tyrus, et pópulus Æthíopum, * hi fuérunt illic.
+Numquid Sion dicet: Homo, et homo natus est in ea: * et ipse fundávit eam Altíssimus?
+Dóminus narrábit in scriptúris populórum, et príncipum: * horum, qui fuérunt in ea.
+Sicut lætántium ómnium * habitátio est in te.
+Glória Patri.
+Sicut erat.
+
+[Antiphona]{.antiphon} O quam metuéndus est locus iste! Vere non est hic áliud, nisi domus Dei, et porta cæli.
+
+<10 Interim aspergendo procedit usque ad fundamenta aperta, seu designata, et repetita Antiphona a Clero, Sacerdos stans dicit:> Orémus.
+
+<Ministri:> Flectámus génua. R/ Leváte.
+
+<Sacerdos:> ~O
+
+^Omnípotens et miséricors Deus, qui Sacerdótibus tuis tantam præ céteris grátiam contulísti, ut quidquid in tuo nómine digne, perfectéque ab eis ágitur, a te fíeri credátur: quǽsumus imménsam cleméntiam tuam; ut quidquid modo visitatúri sumus, vísites; et quidquid benedictúri sumus, bene + dícas; sitque ad nostræ humilitátis intróitum, Sanctórum tuórum méritis, fuga dǽmonum, Angeli pacis ingréssus. ~G
+
+{{265}}^Deus, qui ex ómnium cohabitatióne Sanctórum ætérnum majestáti tuæ condis habitáculum: da ædificatióni tuæ increménta cæléstia; ut, quod te jubénte fundátur, te largiénte perficiátur. ~G
+
+@caput CAPUT 27
+@title RITUS BENEDICENDI NOVAM ECCLESIAM SEU ORATORIUM PUBLICUM
+
+<^Sacerdos novam ecclesiam seu oratorium publicum de licentia Ordinarii benedicturus, ut ibi divinum Missæ sacrificium rite celebretur, amictu, alba, cingulo, stola ac pluviali albi coloris indutus, aliquot Clericis adhibitis, prælata Cruce media inter duos Clericos deferentes cereos accensos, mane procedit ad primariam ecclesiæ, vel oratorii januam: ubi stans capite aperto, conversus ad eam dicat absolute Orationem:>
+
+^Actiónes nostras, quǽsumus, Dómine, aspirándo prǽveni, et adjuvándo proséquere: ut cuncta nostra orátio et operátio a te semper incípiat, et per te cœpta finiátur. ~G
+
+<2 Deinde inchoat, Clero prosequente, Antiphonam:>
+
+Aspérges me, * Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealbábor.
+
+<Et Clerus alternatim dicit Psalmum> {Miserére|ps-50-p100|100}: <in fine> Glória Patri.
+
+<3 Interim circumdant exterius ecclesiam (quæ intus debet esse vacua et nuda, et pariter Altaria nuda excluso populo, donec absoluta sit benedictio), et Sacerdos accepto aspergillo ex herba hyssopi, ad ejus dexteram se convertens, parietes ecclesiæ in superiori parte, et in fundamentis aqua benedicta aspergit, dicens:> Aspérges me, etc.
+
+<4 Reversi ad locum, unde Processio initium habuit, repetita Antiphona a Clero, Sacerdos stans ut prius versus ad ecclesiam, dicit:> Orémus.
+
+<Ministri:> Flectámus génua. R/ Leváte.
+
+{{266}}<Sacerdos:> ~O
+
+^Dómine Deus, qui licet cælo et terra non capiáris, domum tamen dignáris habére in terris, ubi nomen tuum júgiter invocétur: locum hunc, quǽsumus, beátæ Maríæ semper Vírginis, et beáti N. <(nominando Sanctum vel Sanctam, in cujus honorem ac nomen benedicitur ecclesia),> omniúmque Sanctórum intercedéntibus méritis, seréno pietátis tuæ intúitu vísita, et per infusiónem grátiæ tuæ ab omni inquinaménto purífica, purificatúmque consérva; et qui dilécti tui David devotiónem in fílii sui Salomónis ópere complevísti, in hoc ópere desidéria nostra perfícere dignéris, effugiántque omnes hinc nequítiæ spirituáles. Per Dóminum. R/ Amen.
+
+<5 Qua finita Oratione, omnes bini in ecclesiam intrant, et ad altare majus procedunt, {Litanias|litaniae-sanctorum|104} ordinarias decantantes.>
+
+<6 Sacerdos coram altari genuflectit: cumque dictum fuerit:> Ut ómnibus fidélibus defúnctis réquiem ætérnam donáre dignéris. R/ Te rogámus, audi nos, <surgit Sacerdos, et intellegibili voce dicit:>
+
+Ut hanc ecclésiam, et altáre hoc, ad honórem tuum, et nomen Sancti tui N., purgáre, et bene + dícere dignéris. R/ Te rogámus, audi nos.
+
+<Cum dicit> benedícere, <manu dextera benedicit ecclesiam et altare; deinde, ut prius, genuflectit donec perficiantur Litaniæ, et cantores prosequuntur:>
+
+{Ut nos exaudíre dignéris|litaniae-sanctorum-ut-nos-exaudire}, etc.
+
+<7 Dicto ultimo> Kýrie, eléison, <Sacerdos stans dicit:> Orémus.
+
+<Ministri:> Flectámus génua. R/ Leváte.
+
+<Sacerdos:> ~O
+
+^Prævéniat nos, quǽsumus, Dómine, misericórdia tua: et, intercedéntibus ómnibus Sanctis tuis, voces nostras cleméntia tuæ propitiatiónis antícipet. ~G
+
+<8 Tum distans ab altari congruenti spatio genuflexus, et se signans, dicit:> Deus, in adjutórium meum inténde; <et {{267}}statim surgit, Clero respondente:> Dómine, ad adjuvándum me festína; <ipse vero stans dicit:> Glória Patri, et Fílio, et Spirítui Sancto. <Chorus respondet:> Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+
+<9 Postea Sacerdos dicit:> Orémus.
+
+<Ministri:> Flectámus génua. R/ Leváte.
+
+<Sacerdos:> ~O
+
+^Omnípotens et miséricors Deus, qui Sacerdótibus tuis tantam præ céteris grátiam contulísti, ut quidquid in tuo nómine digne, perfectéque ab eis ágitur, a te fíeri credátur: quǽsumus imménsam cleméntiam tuam; ut quidquid modo visitatúri sumus, vísites, et quidquid benedictúri sumus, bene + dícas: sitque ad nostræ humilitátis intróitum, Sanctórum tuórum méritis, fuga dǽmonum, Angeli pacis ingréssus. Per Dóminum. R/ Amen.
+
+<10 His dictis, inchoat, Clero prosequenti, Antiphonam:> Bénedic, Dómine, * domum istam nómini tuo ædificátam. <Et dicuntur tres Psalmi sequentes, videlicet:>
+
+@psalm Psalmus 119
+
+^Ad Dóminum cum tribulárer clamávi: * et exaudívit me.
+Dómine, líbera ánimam meam a lábiis iníquis, * et a lingua dolósa.
+Quid detur tibi, aut quid apponátur tibi * ad linguam dolósam?
+Sagíttæ poténtis acútæ, * cum carbónibus desolatóriis.
+Heu mihi, quia incolátus meus prolongátus est: habitávi cum habitántibus Cedar: * multum íncola fuit ánima mea.
+Cum his, qui odérunt pacem, eram pacíficus: * cum loquébar illis, impugnábant me gratis.
+Glória Patri.
+
+@psalm Psalmus 120
+
+^Levávi óculos meos in montes, * unde véniet auxílium mihi.
+Auxílium meum a Dómino, * qui fecit cælum et terram.
+Non det in commotiónem pedem tuum: * neque dormítet qui custódit te.
+Ecce, non dormitábit neque dórmiet, * qui custódit Israel.
+{{268}}Dóminus custódit te, Dóminus protéctio tua, * super manum déxteram tuam.
+Per diem sol non uret te: * neque luna per noctem.
+Dóminus custódit te ab omni malo: * custódiat ánimam tuam Dóminus.
+Dóminus custódiat intróitum tuum, et éxitum tuum: * ex hoc nunc, et usque in sǽculum.
+Glória Patri.
+
+@psalm Psalmus 121
+
+^Lætátus sum in his, quæ dicta sunt mihi: * In domum Dómini íbimus.
+Stantes erant pedes nostri, * in átriis tuis, Jerúsalem.
+Jerúsalem, quæ ædificátur ut cívitas: * cujus participátio ejus in idípsum.
+Illuc enim ascendérunt tribus, tribus Dómini: * testimónium Israel ad confiténdum nómini Dómini.
+Quia illic sedérunt sedes in judício, * sedes super domum David.
+Rogáte quæ ad pacem sunt Jerúsalem: * et abundántia diligéntibus te:
+Fiat pax in virtúte tua: * et abundántia in túrribus tuis.
+Propter fratres meos, et próximos meos, * loquébar pacem de te:
+Propter domum Dómini, Dei nostri, * quæsívi bona tibi.
+Glória Patri.
+
+[Antiphona]{.antiphon} Bénedic, Dómine, domum istam nómini tuo ædificátam.
+
+<11 Interim aspergit interius parietes in parte superiori et inferiori, inchoans aspersionem a parte Evangelii, dicens:> Aspérges me, etc., <tum ad altare reversus, dicit:> Orémus.
+
+<Ministri:> Flectámus génua. R/ Leváte.
+
+<Sacerdos:> ~O
+
+^Deus, qui loca nómini tuo dicánda sanctíficas, effúnde super hanc oratiónis domum grátiam tuam: ut ab ómnibus hic nomen tuum invocántibus auxílium tuæ misericórdiæ sentiátur. Per Dóminum nostrum, etc. R/ Amen.
+
+<12 His peractis, dicitur Missa de Mysterio vel Sancto, in cujus honorem ecclesia est benedicta; sed, si occurrat Officium Missas votivas sollemnes pro re gravi excludens, dicitur Missa de die occurrenti, cum Commemoratione Titularis, juxta Missalis rubricas.>
+
+{{269}}<13 Ecclesiæ vero cathedrales, et, quantum fieri potest, ecclesiæ collegiatæ, conventuales et parœciales, quamvis a simplici Sacerdote, ut supra, sint benedictæ, sollemniter tamen consecrandæ sunt.>
+
+<14 Oratoria privata seu domestica nec consecrari nec benedici possunt more ecclesiarum.>
+
+@caput CAPUT 28
+@title RITUS RECONCILIANDI ECCLESIAM VIOLATAM
+@subtitle quæ fuerit tantummodo benedicta
+
+<^Violata ecclesia, non ideo cœmeterium, etsi contiguum, violatum censetur, et viceversa. Si vero cœmeterium ecclesiæ pollutæ contiguum violatum fuerit, illud una cum ecclesia reconciliatur.>
+
+<Ecclesiæ benedictæ ac violatæ reconciliatio per Rectorem ejusdem, vel quemlibet Sacerdotem de consensu saltem præsumpto Rectoris, fiat hoc modo. Altare ecclesiæ omnino nudetur, provideaturque, ut ecclesia possit libere circumiri tam exterius, quam interius, si fieri potest. Paretur vasculum cum aqua benedicta, et aspergillum de herba hyssopi factum. Sacerdos, indutus amictu, alba, cingulo, stola et pluviali albi coloris, adhibitis aliquot Clericis, procedit ad primariam ecclesiæ portam, ubi stans, incipit, Clero prosequente, Antiphonam:>
+
+Aspérges me, * Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealbábor.
+
+<Et dicitur totus Psalmus> {Miserére|ps-50-p100|100}, <cum> Glória Patri. <Quo finito, Antiphona repetitur. Interim dum Antiphona et Psalmus dicuntur, Sacerdos aqua benedicta aspergit in circuitu extrinsecus ecclesiam, et cœmeterium, simul aspergendo alternatim ad parietes ecclesiæ, ac ad terram cœmeterii, præsertim ad loca contaminata. Si vero cœmeterium violatum non fuerit, ejus aspersio omittitur.>
+
+<Quo facto, redit ad locum, ubi incepit aspergere, et stans dicit:>
+
+~OO
+
+^Omnípotens et miséricors Deus, qui Sacerdótibus tuis tantam præ céteris grátiam contulísti, ut quidquid in tuo nómine digne, perfectéque ab eis {{270}}ágitur, a te fíeri credátur: quǽsumus imménsam cleméntiam tuam; ut, quidquid modo visitatúri sumus, vísites, et quidquid benedictúri sumus, bene + dícas; sitque ad nostræ humilitátis intróitum, Sanctórum tuórum méritis, fuga dǽmonum, Angeli pacis ingréssus. ~G
+
+<2 Deinde omnes bini in ecclesiam ingrediuntur, et ad altare majus accedunt, {Litanias|litaniae-sanctorum|104} ordinarias decantantes. Sacerdos coram altari genuflectit: cumque dictum fuerit:>
+
+Ut ómnibus fidélibus defúnctis réquiem ætérnam donáre dignéris. R/ Te rogámus, audi nos,
+
+<Sacerdos surgit, et clara voce dicit:>
+
+Ut hanc ecclésiam, et altáre hoc, ac cœmetérium purgáre, et reconci + liáre dignéris. R/ Te rogámus, audi nos.
+
+<3 Si vero cœmeterium violatum non fuerit, omittuntur verba> ac cœmetérium.
+
+<Deinde rursus genuflectit, et Litaniæ perficiuntur. Quibus finitis, Sacerdos versus ad dictum altare dicit:> Orémus.
+
+<Ministri:> Flectámus génua. R/ Leváte.
+
+<Sacerdos:> ~O
+
+^Prævéniat nos, quǽsumus, Dómine, misericórdia tua: et intercedéntibus ómnibus Sanctis tuis, voces nostras cleméntia tuæ propitiatiónis antícipet. ~G
+
+<4 Deinde Sacerdos genuflectit ante altare, et se signo crucis muniens, clara voce dicit:> Deus, in adjutórium meum inténde: <tum surgit, et Chorus, seu astantes Clerici respondent:> Dómine, ad adjuvándum me festína; <et Sacerdos stans, dicit:> Glória Patri, et Fílio, et Spirítui Sancto. R/ Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.
+
+<5 Quo dicto, Sacerdos inchoat, Clero prosequente, Antiphonam:>
+
+Exsúrgat Deus, * et dissipéntur inimíci ejus: et fúgiant, qui odérunt eum, a fácie ejus.
+
+{{271}}@psalm Psalmus 67
+
+^In ecclésiis benedícite Deo Dómino, * de fóntibus Israel.
+<Repetitur Antiphona>
+Ibi Bénjamin adulescéntulus, * in mentis excéssu.
+<Repetitur Antiphona>
+Príncipes Juda, duces eórum: * príncipes Zábulon, príncipes Néphthali.
+<Repetitur Antiphona>
+Manda, Deus, virtúti tuæ: * confírma hoc, Deus, quod operátus es in nobis.
+<Repetitur Antiphona>
+A templo sancto tuo in Jerúsalem, * tibi ófferent reges múnera.
+<Repetitur Antiphona>
+Increpa feras arúndinis, congregátio taurórum in vaccis populórum: * ut exclúdant eos, qui probáti sunt argénto.
+<Repetitur Antiphona>
+Díssipa gentes, quæ bella volunt: vénient legáti ex Ægýpto: * Æthiópia prævéniet manus ejus Deo.
+<Repetitur Antiphona>
+Regna terræ, cantáte Deo: * psállite Dómino.
+<Repetitur Antiphona>
+Psállite Deo, qui ascéndit super cælum cæli, * ad Oriéntem.
+<Repetitur Antiphona>
+Ecce, dabit voci suæ vocem virtútis, date glóriam Deo super Israel, * magnificéntia ejus, et virtus ejus in núbibus.
+<Repetitur Antiphona>
+Mirábilis Deus in sanctis suis, Deus Israel ipse dabit virtútem, et fortitúdinem plebi suæ, * benedíctus Deus.
+
+<Et non dicitur> Glória Patri, <sed Antiphona repetitur.>
+
+<6 Interim dum Antiphona et Psalmus prædicti dicuntur, Sacerdos circuit ecclesiam intrinsecus aspergendo: aspergit etiam specialiter loca contaminata. Quo facto, stans in presbyterio versus ad altare, dicit:>
+
+^Deus, qui in omni loco dominatiónis tuæ clemens et benígnus purificátor assístis: exáudi nos, quǽsumus, et concéde; ut in pósterum inviolábilis hujus loci permáneat benedíctio, et tui múneris benefícia univérsitas fidélium, quæ súpplicat, percípere mereátur. ~G
+
+<7 Deinde dicitur Missa de die occurrenti.>
+
+<8 Simplex Sacerdos tantum de licentia Ordinarii potest ecclesiam consecratam reconciliare, et tunc utatur ritu in Pontificali præscripto: procedatque indutus amictu, alba, cingulo, {{272}}stola et pluviali albi coloris, abhibitis <!-- sic: abhibitis pro adhibitis --> secum aliquot Clericis superpelliceis indutis.>
+
+<In casu tamen gravis et urgentis necessitatis, si Ordinarius adiri nequeat, Rectori ecclesiæ consecratæ eandem reconciliare fas est, certiore facto postea Ordinario.>
+
+@caput CAPUT 29
+@title RITUS BENEDICENDI NOVUM CŒMETERIUM
+
+<^Pridie quam fiat benedictio, ponitur in medio cœmeterii benedicendi lignea Crux, alta ad staturam hominis et ante ipsam Crucem in terra figitur paxillus tridens ligneus, altus ad cubitum unum, aptus ad affigendum illi tres candelas.>
+
+<2 Sequenti die mane Sacerdos, ab Ordinario delegatus, in sacristia paratur amictu, alba, cingulo, stola ac pluviali albi coloris, et, adhibitis aliquot Clericis indutis superpelliceis, qui deferant vasculum aquæ benedictæ, aspergillum, thuribulum cum incensi navicula, hunc Ritualem librum et tres candelas cereas, procedit ad cœmeterium benedicendum ante Crucem in medio positam, et affiguntur, et accenduntur tres candelæ super ligneum paxillum: tunc Sacerdos ante Crucem et candelas stans, discooperto capite, dicit:>
+
+~OO
+
+^Omnípotens Deus, qui es custos animárum, et tutéla salútis, fides credéntium: réspice propítius ad nostræ servitútis offícium, et ad intróitum nostrum purgétur, bene + dicátur, et sancti + ficétur hoc cœmetérium; ut humána córpora hic post vitæ cursum quiescéntia, in magno judícii die simul cum felícibus animábus mereántur adipísci vitæ perénnis gáudia. ~G
+
+<3 Mox ante ipsam Crucem omnes genibus flexis dicunt {Litanias|litaniae-sanctorum|104} ordinarias, incipiente cantore, ceteris respondentibus; et cum dictum fuerit:> Ut ómnibus fidélibus defúnctis, etc. R/ Te rogámus, audi nos, <Sacerdos surgit, et clara voce dicit, producens manu signum crucis:>
+
+Ut hoc cœmetérium purgáre, et bene + dícere dignéris. R/ Te rogámus, audi nos.
+
+<4 Deinde Sacerdos, ut prius, genuflectit, et Litaniæ perficiuntur.>
