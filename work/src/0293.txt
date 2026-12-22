@@ -22,7 +22,7 @@ In nómine Christi. Amen.
 <2 Præcedit thuriferarius cum thuribulo fumigante; deinde Subdiaconus paratus, deferens Crucem, medius inter duos acolythos cum candelabris et candelis accensis: sequitur Clerus per ordinem, ultimo Celebrans cum Diacono a sinistris, omnes cum ramis in manibus: et cantantur sequentes Antiphonæ, vel omnes, vel aliquæ, quousque durat Processio.>
 
 !m 3-5
-{{295}}!m 1-9
+{{295}}!m 1-8
 {{296}}!m 1-6
 [Ant.]{.antiphon} %(VII) Cum appropinquáret * Dóminus Jerosólymam, misit duos ex discípulis suis, dicens: Ite in castéllum, quod est contra vos: et inveniétis pullum ásinæ alligátum, super quem nullus hóminum sedit: sólvite, et addúcite mihi. Si quis vos interrogáverit, dícite: Opus Dómino est. Solvéntes adduxérunt ad Jesum: et imposuérunt illi vestiménta, et sedit super eum: álii expandébant vestiménta sua in via: álii ramos de arbóribus exsternébant: et qui sequebántur, clamábant: Hosánna, benedíctus qui venit in nómine Dómini: benedíctum regnum patris nostri David: Hosánna in excélsis: miserére nobis, fili David.
 

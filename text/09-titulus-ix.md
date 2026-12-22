@@ -105,7 +105,7 @@ In nómine Christi. Amen.
 ::: chant
 ![Cantus](images/chant/0294-3-5.png){.staves}
 
-<!-- pdf 295 (rit-01.pdf p. 295) = p. 287 -->[]{#pg-287}![Cantus](images/chant/0295-1-9.png){.staves}
+<!-- pdf 295 (rit-01.pdf p. 295) = p. 287 -->[]{#pg-287}![Cantus](images/chant/0295-1-8.png){.staves}
 
 <!-- pdf 296 (rit-01.pdf p. 296) = p. 288 -->[]{#pg-288}![Cantus](images/chant/0296-1-6.png){.staves}
 

@@ -454,7 +454,7 @@ And, as thou didst deliver that blessed virgin and martyr, St. Thecla, from most
 
 [T]{.lettrine}o thee, o blessed Joseph, patron of the dying, I have recourse. By thy most beloved ones, Jesus and Mary, who held watch at thy holy passing away, I earnestly recommend to thee the soul of this faithful servant N. in his [her] agony, that under thy protection he [she] may be preserved from the wiles of the devil and from eternal death, and that he [she] may be found worthy to enter everlasting joy. Through the same Christ our Lord. Amen.
 
-[If the sick person continues in distress of agony, it may be proper for the assistants to continue in prayer, repeating the preceding prayers, or [Ps. 117](05-titulus-v.md#ps-117-p136) and parts of [Ps. 118](05-titulus-v.md#ps-118-p137), or the Passion of Christ according to St. John.]{.rubric}
+[If the sick person continues in distress of agony, it may be proper for the assistants to continue in prayer, repeating the preceding prayers, or [Ps. 117](05-titulus-v.md#ps-117-p136) and parts of [Ps. 118](05-titulus-v.md#ps-118-p137), or the [Passion of Christ according to St. John](05-titulus-v.md#passio-secundum-joannem).]{.rubric}
 
 [When about to expire, the dying person, or those about him [her], should clearly say and repeat:]{.rubric}
 
