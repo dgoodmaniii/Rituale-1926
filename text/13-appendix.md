@@ -4709,4 +4709,582 @@ Orémus. [Oratio]{.oration}
 
 Orémus. [Oratio]{.oration}
 
-[D]{.lettrine}ómine Jesu Christe, qui tégumen nostræ mortalitátis indúere dignátus es, obsecrámus imménsam largitátis tuæ abundántiam: ut hoc genus vestimentórum, quod sancti Patres nostri, ad innocéntiæ humilitatísque indícium, in memóriam Septem Dolórum beátæ Vírginis Maríæ nos ferre sanxérunt, ita bene ✠ dícere dignéris; ut, qui (quæ) illis fúerit indútus (indúta vel fúerint indúti), córpore páriter et ánimo
+[D]{.lettrine}ómine Jesu Christe, qui tégumen nostræ mortalitátis indúere dignátus es, obsecrámus imménsam largitátis tuæ abundántiam: ut hoc genus vestimentórum, quod sancti Patres nostri, ad innocéntiæ humilitatísque indícium, in memóriam Septem Dolórum beátæ Vírginis Maríæ nos ferre sanxérunt, ita bene ✠ dícere dignéris; ut, qui (quæ) illis fúerit indútus (indúta vel fúerint indúti), córpore páriter et ánimo <!-- pdf 533 (rit-02.pdf p. 233) = p. 525 -->[]{#pg-525}índuat (-ant) te Salvatórem nostrum: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+[Aspergit Habitum aqua benedicta, dicens:]{.rubric}
+
+Aspérges me, Dómine, hyssópo et mundábor: lavábis me, et super nivem dealbábor.
+
+[Deinde benedicit coronam septem Dolorum B. Mariæ Virg., dicens:]{.rubric} Orémus. [Omnípotens et miséricors Deus](#oratio-coronae-septem-dolorum), etc., [[ut infra](#oratio-coronae-septem-dolorum), et coronam aspergit aqua benedicta.]{.rubric}
+
+[Mox Sacerdos imponit Habitum cuilibet coram se genuflexo, dicens:]{.rubric}
+
+Accipe, caríssime frater (caríssima soror), hábitum beátæ Maríæ Vírginis, singuláre signum servórum suórum, in memóriam septem Dolórum, quos ipsa in vita et morte Unigéniti Fílii sui sustínuit; ut ita indútus (-a), sub ejus patrocínio, perpétuo vivas. ℟. Amen.
+
+[Postea coronam porrigit, dicens:]{.rubric}
+
+Accipe corónam beátæ Maríæ Vírginis in memóriam septem Dolórum suórum contéxtam, ut, dum eam ore laudáveris, ejus pœnas toto corde compatiáris. ℟. Amen.
+
+[Deinde personam benedicit, dicens:]{.rubric}
+
+Benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super te (vos), et máneat semper. ℟. Amen.
+
+::: heading
+[9]{.item #app-bp-9}
+
+[BENEDICTIO CORONÆ SEPTEM DOLORUM B. M. V.]{.title}
+
+[Propria ejusdem Ordinis]{.subtitle}
+:::
+
+[Sacerdos, superpelliceo ac stola alba indutus, dicit:]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[]{#oratio-coronae-septem-dolorum}[O]{.lettrine}mnípotens et miséricors Deus, qui propter nímiam caritátem, qua dilexísti nos, Fílium tuum <!-- pdf 534 (rit-02.pdf p. 234) = p. 526 -->[]{#pg-526}unigénitum, Dóminum nostrum Jesum Christum, pro redemptióne nostra de cælis ad terram descéndere, carnem suscípere, et crucis torméntum subíre voluísti: obsecrámus imménsam cleméntiam tuam; ut hanc corónam, in memóriam septem Dolórum Genetrícis Fílii tui ab Ecclésia tua fidéli dicátam, bene ✠ dícas, et sanctí ✠ fices, et ei tantam Spíritus ✠ Sancti virtútem infúndas, ut, quicúmque eam recitáverit, ac secum portáverit, atque in domo sua reverénter tenúerit, ab omni hoste visíbili et invisíbili, semper et ubíque in hoc sǽculo liberétur, et in éxitu suo a beatíssima Vírgine María tibi, bonis opéribus coronátus, præsentári mereátur. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[Deinde Sacerdos aspergit coronam aqua benedicta.]{.rubric}
+
+::: heading
+[10]{.item #app-bp-10}
+
+[FORMULA BREVIOR BENEDICENDI CORONAM SEPTEM DOLORUM B. M. V.]{.title}
+
+[Propria ejusdem Ordinis]{.subtitle}
+
+[(Approbata a S. R. C. die 11 Febr. 1925)]{.approval}
+:::
+
+[Hæc formula tantummodo privatim adhiberi potest, si quando, ratione circumstantiarum, valde incommodum sit longiorem adhibere.]{.rubric}
+
+[A]{.lettrine}d laudem et glóriam Deíparæ Vírginis Maríæ, in memóriam Dolórum quos ipsa in vita et morte ejúsdem Fílii sui Dómini nostri Jesu Christi sustínuit, bene ✠ dicátur et sancti ✠ ficétur hæc coróna: in nómine Patris, et Fílii, ✠ et Spíritus Sancti. Amen.
+
+::: heading
+[11]{.item #app-bp-11}
+
+[BENEDICTIO ET IMPOSITIO SCAPULARIS B. M. V. DE MONTE CARMELO]{.title}
+
+[Propria Ordinis Carmelitarum Discalceatorum]{.subtitle}
+:::
+
+[Persona recipienda ad Habitum genuflexa, Sacerdos superpelliceo et stola alba indutus dicat:]{.rubric}
+
+<!-- pdf 535 (rit-02.pdf p. 235) = p. 527 -->[]{#pg-527}[Ant.]{.rubric} Suscépimus, Deus, misericórdiam tuam in médio templi tui: secúndum nomen tuum, Deus, sic et laus tua in fines terræ, justítia plena est déxtera tua.
+
+Kýrie, eléison. Christe, eléison. Kýrie, eléison. \
+Pater noster [secreto usque ad]{.rubric} \
+℣. Et ne nos indúcas in tentatiónem. \
+℟. Sed líbera nos a malo. \
+℣. Salvum (-am) fac servum tuum (ancíllam tuam). \
+℟. Deus meus, sperántem in te. \
+℣. Mitte ei, Dómine, auxílium de sancto. \
+℟. Et de Sion tuére eum (eam). \
+℣. Nihil profíciat inimícus in eo (ea). \
+℟. Et fílius iniquitátis non appónat nocére ei. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[S]{.lettrine}uscípiat te Christus in número fidélium suórum, et nos, licet indígni, te suscípimus in oratiónibus nostris. Concédat tibi Deus per Unigénitum suum, mediatórem Dei et hóminum, tempus bene vivéndi, locum bene agéndi, constántiam bene perseverándi, et ad ætérnæ vitæ hereditátem felíciter perveniéndi: et sicut nos hódie fratérna cáritas spirituáliter jungit in terris, ita divína píetas, quæ dilectiónis est auctrix et amátrix, nos cum fidélibus suis conjúngere dignétur in cælis. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[]{#habitus-carmeli-adjutorium}℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Sit nomen Dómini benedíctum. \
+℟. Ex hoc nunc, et usque in sǽculum. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[Æ]{.lettrine}térne Pater et omnípotens Deus, qui Unigénitum tuum vestem nostræ mortalitátis indúere <!-- pdf 536 (rit-02.pdf p. 236) = p. 528 -->[]{#pg-528}voluísti: obsecrámus, imménsam tuæ largitátis bene ✠ dictiónem in hoc genus efflúere vestiménti, quod sancti Patres ad innocéntiæ et humilitátis indícium a renuntiántibus sǽculo gestári sanxérunt; et sic ipsum bene ✠ dícere dignéris, ut, quicúmque eo usus fúerit, indúere mereátur ipsum Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[]{#habitus-carmeli-suppliciter}[S]{.lettrine}upplíciter te, Dómine, rogámus, ut super hunc hábitum servo tuo (ancíllæ tuæ) imponéndum bene ✠ díctio tua benígna descéndat, ut sit bene ✠ díctus, atque divína virtúte procul pellántur hóstium nostrórum visibílium et invisibílium tela nequíssima. ℟. Amen.
+
+[Aspergat Habitum aqua benedicta.]{.rubric}
+
+[¶ Si autem Habitus solum sit benedicendus, incipit a ℣.]{.rubric} [Adjutórium nostrum](#habitus-carmeli-adjutorium), [usque ad Orationem]{.rubric} [Supplíciter](#habitus-carmeli-suppliciter), [inclusive.]{.rubric}
+
+[Imponens ei Habitum, dicat:]{.rubric}
+
+Accipe, vir devóte (múlier devóta), hunc hábitum benedíctum: precans sanctíssimam Vírginem, ut ejus méritis illum pérferas sine mácula, et te ab omni adversitáte deféndat, atque ad vitam perdúcat ætérnam. ℟. Amen.
+
+Adésto, Dómine, supplicatiónibus nostris: et hunc fámulum tuum, quem (hanc fámulam tuam, quam) Sodalitáti sanctæ Religiónis Carmelitárum sociámus, perpétua tríbue firmitáte corroborári, ut, perseveránti propósito, in omni sanctitáte tibi váleat famulári.
+
+Prótege, Dómine, fámulum tuum (fámulam tuam) subsídiis pacis, et beátæ Maríæ semper Vírginis patrocíniis confidéntem, a cunctis hóstibus redde secúrum (-am).
+
+Bene ✠ dícat te Cónditor cæli et terræ, Deus omnípotens, qui te elígere dignátus est ad beatíssimæ Vírginis Maríæ de Monte Carmélo Societátem et Confraternitátem: quam precámur, ut in hora óbitus tui <!-- pdf 537 (rit-02.pdf p. 237) = p. 529 -->[]{#pg-529}cónterat caput serpéntis, qui tibi est adversárius, et tandem tamquam victor (victrix) palmam, et corónam sempitérnæ hereditátis consequáris. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Deinde aspergat Confratrem aqua benedicta, et subjungat:]{.rubric}
+
+Ego auctoritáte, qua fungor, et mihi concéssa, recípio te ad Confraternitátem sacræ Religiónis Carmelitárum, et invéstio, ac partícipem te fácio ómnium bonórum spirituálium ejúsdem Ordinis. In nómine Patris, et Fílii, ✠ et Spíritus Sancti. ℟. Amen.
+
+[His expletis, Sacerdos Confratrem paucis sed efficacioribus verbis adhortetur ad caute, pie, sancteque vivendum, ad onera omnia adimplenda tum generalia pro omnibus Confratribus, tum specialia pro iis, qui gaudere volunt privilegio, vulgo nuncupato *„Sabbatino“* (circa quæ eundem sufficienter instruat), atque ad Virginem Deiparam in posterum peculiaribus devotionis obsequiis assidue colendam, eamque veluti singularem ac dulcissimam Matrem filiali et sincero affectu prosequendam.]{.rubric}
+
+::: heading
+[12]{.item #app-bp-12}
+
+[ALIA BENEDICTIO ET IMPOSITIO SCAPULARIS B. M. V. DE MONTE CARMELO]{.title}
+
+[Propria Ordinis Carmelitarum Calceatorum]{.subtitle}
+:::
+
+[Persona recipienda ad Habitum genuflexa, Sacerdos superpelliceo et stola alba indutus dicat:]{.rubric}
+
+[Ant.]{.rubric} Suscépimus, Deus.
+
+::: heading
+[Psalmus 47]{.psalm #ps-47-p529}
+:::
+
+[M]{.lettrine}agnus Dóminus, et laudábilis nimis \* in civitáte Dei nostri, in monte sancto ejus. \
+Fundátur exsultatióne univérsæ terræ mons Sion, \* látera Aquilónis, cívitas Regis magni. \
+Deus in dómibus ejus cognoscétur, \* cum suscípiet eam. \
+Quóniam ecce reges terræ congregáti sunt: \* convenérunt in unum. \
+Ipsi vidéntes sic admiráti sunt, conturbáti sunt, commóti sunt: \* tremor apprehéndit eos. \
+<!-- pdf 538 (rit-02.pdf p. 238) = p. 530 -->[]{#pg-530}Ibi dolóres ut parturiéntis: \* in spíritu veheménti cónteres naves Tharsis. \
+Sicut audívimus, sic vídimus in civitáte Dómini virtútum, in civitáte Dei nostri: \* Deus fundávit eam in ætérnum. \
+Suscépimus, Deus, misericórdiam tuam, \* in médio templi tui. \
+Secúndum nomen tuum, Deus, sic et laus tua in fines terræ: \* justítia plena est déxtera tua. \
+Lætétur mons Sion, et exsúltent fíliæ Judæ, \* propter judícia tua, Dómine. \
+Circúmdate Sion, et complectímini eam: \* narráte in túrribus ejus. \
+Pónite corda vestra in virtúte ejus: \* et distribúite domos ejus, ut enarrétis in progénie áltera. \
+Quóniam hic est Deus, Deus noster in ætérnum, et in sǽculum sǽculi: \* ipse reget nos in sǽcula. \
+Glória Patri.
+
+::: heading
+[Psalmus 132]{.psalm #ps-132-p530}
+:::
+
+[E]{.lettrine}cce, quam bonum, et quam jucúndum \* habitáre fratres in unum: \
+Sicut unguéntum in cápite, \* quod descéndit in barbam, barbam Aaron, \
+Quod descéndit in oram vestiménti ejus: \* sicut ros Hermon, qui descéndit in montem Sion. \
+Quóniam illic mandávit Dóminus benedictiónem, \* et vitam usque in sǽculum. \
+Glória Patri.
+
+[Ant.]{.rubric} Suscépimus, Deus, misericórdiam tuam, in médio templi tui: secúndum nomen tuum, Deus, sic et laus tua in fines terræ: justítia plena est déxtera tua.
+
+Kýrie, eléison. Christe, eléison. Kýrie, eléison. \
+Pater noster [secreto usque ad]{.rubric} \
+℣. Et ne nos indúcas in tentatiónem. \
+℟. Sed líbera nos a malo. \
+℣. Salvum (-am) fac servum tuum (ancíllam tuam). \
+℟. Deus meus, sperántem in te. \
+℣. Mitte ei, Dómine, auxílium de sancto. \
+℟. Et de Sion tuére eum (eam). \
+℣. Nihil profíciat inimícus in eo (ea). \
+℟. Et fílius iniquitátis non appónat nocére ei. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+<!-- pdf 539 (rit-02.pdf p. 239) = p. 531 -->[]{#pg-531}Orémus. [Oratio]{.oration}
+
+[S]{.lettrine}uscípiat te Christus in número fidélium suórum, et nos licet indígni te suscípimus in oratiónibus nostris. Concédat tibi Deus per Unigénitum suum, mediatórem Dei et hóminum, tempus bene vivéndi, locum bene agéndi, constántiam bene perseverándi, et ad ætérnæ vitæ hereditátem felíciter perveniéndi. Et sicut nos hódie fratérna cáritas spirituáliter jungit in terris, ita divína píetas, quæ dilectiónis est auctrix et amátrix, nos cum fidélibus suis conjúngere dignétur in cælis. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[A]{.lettrine}désto, Dómine, supplicatiónibus nostris et hunc fámulum tuum, quem (hanc fámulam tuam, quam) in tuo sancto nómine ad participatiónem ómnium bonórum spirituálium, et fraternitátem recípimus hujus sacræ Religiónis, beátæ Genetríci tuæ Vírgini et Matri Maríæ speciáliter dedicátæ, bene ✠ dícere dignéris: et præsta; ut te largiénte devótus (-a) in Ecclésia persístere váleat cum augménto virtútum: atque suffrágiis hujúsmodi sacri Ordinis adjútus (-a) vitam percípere mereátur ætérnam: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+[Deinde conversus ad Habitum dicat:]{.rubric}
+
+[]{#habitus-carmeli-ostende}℣. Osténde nobis, Dómine, misericórdiam tuam. \
+℟. Et salutáre tuum da nobis. \
+℣. Dómine, Deus virtútum, convérte nos. \
+℟. Et osténde fáciem tuam, et salvi érimus. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[S]{.lettrine}upplíciter te, Dómine, rogámus, ut super hunc hábitum servo tuo (ancíllæ tuæ) imponéndum bene ✠ díctio tua benígna descéndat, ut sit bene ✠ díctus, atque divína virtúte procul pellántur hóstium nostrórum visibílium et invisibílium tela nequíssima. ℟. Amen.
+
+<!-- pdf 540 (rit-02.pdf p. 240) = p. 532 -->[]{#pg-532}Orémus. [Oratio]{.oration}
+
+[C]{.lettrine}aput ómnium fidélium Deus, et humáni géneris Salvátor, hunc hábitum, quem propter tuum, tuǽque Genetrícis Vírginis Maríæ de Monte Carmélo amórem, atque devotiónem servus tuus est delatúrus (ancílla tua est delatúra), déxtera tua sanctí ✠ fica; et hoc, quod per illud mýstice datur intéllegi, tua semper custódia, córpore et ánimo servétur: et ad remuneratiónem perpétuam cum Sanctis ómnibus felicíssime perducátur: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[]{#habitus-carmeli-creator}[C]{.lettrine}reátor, Conservátor, et Salvátor ómnium, largítor humánæ salútis Deus, et dator grátiæ spirituális, bene ✠ dictiónem tuam super hunc hábitum immítte: ut, qui (quæ) eum gestáverit, cælésti virtúte munítus (-a) fidem íntegram, spem firmam, et caritátem desiderátam téneat, et a te numquam separári permíttas: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+[Deinde aspergat Habitum aqua benedicta, et postea ipsum imponat personæ recipiendæ (cuilibet separatim) dicens:]{.rubric}
+
+Accipe vir devóte (múlier devóta) hunc hábitum benedíctum: precans sanctíssimam Vírginem, ut ejus méritis illum pérferas sine mácula, et te ab omni adversitáte deféndat, atque ad vitam perdúcat ætérnam. ℟. Amen.
+
+[Deinde dicat:]{.rubric}
+
+Ego ex potestáte mihi trádita, et concéssa, suscípio ac recípio te ad participatiónem ómnium oratiónum, disciplinárum, precum, suffragiórum, eleemosynárum, jejuniórum, vigiliárum, Missárum, Horárum canonicárum ac ceterórum bonórum spirituálium, quæ passim die, noctúque, cooperánte misericórdia Jesu Christi, a Religiósis totíus nostræ sacræ Religiónis peragúntur. In nómine Patris, et Fílii, ✠ et Spíritus Sancti. ℟. Amen.
+
+[Postea signo crucis benedicens personam receptam dicat:]{.rubric}
+
+Bene ✠ dícat te Cónditor cæli et terræ, Deus omnípotens, qui te elígere dignátus est ad beatíssimæ <!-- pdf 541 (rit-02.pdf p. 241) = p. 533 -->[]{#pg-533}Vírginis Maríæ de Monte Carmélo Societátem et Confraternitátem: quam precámur, ut in hora óbitus tui cónterat caput serpéntis, qui tibi est adversárius, et tandem tamquam victor (victrix) palmam, et corónam sempitérnæ hereditátis consequáris. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Deinde aspergatur persona aqua benedicta.]{.rubric}
+
+[Si plures simul recipiendi sint, mutetur numerus.]{.rubric}
+
+[Quando Habitus solummodo benedicendus erit, tunc benedictio incipit a ℣.]{.rubric} [Osténde nobis, Dómine](#habitus-carmeli-ostende), [et concluditur cum Oratione]{.rubric} [Creátor](#habitus-carmeli-creator), etc.
+
+[Omnibus expletis, Sacerdos Confratrem paucis sed efficacioribus verbis adhortetur ad caute, pie sancteque vivendum, ad onera omnia adimplenda tum generalia pro omnibus Confratribus, tum specialia pro iis, qui gaudere volunt privilegio, vulgo nuncupato *„Sabbatino“* (circa quæ eundem sufficienter instruat), atque ad Virginem Deíparam in posterum peculiaribus devotionis obsequiis assidue colendam, eamque veluti singularem ac dulcissimam Matrem filiali et sincero affectu prosequendam.]{.rubric}
+
+::: heading
+[13]{.item #app-bp-13}
+
+[FORMULA BREVIOR BENEDICENDI ET IMPONENDI SCAPULARE B. M. V. DE MONTE CARMELO]{.title}
+
+[quæ adhiberi potest, præsertim in privatis receptionibus, vel occasione magni concursus, ad majorem Sacerdotis recipientis commoditatem]{.subtitle}
+
+[(Approbata a S. R. C. die 24 Julii 1888)]{.approval}
+:::
+
+[Persona recipienda ad Habitum genuflexa, Sacerdos superpelliceo et stola albi coloris, aut saltem stola indutus, dicat:]{.rubric}
+
+[]{#habitus-carmeli-brevior-ostende}℣. Osténde nobis, Dómine, misericórdiam tuam. \
+℟. Et salutáre tuum da nobis. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[]{#habitus-carmeli-brevior-oratio}[D]{.lettrine}ómine Jesu Christe, humáni géneris Salvátor, hunc hábitum, quem propter tuum tuǽque Gene<!-- pdf 542 (rit-02.pdf p. 242) = p. 534 -->[]{#pg-534}trícis Vírginis Maríæ de Monte Carmélo amórem servus tuus (ancílla tua) devóte est delatúrus (-a) déxtera tua sanctí ✠ fica, ut eádem Genetríce tua intercedénte, ab hoste malígno defénsus (-a) in tua grátia usque ad mortem persevéret: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+[Deinde aspergat Habitum aqua benedicta, et postea illum imponat personæ, vel personis (cuilibet separatim) dicens:]{.rubric}
+
+Accipe hunc hábitum benedíctum precans sanctíssimam Vírginem, ut ejus méritis illum pérferas sine mácula, et te ab omni adversitáte deféndat, atque ad vitam perdúcat ætérnam. ℟. Amen.
+
+[Postea subjungat:]{.rubric}
+
+Ego, ex potestáte mihi concéssa, recípio te (vos) ad participatiónem ómnium bonórum spirituálium, quæ, cooperánte misericórdia Jesu Christi, a Religiósis de Monte Carmélo peragúntur. In nómine Patris, et Fílii, ✠ et Spíritus Sancti. ℟. Amen.
+
+Bene ✠ dícat te (vos) Cónditor cæli et terræ, Deus omnípotens, qui te (vos) cooptáre dignátus est in Confraternitátem beátæ Maríæ Vírginis de Monte Carmélo: quam exorámus, ut in hora óbitus tui (vestri) cónterat caput serpéntis antíqui, atque palmam et corónam sempitérnæ hereditátis tandem consequáris (consequámini). Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Aspergatur persona aqua benedicta. Si plures simul recipiendi sint, mutetur numerus.]{.rubric}
+
+[Si Habitus solummodo benedicendus sit, tunc benedictio incipit a ℣.]{.rubric} [Osténde](#habitus-carmeli-brevior-ostende), [et concluditur cum Oratione]{.rubric} [Dómine Jesu Christe](#habitus-carmeli-brevior-oratio).
+
+::: heading
+[14]{.item #app-bp-14}
+
+[FORMULA BREVIOR BENEDICENDI ET IMPONENDI QUINQUE SCAPULARIA]{.title}
+
+[sanctissimæ Trinitatis, Passionis D. N. J. C., beatæ Mariæ Virginis sub respectivo titulo immaculatæ Conceptionis, Septem Dolorum et Montis Carmeli]{.subtitle}
+:::
+
+[Suscepturi Scapularia genuflectunt; et Sacerdos, superpelliceo ac stola alba indutus, dicit:]{.rubric}
+
+<!-- pdf 543 (rit-02.pdf p. 243) = p. 535 -->[]{#pg-535}℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Jesu Christe, ómnium caput fidélium, et humáni géneris Salvátor, qui tégumen nostræ mortalitátis indúere dignátus es: obsecrámus imménsam largitátis tuæ abundántiam, ut induménta hæc in obséquium sanctíssimæ Trinitátis institúta, nec non in honórem et memóriam dolorosíssimæ Passiónis tuæ, in honórem beatíssimæ Vírginis Matris tuæ sub título immaculátæ Conceptiónis, Septem Dolórum et Montis Carméli, ita bene ✠ dícere et sancti ✠ ficáre dignéris; ut, qui (quæ) ea assúmpserint, eádem Genetríce tua intercedénte, te quoque salutáre nostrum, córpore et ánima indúere mereántur: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+[Et aspergantur aqua benedicta.]{.rubric}
+
+[Mox Sacerdos omnibus Scapularia singillatim imponat, ac deinde formulam proferat supra omnes simul.]{.rubric}
+
+[1]{.num #app-bp-14-n1} Accípite hábitum Ordinis sanctíssimæ Trinitátis in fídei, spei, et caritátis augméntum, ut induátis novum hóminem, qui secúndum Deum creátus est in justítia et sanctitáte.
+
+[2]{.num #app-bp-14-n2} Accípite scapuláre Passiónis Dómini nostri Jesu Christi, ut véterem hóminem exúti novúmque indúti, ipsum digne perferátis, et ad vitam perveniátis sempitérnam.
+
+[3]{.num #app-bp-14-n3} Accípite scapuláre devotórum beatíssimæ Maríæ Vírginis sine labe concéptæ, ut ejus intercessióne ab omni inquinaménto mundáti, ad vitam perveniátis ætérnam.
+
+[4]{.num #app-bp-14-n4} Accípite hábitum Servórum beatíssimæ Maríæ Vírginis septem Dolóres ejus devóte recoléntium, ut dolóres ipsos assídue recogitántes, Passiónem Dómini nostri Jesu Christi in corde et córpore vestro impréssam júgiter teneátis.
+
+[5]{.num #app-bp-14-n5} Accípite hábitum Societátis et Confraternitátis beátæ Maríæ Vírginis de Monte Carmélo, precántes <!-- pdf 544 (rit-02.pdf p. 244) = p. 536 -->[]{#pg-536}eándem sanctíssimam Vírginem, ut ejus méritis illum perferátis sine mácula et vos ab omni adversitáte deféndat atque ad vitam perdúcat ætérnam.
+
+Ego ex facultáte Apostólica mihi delegáta, recípio vos in participatiónem bonórum spirituálium horum Ordinum seu Congregatiónum et indulgentiárum, quæ per Sanctæ Sedis privilégia prædíctis scapuláribus concéssæ sunt. In nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti. ℟. Amen.
+
+℣. Salvos fac servos tuos. \
+℟. Deus meus, sperántes in te. \
+℣. Mitte eis, Dómine, auxílium de sancto. \
+℟. Et de Sion tuére eos. \
+℣. Esto eis, Dómine, turris fortitúdinis. \
+℟. A fácie inimíci. \
+℣. Nihil profíciat inimícus in eis. \
+℟. Et fílius iniquitátis non appónat nocére eis. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[A]{.lettrine}désto, Dómine, supplicatiónibus nostris, et quibus in tuo nómine sacros hábitus imposúimus, ita bene ✠ dícere dignéris, ut tuæ grátiæ cooperántes, vitam cónsequi mereántur ætérnam. Per Christum, Dóminum nostrum. ℟. Amen.
+
+Benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos, et máneat semper. ℟. Amen.
+
+[Formula recitetur numero singulari, si uni tantum personæ sint Scapularia imponenda.]{.rubric}
+
+::: heading
+[15]{.item #app-bp-15}
+
+[BENEDICTIO SCAPULARIS PRETIOSI SANGUINIS]{.title}
+:::
+
+[Scapulare fieri solet ex lana rubei coloris cum imagine Ssmi Crucifixi, vel Ssmi Cordis D. N. J. C. Sanguinem manantis super Calicem.]{.rubric}
+
+<!-- pdf 545 (rit-02.pdf p. 245) = p. 537 -->[]{#pg-537}[Suscepturus Scapulare genuflectit; et Sacerdos, superpelliceo ac stola rubea indutus, dicit:]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Redemísti nos, Dómine, in Sánguine tuo. \
+℟. Et fecísti nos Deo nostro regnum. \
+℣. Te ergo quǽsumus, tuis fámulis súbveni. \
+℟. Quos pretióso Sánguine redemísti. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[Æ]{.lettrine}térne Pater, et omnípotens Deus, qui Unigénitum tuum vestem nostræ mortalitátis indúere, et Sánguinem suum pretiósum pro mundi salúte effúndere voluísti: obsecrámus cleméntiam tuam, ut hoc genus vestiménti quod in signum devotiónis fidélium erga salútis nostræ prétium institútum est, bene ✠ dícere, et sancti ✠ ficáre dignéris; ut, quicúmque eo usus fúerit, indúere mereátur eúndem Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+::: heading
+[16]{.item #app-bp-16}
+
+[BENEDICTIO FUNICULORUM ET VITTARUM PRETIOSI SANGUINIS]{.title}
+:::
+
+[Vittæ fiunt ex lana rubei coloris, quæ, si exterius a mulieribus ferantur, a sinistro latere pendent. Funiculi pariter ex lana rubea conficiuntur.]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Redemísti nos, Dómine, in Sánguine tuo. \
+℟. Et fecísti nos Deo nostro regnum. \
+℣. Te ergo quǽsumus, tuis fámulis súbveni. \
+℟. Quos pretióso Sánguine redemísti. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+<!-- pdf 546 (rit-02.pdf p. 246) = p. 538 -->[]{#pg-538}Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens sempitérne Deus, qui Unigénitum Fílium tuum constituísti humáni géneris Redemptórem, ac ejus Sánguine placári voluísti: da nobis tuæ dilectiónis augméntum, et super hos funículos (vel super has vittas) bene ✠ dictiónem tuam infúndere dignáre; ut, quicúmque eis cinctus fúerit, suórum delictórum contritiónem in terris habére mereátur, et ab omni carnis labe, cunctísque perículis mentis et córporis liberátus, ad vitam pervéniat ætérnam. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergantur aqua benedicta.]{.rubric}
+
+::: heading
+[17]{.item #app-bp-17}
+
+[BENEDICTIO VESTIS VOTIVÆ PRETIOSI SANGUINIS]{.title}
+:::
+
+[Vestis votiva nigra adhibetur.]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Redemísti nos, Dómine, in Sánguine tuo. \
+℟. Et fecísti nos Deo nostro regnum. \
+℣. Te ergo quǽsumus, tuis fámulis súbveni. \
+℟. Quos pretióso Sánguine redemísti. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine sancte, Pater omnípotens, ætérne Deus, a quo descéndit omne bonum, et omne donum: tibi grátias reférimus pro suscéptis votis, et per mérita pretiosíssimi Sánguinis dilécti Fílii tui Dómini nostri Jesu Christi, ac per intercessiónem beatíssimæ Vírginis Maríæ præsta fámulæ tuæ, quæ hanc vestem indúerit, salútem mentis et córporis; ut te Creatórem ómnium recta fide colat, et in Fílium tuum Unigénitum, Redemptórem mundi, spem suam confírmet, teque summum bonum super ómnia díligat, ac sanctis <!-- pdf 547 (rit-02.pdf p. 247) = p. 539 -->[]{#pg-539}mandátis tuis semper obœ́diat, donec ad ætérnam glóriam felíciter perducátur. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[Et aspergatur aqua benedicta.]{.rubric}
+
+::: heading
+[18]{.item #app-bp-18}
+
+[BENEDICTIO ET IMPOSITIO SCAPULARIS SACRI CORDIS JESU]{.title}
+
+[(Approbata a S. R. C. die 4 Aprilis 1900)]{.approval}
+:::
+
+[Suscepturus Scapulare genuflectit; et Sacerdos, superpelliceo et stola alba indutus, dicit:]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Osténde nobis, Dómine, misericórdiam tuam. \
+℟. Et salutáre tuum da nobis. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Jesu, qui ineffábiles Cordis tui divítias Ecclésiæ sponsæ tuæ singulári dilectiónis benefício aperuísti: hoc Scapuláre ejúsdem Cordis tui emblémate decorátum bene ✠ dícere dignéris; ut, quicúmque illud devóte gestáverit, intercedénte beáta et clementíssima Genetríce tua María, virtútibus et donis cæléstibus ditári mereátur: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+[Postea Sacerdos Scapulare aspergat aqua benedicta, illudque imponat, dicens:]{.rubric}
+
+Accipe, frater (soror), hoc Scapuláre sacri Cordis Jesu, quo ornátus (-a) in honórem et memóriam amóris et passiónis ejus, per intercessiónem beátæ Maríæ Vírginis, Matris misericórdiæ, divínæ grátiæ largitátem et ætérnæ glóriæ fructum cónsequi mereáris. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[Si Scapulare pluribus imponatur, omnia plurali numero dicantur.]{.rubric}
+
+<!-- pdf 548 (rit-02.pdf p. 248) = p. 540 -->[]{#pg-540}[Deinde una vice cum adscripto dicat sive latino sive vernaculo idiomate sequentes preces jaculatorias:]{.rubric}
+
+Jesu, mitis et húmilis corde, fac cor nostrum sicut cor tuum.
+
+María, Mater grátiæ, Mater misericórdiæ, tu nos ab hoste prótege, et mortis hora súscipe.
+
+::: heading
+[19]{.item #app-bp-19}
+
+[BENEDICTIO ET IMPOSITIO SCAPULARIS IMMACULATI CORDIS B. M. V.]{.title}
+:::
+
+[Suscepturus Scapulare genuflectit; et Sacerdos, superpelliceo et stola coloris albi indutus, dicit:]{.rubric}
+
+[Ant.]{.rubric} Suscépimus, Deus, misericórdiam tuam in médio templi tui: secúndum nomen tuum, Deus, sic et laus tua in fines terræ: justítia plena est déxtera tua.
+
+Kýrie, eléison. Christe, eléison. Kýrie, eléison. \
+Pater noster [secreto usque ad]{.rubric} \
+℣. Et ne nos indúcas in tentatiónem. \
+℟. Sed líbera nos a malo. \
+℣. Salvum (salvam, vel salvos) fac servum tuum (ancíllam tuam, vel servos tuos). \
+℟. Deus meus, sperántem (-es) in te. \
+℣. Mitte ei(s), Dómine, auxílium de sancto. \
+℟. Et de Sion tuére eum (eam, vel eos). \
+℣. Nihil profíciat inimícus in eo (ea, vel eis). \
+℟. Et fílius iniquitátis non appónat nocére ei(s). \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[S]{.lettrine}uscípiat te (vos) Christus in número fidélium suórum, et nos, licet indígni, te (vos) suscípimus in oratiónibus nostris. Concédat tibi (vobis) Deus, per Unigénitum suum, mediatórem Dei et hóminum, tempus bene vivéndi, locum bene agéndi, constántiam bene perseverándi, et ad ætérnæ vitæ hereditátem felíciter perveniéndi. Et sicut nos hódie fratérna cáritas spirituáliter jungit in terris, ita divína píetas, quæ <!-- pdf 549 (rit-02.pdf p. 249) = p. 541 -->[]{#pg-541}dilectiónis est auctrix, nos cum fidélibus suis conjúngere dignétur in cælis: Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[Postea benedicit Scapulare dicens:]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, cujus verbo sanctificántur ómnia, bene ✠ dictiónem tuam effúnde super hábitum istum (hábitus istos): et præsta; ut, qui eo (eis) secúndum legem et voluntátem tuam cum gratiárum actióne usus fúerit (usi fúerint), per invocatiónem sanctíssimi nóminis tui, córporis sanitátem et ánimæ tutélam, te auctóre, percípia(n)t. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Deinde aspergit aqua benedicta Scapulare, et singulis petentibus illud imponit, dicens:]{.rubric}
+
+Accipe, frater (soror), hunc hábitum benedíctum, precans sanctíssimam Vírginem, ut ejus méritis illum pérferas sine mácula, teque ab omni adversitáte deféndat, et ad vitam perdúcat ætérnam. ℟. Amen.
+
+::: heading
+[20]{.item #app-bp-20}
+
+[BENEDICTIO ET IMPOSITIO SCAPULARIS SACRORUM CORDIUM JESU ET MARIÆ]{.title}
+:::
+
+[Suscepturus Scapulare genuflectit; et Sacerdos, superpelliceo et stola alba indutus, dicit:]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Osténde nobis, Dómine, misericórdiam tuam. \
+℟. Et salutáre tuum da nobis. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+<!-- pdf 550 (rit-02.pdf p. 250) = p. 542 -->[]{#pg-542}Orémus. [Oratio]{.oration}
+
+[C]{.lettrine}lementíssime Deus, qui ad peccatórum salútem et miserórum perfúgium Cor Fílii tui Jesu Christi caritáte et misericórdia plenum et Cor beátæ Maríæ Vírginis eídem simíllimum esse voluísti; hoc Scapuláre in honórem et memóriam eorúndem sacrórum Córdium gestándum bene ✠ dícere dignéris, ut hic fámulus tuus indútus (hæc fámula tua indúta), méritis et intercessióne ipsíus Deíparæ Vírginis, secúndum Cor Jesu inveníri mereátur. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[Postea Sacerdos Scapulare aspergat aqua benedicta, illudque imponat, dicens:]{.rubric}
+
+Accipe, frater (soror), Scapuláre sacrórum Córdium Jesu et Maríæ, ut sub ejus protectióne et custódia, utriúsque sacratíssimi Cordis virtútes recoléndo et imitándo, resurrectiónis glóriæ dignus (-a) efficiáris. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
+
+[Si Scapulare pluribus imponatur, omnia plurali numero dicantur.]{.rubric}
+
+[Deinde una vice cum adscripto dicat sive latino sive vernaculo idiomate sequentes preces jaculatorias:]{.rubric}
+
+Cor Jesu sacratíssimum, miserére nobis. \
+Cor Maríæ immaculátum, ora pro nobis.
+
+::: heading
+[21]{.item #app-bp-21}
+
+[BENEDICTIO ET IMPOSITIO SCAPULARIS B. M. V. DE MERCEDE]{.title}
+
+[Propria Ord. B. M. V. de Mercede Red. Captivorum]{.subtitle}
+:::
+
+[Suscepturus Scapulare genuflectit; et Sacerdos, superpelliceo et stola albi coloris indutus, dicit:]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Osténde nobis, Dómine, misericórdiam tuam. \
+℟. Et salutáre tuum da nobis. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+<!-- pdf 551 (rit-02.pdf p. 251) = p. 543 -->[]{#pg-543}Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Jesu Christe, qui tégumen nostræ mortalitátis indúere dignátus es: obsecrámus imménsæ largitátis tuæ abundántiam; ut hunc hábitum, quem sancti Patres ad innocéntiæ et sanctitátis indícium ferre sanxérunt, ita bene ✠ dícere dignéris, ut, qui eo usus fúerit, te indúere mereátur: Qui vivis et regnas per ómnia sǽcula sæculórum. ℟. Amen.
+
+[Deinde aspergat habitum aqua benedicta, et eo postulantem induat, dicens:]{.rubric}
+
+Ego auctoritáte Dómini nostri Jesu Christi, et Apostolórum Petri et Pauli, et mihi commíssa, do tibi hábitum Religiónis beátæ Maríæ de Mercéde, propter devotiónem, quam geris ad sacratíssimam et immaculátam Matrem Dei Maríam, et Ordinem ejus sub nómine fundátum: cum quo in præsénti grátiam Spíritus Sancti adipísci váleas, et in futúro sǽculo glóriam ætérnam, quæ prǽmium est electórum. In nómine Patris, et Fílii, ✠ et Spíritus Sancti. ℟. Amen.
+
+[Postea dicatur Hymnus]{.rubric} [Veni, Creátor Spíritus](#veni-creator-p506)<!-- orig. pag. 506 -->, etc., [[ut supra in Ritu erigendi Stationes Viæ Crucis](#veni-creator-p506)<!-- orig. pag. 506 -->.]{.rubric}
+
+℣. Emítte Spíritum tuum, et creabúntur. \
+℟. Et renovábis fáciem terræ. \
+℣. Salvum (-am) fac servum tuum (ancíllam tuam). \
+℟. Deus meus, sperántem in te. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[A]{.lettrine}désto, Dómine, supplicatiónibus nostris: et hunc fámulum tuum (hanc fámulam tuam) bene ✠ dícere dignéris, cui in tuo sancto nómine hábitum sanctæ Religiónis beátæ Maríæ de Mercéde impónimus, quem ex devotióne cupit portáre, dum vitam dúxerit in humánis; ut, te largiénte, et devótus (-a) in Ecclésia persístere, et vitam percípere mereátur ætérnam. Per Christum, Dóminum nostrum. ℟. Amen.
+
+<!-- pdf 552 (rit-02.pdf p. 252) = p. 544 -->[]{#pg-544}
+
+::: heading
+[22]{.item #app-bp-22}
+
+[BENEDICTIO EJUSDEM SCAPULARIS SINE IMPOSITIONE]{.title}
+
+[Propria ejusdem Ordinis]{.subtitle}
+:::
+
+[Sacerdos, superpelliceo et stola albi coloris indutus, dicit:]{.rubric}
+
+℣. Adjutórium nostrum in nómine Dómini. \
+℟. Qui fecit cælum et terram. \
+℣. Osténde nobis, Dómine, misericórdiam tuam. \
+℟. Et salutáre tuum da nobis. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}ómine Jesu Christe, qui tégumen nostræ mortalitátis indúere dignátus es: obsecrámus imménsæ largitátis tuæ abundántiam; ut hoc genus vestimentórum, quod sancti Patres ad innocéntiæ et sanctitátis indícium ferre sanxérunt, ita bene ✠ dícere dignéris, ut, qui eo usus fúerit, te indúere mereátur: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+Orémus. [Oratio]{.oration}
+
+[P]{.lettrine}ater misericordiárum et Deus totíus consolatiónis, qui te máxime mirábilem et laudábilem præbes in gloriosíssima Vírgine María, unigéniti Fílii tui matre, qui nobis eam in misericórdiæ matrem donásti, captivorúmque redemptrícem effecísti, in ipsáque glorificári cómplaces: tuam súpplices exorámus cleméntiam; ut super hoc signum scapuláre seu vestiméntum, pro ipsíus sanctíssimæ Vírginis veneratióne adaptátum, et super quámlibet ipsíus partem, sacram tuam bene ✠ dictiónem benígnus effúndas; et præstes, ut, qui eam devóte colúerit, potentíssimum redemptrícis supérnæ experiátur auxílium, tuámque misericórdiam piíssimam in præsénti et in futúro sǽculo. Per eúndem Christum, Dóminum nostrum. ℟. Amen.
