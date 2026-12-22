@@ -307,7 +307,7 @@ Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grát
 
 ~OO
 
-^Exáudi, Dómine, Pater clementíssime, preces nostras: et hæc purificánda vasa et ornaménta sacri Altáris, atque Ecclésiæ tuæ sacri ministérii úsui præparáta, bene + dícere, et sancti + ficáre dignéris. ~G
+^Exáudi, Dómine, Pater clementíssime, preces nostras: et hæc purificánda vasa et ornaménta sacri Altáris, atque Ecclésiæ tuæ sacri ministérii úsui præparáta<!-- impr. „ræparáta“, littera p deficiente -->, bene + dícere, et sancti + ficáre dignéris. ~G
 
 ~OO
 
