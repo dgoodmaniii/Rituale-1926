@@ -1,0 +1,31 @@
+/* Rituale Romanum 1925: display of the semantic markup.  Everything below only dresses
+   the classes used in the text; the Markdown is complete without it. */
+:root { --red: #b3261e; --ink: #1d1b19; }
+html { background: #fbf6ec; color: var(--ink); }
+body { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; font: 1.1rem/1.5 "Junicode", "EB Garamond", "Palatino Linotype", Georgia, serif; }
+p { margin: .55em 0; hyphens: auto; }
+a { color: inherit; text-decoration: underline dotted; text-underline-offset: .15em; }
+hr { width: 5rem; border: 0; border-top: 1px solid currentColor; margin: 1.5rem auto; }
+img.plate { display: block; max-width: 100%; margin: 1.2rem auto; }
+figure { margin: 1.2rem 0; } figcaption { display: none; }
+
+.rubric, .rubric em, .mode, .antiphon, .responsory { color: var(--red); }
+.rubric { font-size: .95em; }
+.formula { color: var(--ink); }
+.lettrine { color: var(--red); font-size: 1.7em; line-height: 1; }
+.num { font-weight: 600; margin-right: .15em; }
+
+.heading { text-align: center; margin: 1.8rem 0 .8rem; break-after: avoid; }
+.heading p { margin: .25em 0; hyphens: manual; }
+.part { font-size: 1.7em; color: var(--red); letter-spacing: .04em; }
+.titulus { font-size: 1.3em; letter-spacing: .08em; }
+.caput, .oration, .exorcism, .canticle, .psalm, .hour, .nocturn, .hymn, .occasion, .lesson, .unction, .citation, .part-of-office { color: var(--red); }
+.title { font-size: 1.2em; font-weight: 700; }
+.section, .blessing { font-weight: 700; }
+.item { font-weight: 700; }
+.reserved { font-weight: 700; }
+.approval { font-size: .95em; }
+
+.chant { margin: 1rem 0; } .chant img { display: block; width: 100%; background: #fff; }
+.vernacula { font-size: .9em; border-top: 1px solid; margin: 1rem 0; padding-top: .3rem; }
+.center { text-align: center; } .right { text-align: right; }

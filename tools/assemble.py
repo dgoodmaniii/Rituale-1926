@@ -17,7 +17,7 @@ Notation (see work/CONVENTIONS.md):
   {#id}               anchor
   !m 1-3              staves 1-3 of the current page (image); several such lines may follow
                       one another, and the words sung come after them   %(VIII G)  mode
-  !img name alt       illustration images/name.png
+  !img name alt       illustration images/name.jpg
   newline in a paragraph = line break
 """
 import re, sys, glob, os
