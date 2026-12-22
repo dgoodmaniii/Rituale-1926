@@ -60,7 +60,7 @@ Each has a `<!-- sic … -->` comment in the text.
 | 596 | in casa | in casu |
 | 607, 609 | references 623, 518 | 409, 517 |
 
-Also noticed: "ræparáta" (p. 484); the plate facing Titulus V cites Luc. 23, 42 (its text is Luc. 22, 42); and two wrong page references, 166 for 162 (p. 148) and 856 for 556 (p. 558), whose links go to the right place.
+Also noticed: "ræparáta" for præparáta (p. 484), where the missing p has been restored; the plate facing Titulus V cites Luc. 23, 42 (its text is Luc. 22, 42); and two wrong page references, 166 for 162 (p. 148) and 856 for 556 (p. 558), whose links go to the right place.
 
 ## How it is built
 
