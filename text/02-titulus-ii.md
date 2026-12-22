@@ -566,8 +566,13 @@ Glória Patri.
 
 Orémus. [Oratio]{.oration}
 
-[O]{.lettrine}mnípotens, sempitérne Deus, qui dedísti fámulis tuis in confessióne veræ fídei, ætérnæ Trinitátis glóriam agnóscere, et in poténtia majestátis adoráre unitátem: quǽsumus; ut, ejúsdem fídei firmitáte, ab ómnibus semper muniámur advérsis. \
-<!-- pdf 33 (rit-01.pdf p. 33) = p. 25 -->[]{#pg-25}@oration Oratio
+[O]{.lettrine}mnípotens, sempitérne Deus, qui dedísti fámulis tuis in confessióne veræ fídei, ætérnæ Trinitátis glóriam agnóscere, et in poténtia majestátis adoráre unitátem: quǽsumus; ut, ejúsdem fídei firmitáte, ab ómnibus semper muniámur advérsis.
+
+<!-- pdf 33 (rit-01.pdf p. 33) = p. 25 -->[]{#pg-25}
+
+::: heading
+[Oratio]{.oration}
+:::
 
 [A]{.lettrine}désto supplicatiónibus nostris, omnípotens Deus: et quod humilitátis nostræ geréndum est ministério, tuæ virtútis impleátur efféctu.
 
@@ -1073,8 +1078,9 @@ Accipe lámpadem ardéntem, et irreprehensíbilis custódi Baptísmum tuum: serv
 
 * * *
 
-[[50]{.num #t2-c4-n50} Postea Sacerdos dicit *(in plurali pro pluribus)*:]{.rubric} N. Vade (Ite) in pace, et Dóminus sit tecum (vobíscum). ℟. Amen. \
-<!-- pdf 49 (rit-01.pdf p. 49) = p. 41 -->[]{#pg-41}[51 Ritus superius descriptus servandus est etiam a Diacono Baptismum sollemnem ministrante, qui tamen sale et aqua utetur a Sacerdote ad hunc usum rite prius benedictis.]{.rubric}
+[[50]{.num #t2-c4-n50} Postea Sacerdos dicit *(in plurali pro pluribus)*:]{.rubric} N. Vade (Ite) in pace, et Dóminus sit tecum (vobíscum). ℟. Amen.
+
+<!-- pdf 49 (rit-01.pdf p. 49) = p. 41 -->[]{#pg-41}[[51]{.num #t2-c4-n51} Ritus superius descriptus servandus est etiam a Diacono Baptismum sollemnem ministrante, qui tamen sale et aqua utetur a Sacerdote ad hunc usum rite prius benedictis.]{.rubric}
 
 [[52]{.num #t2-c4-n52} Si adsit Episcopus, qui id legitime præstare possit, ab eo Neophyti Sacramento Confirmationis initiantur.]{.rubric}
 
@@ -1540,7 +1546,8 @@ In nómine Patris, et Fílii, et Spíritus Sancti.
 
 [[23]{.num #t2-c6-n23} Tum Sacerdos quoque facit crucem in fronte ejus *(singularum)*, dicens:]{.rubric}
 
-In nómine Patris, et Fílii, et Spíritus Sancti. \
+In nómine Patris, et Fílii, et Spíritus Sancti.
+
 <!-- pdf 65 (rit-01.pdf p. 65) = p. 57 -->[]{#pg-57}[Deinde imponit manum super eam *(singulas)*, et postea manum extensam tenens dicit:]{.rubric}
 
 Orémus. [(In plurali pro pluribus)]{.rubric} [Oratio]{.oration}

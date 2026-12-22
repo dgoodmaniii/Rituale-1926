@@ -1,6 +1,6 @@
 <!-- pdf 84 (rit-01.pdf p. 84) = p. 76 -->[]{#pg-76}![Institutio Ss. Eucharistiæ. Tu es sacerdos in æternum secundum ordinem Melchisedech. Ps. 109, 4. — Tollat unusquisque agnum per familias et domos suas. Exod. 12, 3.](images/plate-0084.jpg){.plate}
 
-<!-- pdf 85 (rit-01.pdf p. 85) = p. 77 -->[]{#pg-77}!img head-0085 Angeli Ss. Sacramentum adorantes: Ecce panis Angelorum, factus cibus viatorum: vere panis filiorum, non mittendus canibus.
+<!-- pdf 85 (rit-01.pdf p. 85) = p. 77 -->[]{#pg-77}![Angeli Ss. Sacramentum adorantes: Ecce panis Angelorum, factus cibus viatorum: vere panis filiorum, non mittendus canibus.](images/head-0085.jpg){.plate}
 
 ::: heading
 [TITULUS IV]{.titulus #t4}

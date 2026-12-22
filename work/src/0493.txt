@@ -1,4 +1,5 @@
 
+
 {{493}}@psalm Psalmus 50
 
 ^Miserére mei, Deus, * secúndum magnam misericórdiam tuam.
@@ -292,7 +293,7 @@ R/ Ut custódiant te in ómnibus viis tuis.
 
 <Deinde aspergit viam et currus aqua benedicta.>
 
-<Post utramque Benedictionem dicitur> Te Deum, <cum Oratione> {Deus, cujus misericórdiæ|oratio-cujus-misericordiae-p511|511}, etc., <{ut infra post Benedictionem apostolicam|oratio-cujus-misericordiae-p511|511}.>
+<Post utramque Benedictionem dicitur> {Te Deum|te-deum-p511|511}, <cum Oratione> {Deus, cujus misericórdiæ|oratio-cujus-misericordiae-p512|511}, etc., <{ut infra in Ritu erigendi Stationes Viæ Crucis|te-deum-p511|511}.>
 
 {{504}}@item 11
 @title BENEDICTIO MACHINÆ AD EXCITANDAM LUCEM ELECTRICAM
