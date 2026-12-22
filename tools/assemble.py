@@ -11,6 +11,7 @@ Notation (see work/CONVENTIONS.md):
   =...=               a sacramental form quoted within an instruction
   V/ R/               versicle, response    +   sign of the cross
   ~O ~OP              "Oratio" label (OP: with "In plurali pro pluribus")
+  ~A ~D ~X ~K ~W ~WW ~OO ~G   recurring formulas (see MACRO)
   ~E                  heading "Exorcismus (In plurali pro pluribus)";  --- rule across the page
   {text|id|54}        cross-reference; 54 = page printed in the book (comment)
   {#id}               anchor
@@ -27,6 +28,14 @@ def roman(s):
     for a, b in zip(s, s[1:]+' '):
         v = ROM[a]; n += -v if b in ROM and ROM[b] > v else v
     return n
+MACRO = {
+ 'A': 'V/ Adjutórium nostrum in nómine Dómini.\nR/ Qui fecit cælum et terram.',
+ 'D': 'V/ Dóminus vobíscum.\nR/ Et cum spíritu tuo.',
+ 'X': 'V/ Dómine, exáudi oratiónem meam.\nR/ Et clamor meus ad te véniat.',
+ 'K': 'Kýrie, eléison. Christe, eléison. Kýrie, eléison.\nPater noster <secreto usque ad>\nV/ Et ne nos indúcas in tentatiónem.\nR/ Sed líbera nos a malo.',
+ 'W': '<Et aspergatur aqua benedicta.>', 'WW': '<Et aspergantur aqua benedicta.>',
+ 'OO': 'Orémus. ~O', 'G': 'Per Christum, Dóminum nostrum. R/ Amen.',
+}
 FRONT = {3:'III',4:'IV',5:'V',6:'VI',7:'VII',8:'VIII',1:'I',2:'II'}
 def printed(pdf):
     if pdf <= 8: return 'f-'+FRONT[pdf]
@@ -103,6 +112,7 @@ class A:
         t = s.inline(p)
         s.add(pg + t.replace('\n', ' \\\n'))
     def run(s, src):
+        src = re.sub(r'~(A|D|X|K|WW|W|OO|G)(?![A-Za-z])', lambda m: MACRO[m[1]], src)
         for b in re.split(r'\n[ \t]*\n', src):
             ls = [l.rstrip() for l in b.strip().split('\n') if l.strip()]
             while ls and re.match(r':(file|prefix|base|label)\b', ls[0]):

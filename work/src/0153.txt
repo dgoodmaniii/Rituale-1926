@@ -254,7 +254,7 @@ Et lux perpétua * lúceat ei.
 {{166}}!m 1
 Ego sum resurréctio et vita: qui credit in me, étiam si mórtuus fúerit, vivet: et omnis qui vivit et credit in me, non moriétur in ætérnum.
 
-<Postea Sacerdos dicit:>
+<{#kyrie-post-benedictus}Postea Sacerdos dicit:>
 
 !m 2
 Kýrie, eléison. <Chorus prosequitur:> Christe, eléison.

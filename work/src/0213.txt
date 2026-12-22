@@ -1,0 +1,397 @@
+
+
+{{213}}!m 1-2
+[3 Antiphona]{.antiphon} %(VII c) Me suscépit * déxtera tua, Dómine. <Ps.> Deus, Deus meus. Euouae.
+
+@psalm Psalmus 62
+
+^Deus, Deus meus, * ad te de luce vígilo.
+Sitívit in te ánima mea, * quam multiplíciter tibi caro mea.
+In terra desérta, et ínvia, et inaquósa: † sic in sancto appárui tibi, * ut vidérem virtútem tuam, et glóriam tuam.
+Quóniam mélior est misericórdia tua super vitas: * lábia mea laudábunt te.
+Sic benedícam te in vita mea: * et in nómine tuo levábo manus meas.
+Sicut ádipe et pinguédine repleátur ánima mea: * et lábiis exsultatiónis laudábit os meum.
+Si memor fui tui super stratum meum, † in matutínis meditábor in te: * quia fuísti adjútor meus.
+Et in velaménto alárum tuárum exsultábo, † adhǽsit ánima mea post te: * me suscépit déxtera tua.
+Ipsi vero in vanum quæsiérunt ánimam meam, † introíbunt in inferióra terræ: * tradéntur in manus gládii, partes vúlpium erunt.
+Rex vero lætábitur in Deo, † laudabúntur omnes qui jurant in eo: * quia obstrúctum est os loquéntium iníqua.
+Réquiem ætérnam.
+
+!m 3
+[Antiphona]{.antiphon} Me suscépit déxtera tua, Dómine.
+
+!m 4
+{{214}}!m 1-2
+[4 Antiphona]{.antiphon} %(II D) A porta ínferi * érue, Dómine, ánimam meam. <Cant.> Ego dixi: In dimídio diérum meórum. Euouae.
+
+@canticle Canticum Ezechiæ {#canticum-ezechiae}
+@citation Is. 38, 10-20
+
+^Ego dixi: In dimídio diérum meórum * vadam ad portas ínferi.
+Quæsívi resíduum annórum meórum. * Dixi: Non vidébo Dóminum Deum in terra vivéntium.
+Non aspíciam hóminem ultra, * et habitatórem quiétis.
+Generátio mea abláta est, et convolúta est a me, * quasi tabernáculum pastórum.
+Præcísa est velut a texénte, vita mea: † dum adhuc ordírer, succídit me: * de mane usque ad vésperam fínies me.
+Sperábam usque ad mane, * quasi leo sic contrívit ómnia ossa mea:
+De mane usque ad vésperam fínies me: † sicut pullus hirúndinis sic clamábo, * meditábor ut colúmba:
+Attenuáti sunt óculi mei, * suspiciéntes in excélsum:
+Dómine, vim pátior, respónde pro me. * Quid dicam, aut quid respondébit mihi, cum ipse fécerit?
+Recogitábo tibi omnes annos meos * in amaritúdine ánimæ meæ.
+Dómine, si sic vívitur, et in tálibus vita spíritus mei, † corrípies me, et vivificábis me. * Ecce, in pace amaritúdo mea amaríssima:
+Tu autem eruísti ánimam meam ut non períret: * projecísti post tergum tuum ómnia peccáta mea.
+Quia non inférnus confitébitur tibi, † neque mors laudábit te: * non exspectábunt qui descéndunt in lacum, veritátem tuam.
+Vivens vivens ipse confitébitur tibi, sicut et ego hódie: * pater fíliis notam fáciet veritátem tuam.
+Dómine, salvum me fac, * et psalmos nostros cantábimus cunctis diébus vitæ nostræ in domo Dómini.
+Réquiem ætérnam.
+
+{{215}}!m 1-2
+[Antiphona]{.antiphon} A porta ínferi érue, Dómine, ánimam meam.
+
+!m 3-5
+[5 Antiphona]{.antiphon} %(VII a) Omnis spíritus * laudet Dóminum. <Ps.> Laudáte Dóminum in sanctis ejus. Euouae.
+
+@psalm Psalmus 150
+
+^Laudáte Dóminum in sanctis ejus: * laudáte eum in firmaménto virtútis ejus.
+Laudáte eum in virtútibus ejus: * laudáte eum secúndum multitúdinem magnitúdinis ejus.
+Laudáte eum in sono tubæ: * laudáte eum in psaltério, et cíthara.
+Laudáte eum in týmpano, et choro: * laudáte eum in chordis, et órgano.
+Laudáte eum in cýmbalis benesonántibus: † laudáte eum in cýmbalis jubilatiónis: * omnis spíritus laudet Dóminum.
+Réquiem ætérnam.
+
+!m 6
+[Antiphona]{.antiphon} Omnis spíritus laudet Dóminum.
+
+{{216}}!m 1-2
+V/ Audívi vocem de cælo dicéntem mihi.
+R/ Beáti mórtui qui in Dómino moriúntur.
+
+!m 3-8
+[Ad Benedictus, Antiphonæ]{.antiphon} %(II D) Ego sum * resurréctio et vita: qui credit in me, étiam si mórtuus fúerit, vivet: et omnis qui vivit et credit in me, non moriétur in ætérnum. <Cant.> Benedíctus Dóminus Deus Israel. Euouae. Et eréxit.
+
+{{217}}@canticle Canticum Zachariæ {#benedictus-p209}
+@citation Luc. 1, 68-79
+
+^Benedíctus Dóminus, Deus Israel, * quia visitávit, et fecit redemptiónem plebis suæ:
+Et eréxit cornu salútis nobis: * in domo David, púeri sui.
+Sicut locútus est per os sanctórum, * qui a sǽculo sunt, Prophetárum ejus:
+Salútem ex inimícis nostris, * et de manu ómnium, qui odérunt nos:
+Ad faciéndam misericórdiam cum pátribus nostris: * et memorári testaménti sui sancti.
+Jusjurándum, quod jurávit ad Abraham, patrem nostrum, * datúrum se nobis:
+Ut sine timóre, de manu inimicórum nostrórum liberáti, * serviámus illi.
+In sanctitáte, et justítia coram ipso, * ómnibus diébus nostris.
+Et tu, puer, Prophéta Altíssimi vocáberis: * præíbis enim ante fáciem Dómini paráre vias ejus:
+Ad dandam sciéntiam salútis plebi ejus: * in remissiónem peccatórum eórum:
+Per víscera misericórdiæ Dei nostri: * in quibus visitávit nos, óriens ex alto:
+Illumináre his, qui in ténebris, et in umbra mortis sedent: * ad dirigéndos pedes nostros in viam pacis.
+Réquiem ætérnam.
+
+!m 1-4
+[Antiphona]{.antiphon} Ego sum resurréctio et vita: qui credit in me, étiam si mórtuus fúerit, vivet: et omnis qui vivit et credit in me, non moriétur in ætérnum.
+
+{{218}}<{#defunctorum-preces-ad-laudes}Deinde flexis genibus:>
+
+Pater noster <secreto usque ad>
+V/ Et ne nos indúcas in tentatiónem.
+R/ Sed líbera nos a malo.
+
+@psalm Psalmus 129
+
+<Qui non dicitur in die obitus seu depositionis defuncti, neque aliis diebus quibus Officium recitatur ritu duplici.>
+
+!m 1-2
+De profúndis clamávi ad te, Dómine: * Dómine, exáudi vocem meam:
+
+Fiant aures tuæ intendéntes, * in vocem deprecatiónis meæ.
+Si iniquitátes observáveris, Dómine: * Dómine, quis sustinébit?
+Quia apud te propitiátio est: * et propter legem tuam sustínui te, Dómine.
+Sustínuit ánima mea in verbo ejus: * sperávit ánima mea in Dómino.
+A custódia matutína usque ad noctem: * speret Israel in Dómino.
+Quia apud Dóminum misericórdia: * et copiósa apud eum redémptio.
+Et ipse rédimet Israel, * ex ómnibus iniquitátibus ejus.
+Réquiem ætérnam * dona eis, Dómine.
+Et lux perpétua * lúceat eis.
+
+<Deinde dicuntur {Preces et Oratio sive Orationes|orationes-pro-defunctis|168} Officio congruentes, ut supra in Vesperis.>
+
+<In Exsequiis vero defuncti, præsente corpore, dicuntur in fine Laudum {Preces et Oratio|t6-c3-n5|150} ut supra.>
+
+{{219}}@caput CAPUT 5
+@title DE EXSEQUIIS ABSENTE DEFUNCTI CORPORE, SIVE IN DIE TERTIO, SEPTIMO, TRIGESIMO ET ANNIVERSARIO, SIVE IN ALIO DIE
+
+<^Si faciendæ sint Exsequiæ absente corpore defuncti, in ecclesia dicitur pro temporis opportunitate Officium Defunctorum, cum uno vel tribus Nocturnis et Laudibus, aut etiam sine Laudibus. Deinde celebratur Missa sollemnis de Requie, si juxta rubricas Missalis permittatur.>
+
+<Post Missam, Celebrans deponit planetam et manipulum in plano ad cornu Epistolæ, accipit pluviale nigri coloris, et, præcedentibus duobus acolythis, uno cum navicula incensi et thuribulo, altero cum vasculo aquæ benedictæ et aspersorio, post eos Subdiacono cum Cruce, et duobus ceroferariis cum luminaribus accensis, et Clero, accedit cum Diacono a sinistris ad locum tumuli. Subdiaconus cum Cruce sistit se ad pedes tumuli seu lecticæ mortuorum contra Altare, medius inter dictos acolythos tenentes luminaria; Celebrans vero ex alia parte in capite loci inter Altare et tumulum, aliquantulum versus cornu Epistolæ, ita ut Crucem Subdiaconi respiciat; a sinistris ejus Diaconus, et prope eum alii duo acolythi deferentes thuribulum et vas aquæ benedictæ. Tunc, omissa Oratione> {Non intres|non-intres}, etc., <a Clero circumstante cantatur ℟.> {Líbera me, Dómine|libera-me|152}, etc., <ut supra. Interim ministratur incensum, benedicitur, et imponitur in thuribulum.>
+
+<2 Postea dicitur:> Kýrie, eléison. Christe, eléison. Kýrie, eléison.
+
+<Mox Sacerdos dicit:> Pater noster, <quod dum secreto continuatur, accipit aspersorium, et circuit tumulum aspergens, atque incensans eodem modo, ut {supra dictum est|t6-c3-n10}.>
+
+<Postea dicit:>
+
+V/ Et ne nos indúcas in tentatiónem.
+R/ Sed líbera nos a malo.
+V/ A porta ínferi.
+R/ Erue, Dómine, ánimam ejus (ánimas eórum).
+V/ Requiéscat (-ant) in pace. R/ Amen.
+V/ Dómine, exáudi oratiónem meam.
+R/ Et clamor meus ad te véniat.
+V/ Dóminus vobíscum. R/ Et cum spíritu tuo.
+
+{{220}}Orémus. ~O
+
+^Absólve, quǽsumus, Dómine, ánimam fámuli tui N. (fámulæ tuæ N., vel ánimas famulórum tuórum N. et N., vel ánimas famulárum tuárum N. et N., vel ánimas famulórum famularúmque tuárum) ab omni vínculo delictórum: ut, in resurrectiónis glória, inter Sanctos et eléctos tuos resuscitátus (-a) respíret (resuscitáti vel resuscitátæ respírent). Per Christum, Dóminum nostrum. R/ Amen.
+
+<Si defunctus fuerit Sacerdos vel Episcopus, in Oratione exprimitur nomen dignitatis.>
+
+<Loco præcedentis Orationis, Celebrans dicere potest Orationem, quæ dicta est in Missa, vel {aliam|orationes-pro-defunctis|168} convenientem, ut in Missali, vel ut supra, adhibita tamen conclusione brevi.>
+
+<Deinde Celebrans, faciens crucem manu dextera super tumulum, dicit:>
+
+V/ Réquiem ætérnam dona ei (eis), Dómine.
+R/ Et lux perpétua lúceat ei (eis).
+V/ Requiéscat (-ant) in pace. R/ Amen.
+V/ Anima ejus (Animæ eórum) et ánimæ ómnium fidélium defunctórum per misericórdiam Dei requiéscant in pace. R/ Amen.
+
+<3 Deinde cum in sacristiam, præcedente Cruce, revertuntur, Celebrans inchoat sine cantu Antiphonam> Si iniquitátes, <et cum Clero recitat Psalmum> De profúndis; <postea ab omnibus repetitur Antiphona> Si iniquitátes, <et in sacristia dicuntur {Preces|t6-c3-n15|159}, ut supra.>
+
+<Quod si Absolutio facta fuerit pro omnibus fidelibus defunctis, Versus> Animæ eórum, <Antiphona> Si iniquitátes <et Psalmus cum Precibus non dicuntur.>
+
+<4 Prædictus autem ritus servatur pro defunctis adultis, tam Clericis quam laicis, quando Exsequiæ fiunt absente defuncti corpore, sive in die tertio, septimo, trigesimo et anniversario ab obitu vel depositione defuncti, sive in alio die.>
+
+@caput CAPUT 6
+@title DE EXSEQUIIS PARVULORUM
+
+^In primis curent Parochi, ut, juxta vetustam et laudabilem ecclesiarum consuetudinem, parvulorum corpuscula non sepeliantur in communibus et promiscuis cœmeteriorum sepulturis; sed ut pro illis in {{221}}parœcialibus cœmeteriis, quatenus commode fieri potest, speciales et separatos ab aliis loculos et sepulturas habeant, in quibus non sepeliantur nisi infantes vel pueri, qui ante usum rationis obierint et baptizati fuerint.
+
+2 In funere parvulorum campanæ, si pulsentur, non sono lugubri sed potius festivo pulsari debent.
+
+@caput CAPUT 7
+@title ORDO SEPELIENDI PARVULOS
+
+<^Cum infans vel puer baptizatus defunctus fuerit ante usum rationis, induitur juxta ætatem, et imponitur ei corona de floribus, seu de herbis aromaticis et odoriferis, in signum integritatis carnis et virginitatis; Parochus autem, superpelliceo et stola alba indutus, et alii de Clero, si adsint, præcedente Cruce, quæ sine hasta defertur, accedunt ad domum defuncti, cum clerico aspersorium deferente.>
+
+<Sacerdos aspergit corpus, deinde dicit:>
+
+!m 1-2
+[Antiphona]{.antiphon} %(II D) Sit nomen Dómini. <Ps.> Laudáte, púeri, Dóminum. Euouae.
+
+@psalm Psalmus 112
+
+^Laudáte, púeri, Dóminum: * laudáte nomen Dómini.
+Sit nomen Dómini benedíctum, * ex hoc nunc, et usque in sǽculum.
+A solis ortu usque ad occásum, * laudábile nomen Dómini.
+Excélsus super omnes gentes Dóminus, * et super cælos glória ejus.
+Quis sicut Dóminus Deus noster, qui in altis hábitat, * et humília réspicit in cælo et in terra?
+Súscitans a terra ínopem, * et de stércore érigens páuperem:
+Ut cóllocet eum cum princípibus, * cum princípibus pópuli sui.
+Qui habitáre facit stérilem in domo, * matrem filiórum lætántem.
+Glória Patri.
+
+{{222}}!m 1-2
+[Antiphona]{.antiphon} Sit nomen Dómini benedíctum, ex hoc nunc et usque in sǽculum.
+
+<2 Dum portatur corpus ad ecclesiam, dicatur Ps. 118> {Beáti immaculáti|ps-118-p137|137}; <et, si tempus superest, dici potest Ps. 148> {Laudáte Dóminum de cælis|ps-148-p216|216}; <in fine autem utriusque Psalmi dicitur:> Glória Patri, etc.
+
+<Cum pervenerint ad ecclesiam, dicatur:>
+
+!m 3-4
+[Antiphona]{.antiphon} %(VI F) Hic (Hæc) accípiet. <Ps.> Dómini est terra, et plenitúdo ejus. Euouae.
+
+@psalm Psalmus 23
+
+^Dómini est terra, et plenitúdo ejus: * orbis terrárum, et univérsi qui hábitant in eo.
+Quia ipse super mária fundávit eum: * et super flúmina præparávit eum.
+Quis ascéndet in montem Dómini? * aut quis stabit in loco sancto ejus?
+Innocens mánibus et mundo corde, † qui non accépit in vano ánimam suam, * nec jurávit in dolo próximo suo.
+Hic accípiet benedictiónem a Dómino: * et misericórdiam a Deo, salutári suo.
+Hæc est generátio quæréntium eum, * quæréntium fáciem Dei Jacob.
+Attóllite portas, príncipes, vestras, † et elevámini, portæ æternáles: * et introíbit Rex glóriæ.
+Quis est iste Rex glóriæ? † Dóminus fortis et potens: * Dóminus potens in prœ́lio.
+{{223}}Attóllite portas, príncipes, vestras, † et elevámini, portæ æternáles: * et introíbit Rex glóriæ.
+Quis est iste Rex glóriæ? * Dóminus virtútum ipse est Rex glóriæ.
+Glória Patri.
+
+!m 1-4
+[Antiphona]{.antiphon} Hic (Hæc) accípiet benedictiónem a Dómino, et misericórdiam a Deo salutári suo: quia hæc est generátio quæréntium Dóminum.
+
+<Postea Sacerdos dicit:> Kýrie, eléison.
+
+<Chorus prosequitur:> Christe, eléison. Kýrie, eléison <(ut {supra|kyrie-post-benedictus|158}).>
+
+<Sacerdos:> Pater noster <secreto.>
+
+<Interim corpus aspergit.>
+
+V/ Et ne nos indúcas in tentatiónem.
+R/ Sed líbera nos a malo.
+V/ Me autem propter innocéntiam suscepísti.
+R/ Et confirmásti me in conspéctu tuo in ætérnum.
+V/ Dóminus vobíscum. R/ Et cum spíritu tuo.
+
+Orémus. ~O
+
+^Omnípotens et mitíssime Deus, qui ómnibus párvulis renátis fonte baptísmatis, dum migrant a sǽculo, sine ullis eórum méritis vitam íllico largíris ætérnam, sicut ánimæ hujus párvuli (-læ) hódie crédimus te fecísse: † fac nos, quǽsumus, Dómine, per intercessiónem beátæ {{224}}Maríæ semper Vírginis et ómnium Sanctórum tuórum, hic purificátis tibi méntibus famulári, * et in paradíso cum beátis párvulis perénniter sociári. Per Christum, Dóminum nostrum. R/ Amen.
+
+<Dum portatur ad tumulum, vel in eodem loco, si tunc non portetur, dicitur:>
+
+!m 1-2
+[Antiphona]{.antiphon} %(IV E) Júvenes. <Ps.> Laudáte Dóminum de cælis. Euouae.
+
+@psalm Psalmus 148
+
+^Laudáte Dóminum de cælis: * laudáte eum in excélsis.
+Laudáte eum, omnes Angeli ejus, * laudáte eum, omnes virtútes ejus.
+Laudáte eum, sol et luna: * laudáte eum, omnes stellæ et lumen.
+Laudáte eum, cæli cælórum: * et aquæ omnes, quæ super cælos sunt, laudent nomen Dómini.
+Quia ipse dixit, et facta sunt: * ipse mandávit, et creáta sunt.
+Státuit ea in ætérnum, et in sǽculum sǽculi: * præcéptum pósuit, et non præteríbit.
+Laudáte Dóminum de terra, * dracónes, et omnes abýssi.
+Ignis, grando, nix, glácies, spíritus procellárum: * quæ fáciunt verbum ejus:
+Montes, et omnes colles: * ligna fructífera, et omnes cedri.
+Béstiæ, et univérsa pécora: * serpéntes, et vólucres pennátæ:
+Reges terræ, et omnes pópuli: * príncipes, et omnes júdices terræ.
+Júvenes, et vírgines: † senes cum junióribus laudent nomen Dómini: * quia exaltátum est nomen ejus solíus.
+Conféssio ejus super cælum, et terram: * et exaltávit cornu pópuli sui.
+Hymnus ómnibus sanctis ejus: * fíliis Israel, pópulo appropinquánti sibi.
+Glória Patri.
+
+{{225}}!m 1-2
+[Antiphona]{.antiphon} Júvenes et vírgines, senes cum junióribus laudent nomen Dómini.
+
+Kýrie, eléison. Christe, eléison. Kýrie, eléison.
+Pater noster <secreto usque ad>
+V/ Et ne nos indúcas in tentatiónem.
+R/ Sed líbera nos a malo.
+V/ Sínite párvulos veníre ad me.
+R/ Tálium est enim regnum cælórum.
+V/ Dóminus vobíscum.
+R/ Et cum spíritu tuo.
+
+Orémus. ~O
+
+^Omnípotens sempitérne Deus, sanctæ puritátis amátor, qui ánimam hujus párvuli (-læ) ad cælórum regnum hódie misericórditer vocáre dignátus es: dignéris étiam, Dómine, ita nobíscum misericórditer ágere; † ut méritis tuæ sanctíssimæ passiónis, et intercessióne beátæ Maríæ semper Vírginis et ómnium Sanctórum tuórum, * in eódem regno nos cum ómnibus Sanctis et eléctis tuis semper fácias congaudére: Qui vivis et regnas in sǽcula sæculórum. R/ Amen.
+
+<3 Deinde Sacerdos corpus aspergat aqua benedicta, et thurificet, similiter et tumulum: postea corpus sepeliatur.>
+
+<4 Cum autem revertuntur a sepulcro in ecclesiam, vel accedunt ad Altare, dicatur:>
+
+!m 3
+{{226}}!m 1-2
+[Antiphona]{.antiphon} %(VII a) Benedícite Dóminum. <Cant.> Benedícite, ómnia ópera Dómini, Dómino. Euouae.
+
+@canticle Canticum trium Puerorum {#benedicite-p218}
+@citation Dan. 3, 57-88 et 56
+
+^Benedícite, ómnia ópera Dómini, Dómino: * laudáte et superexaltáte eum in sǽcula.
+Benedícite, Angeli Dómini, Dómino: * benedícite, cæli, Dómino.
+Benedícite, aquæ omnes, quæ super cælos sunt, Dómino: * benedícite, omnes virtútes Dómini, Dómino.
+Benedícite, sol et luna, Dómino: * benedícite, stellæ cæli, Dómino.
+Benedícite, omnis imber et ros, Dómino: * benedícite, omnes spíritus Dei, Dómino.
+Benedícite, ignis et æstus, Dómino: * benedícite, frigus et æstus, Dómino.
+Benedícite, rores et pruína, Dómino: * benedícite, gelu et frigus, Dómino.
+Benedícite, glácies et nives, Dómino: * benedícite, noctes et dies, Dómino.
+Benedícite, lux et ténebræ, Dómino: * benedícite, fúlgura et nubes, Dómino.
+Benedícat terra Dóminum: * laudet et superexáltet eum in sǽcula.
+Benedícite, montes et colles, Dómino: * benedícite, univérsa germinántia in terra, Dómino.
+Benedícite, fontes, Dómino: * benedícite, mária et flúmina, Dómino.
+Benedícite, cete, et ómnia, quæ movéntur in aquis, Dómino: * benedícite, omnes vólucres cæli, Dómino.
+Benedícite, omnes béstiæ et pécora, Dómino: * benedícite, fílii hóminum, Dómino.
+Benedícat Israel Dóminum: * laudet et superexáltet eum in sǽcula.
+Benedícite, sacerdótes Dómini, Dómino: * benedícite, servi Dómini, Dómino.
+Benedícite, spíritus, et ánimæ justórum, Dómino: * benedícite, sancti, et húmiles corde, Dómino.
+Benedícite, Ananía, Azaría, Mísael, Dómino: * laudáte et superexaltáte eum in sǽcula.
+{{227}}Benedicámus Patrem et Fílium cum Sancto Spíritu: * laudémus et superexaltémus eum in sǽcula.
+Benedíctus es, Dómine, in firmaménto cæli: * et laudábilis, et gloriósus, et superexaltátus in sǽcula.
+
+!m 1-3
+[Antiphona]{.antiphon} Benedícite Dóminum, omnes elécti ejus: ágite dies lætítiæ, et confitémini illi.
+
+<Deinde ante Altare dicit Sacerdos:>
+
+V/ Dóminus vobíscum.
+R/ Et cum spíritu tuo.
+
+Orémus. ~O
+
+^Deus, qui miro órdine Angelórum ministéria hominúmque dispénsas: † concéde propítius; ut, a quibus tibi ministrántibus in cælo semper assístitur, * ab his in terra vita nostra muniátur. Per Christum, Dóminum nostrum. R/ Amen.
+
+<5 Ritus superius descriptus servandus est etiam a Diacono eandem functionem peragente de Ordinarii loci vel Parochi licentia, gravi de causa concedenda, quæ in casu necessitatis legitime præsumitur.>
+
+---
+
+:file 07-titulus-vii
+{{228}}!img plate-0228 Desponsatio B. Mariæ V. et S. Joseph. Isaac… Introduxit eam in tabernaculum… Gen. 24, 67. — Et apprehendens dexteram filiæ suæ… Tob. 7, 15.
+
+{{229}}!img head-0229 B. Maria V. cum Infante
+
+@titulus TITULUS VII
+@caput CAPUT 1
+@title DE SACRAMENTO MATRIMONII
+
+^Parochus, admonitus de aliquo Matrimonio in sua parœcia contrahendo, primum cognoscat ex iis ad quos spectat, qui et quales sint, qui Matrimonium contrahere volunt: an inter eos sit aliquod canonicum impedimentum: utrum sponte, libere et secundum honestatem Sacramenti velint contrahere: utrum sint in ætate legitima, et vir saltem sexdecim, mulier quatuordecim annos expleverit; et an in doctrina christiana sufficienter instructi sint.
+
+2 Noverit, ex Codice Juris Canonici, quæ sint impedimenta Matrimonii, sive impedientia sive dirimentia; et qui sint gradus consanguinitatis et affinitatis.
+
+3 Habeat in primis ipse bene cognita præcepta illa omnia, quæ in Matrimoniis rite conficiendis servari oportet juxta sacros Canones: dabitque operam, ut illa in parœcia sua accurate exacteque serventur.
+
+4 Præsertim vero meminerit, Matrimonia inter virum raptorem et mulierem, intuitu Matrimonii raptam, quamdiu ipsa in raptoris potestate manserit, inita, et generatim Matrimonia, quæ aliter quam coram Parocho, vel loci Ordinario, vel Sacerdote ab alterutro delegato, et duobus saltem testibus contrahuntur, ex ipsis sacris Canonibus irrita omnino ac nulla esse.
+
+5 Quamvis autem Parochus et loci Ordinarius, intra fines sui territorii, Matrimoniis nedum suorum subditorum, sed etiam non subditorum valide assistant, pro regula tamen habeatur, ut, ad normam juris, Matrimonium coram sponsæ Parocho celebretur, nisi justa causa excuset, quo in casu coram sponsi Parocho celebrabitur. Matrimonia autem catholicorum {{230}}mixti ritus, nisi aliud particulari jure cautum sit, in ritu viri et coram ejusdem Parocho sunt celebranda.
+
+6 Antequam Matrimonium contrahatur, a proprio contrahentium Parocho publice denuntietur, inter quosnam Matrimonium sit contrahendum. Quæ publicationes fiant tribus continuis diebus dominicis aliisque festis de præcepto, in ecclesia inter Missarum sollemnia, aut inter alia divina Officia, ad quæ populus frequens accedat. Potest autem loci Ordinarius pro suo territorio publicationibus substituere publicam, ad valvas ecclesiæ parœcialis, aliusve ecclesiæ, affixionem nominum contrahentium per spatium saltem octo dierum, ita tamen ut, hoc spatio, duo dies festi de præcepto comprehendantur.
+
+7 Si vero vir et mulier parœciæ sint diversæ, in utraque parœcia fiant publicationes.
+
+8 Publicationes autem fiant hoc modo. Inter Missarum sollemnia, aut inter alia divina Officia, ut supra, Parochus populum admoneat in hanc sententiam vulgari sermone:
+
+*Notum sit omnibus hic præsentibus, quod N., filius N., familiæ N., parœciæ S. N., et N., filia N., familiæ N., parœciæ S. N., intendunt inter se contrahere Matrimonium. Proinde admonemus omnes et singulos, ut si quis noverit aliquod consanguinitatis, vel affinitatis, vel cognationis spiritualis, vel quodvis aliud impedimentum inter eos esse, quod Matrimonium contrahendum invicem impediat, illud quamprimum Parocho aut loci Ordinario revelare debeat; et hoc admonemus primo* (si sit prima), vel *secundo* (si sit secunda), vel *tertio* (si sit tertia publicatio).
+
+9 Loci Ordinarius proprius pro suo prudenti judicio potest ex legitima causa a publicationibus etiam in aliena diœcesi faciendis dispensare.
+
+Si plures sint Ordinarii proprii, ille jus habet dispensandi, in cujus diœcesi Matrimonium celebratur; quod si Matrimonium extra proprias ineatur diœceses, quilibet Ordinarius proprius dispensare potest.
+
+10 Si alius Parochus investigationem aut publicationes peregerit, de harum exitu statim per authenticum documentum certiorem reddat Parochum, qui Matrimonio assistere debet.
+
+11 Peractis investigationibus et publicationibus, Parochus Matrimonio ne assistat, antequam omnia documenta necessaria receperit, et præterea, nisi rationabilis causa aliud postulet, tres dies decurrerint ab ultima publicatione.
+
+{{231}}Si intra sex menses Matrimonium contractum non fuerit, publicationes repetantur, nisi aliud loci Ordinario videatur.
+
+12 Si nullum detectum fuerit impedimentum, nec dubium nec certum, Parochus, expletis publicationibus, ad Matrimonii celebrationem partes admittat.
+
+13 Matrimonio vagorum, eorum videlicet qui nullibi domicilium habeant vel quasi-domicilium, Parochus, excepto casu necessitatis, numquam assistat, nisi, re ad loci Ordinarium vel ad Sacerdotem ab eo delegatum delata, licentiam assistendi obtinuerit.
+
+14 Ne omittat Parochus, secundum diversam personarum condicionem, sponsos docere sanctitatem Sacramenti Matrimonii, mutuas conjugum obligationes et obligationes parentum erga prolem; eosdemque vehementer adhortetur, ut ante Matrimonii celebrationem sua peccata diligenter confiteantur et Sanctissimam Eucharistiam pie recipiant.
+
+Catholici vero qui Sacramentum Confirmationis nondum receperunt, illud, antequam ad Matrimonium admittantur, recipiant, si id possint sine gravi incommodo.
+
+15 Parochus graviter filiosfamilias minores hortetur ne nuptias ineant, insciis aut rationabiliter invitis parentibus; quod si abnuerint, eorum Matrimonio ne assistat, nisi consulto prius loci Ordinario.
+
+16 Parochus curet ut sponsi, celebrato Matrimonio, benedictionem sollemnem accipiant, quæ dari eis potest etiam postquam diu vixerint in Matrimonio, sed solum in Missa, servata speciali rubrica et excepto tempore feriato.
+
+Sollemnem benedictionem ille tantum Sacerdos per se ipse vel per alium dare potest, qui valide et licite Matrimonio potest assistere.
+
+17 Nihilominus Parochus conjuges admoneat, maxime si neophyti sint, vel ante conversionem ab hæresi valide Matrimonium contraxerint, benedictionem ipsam ad ritum et sollemnitatem, non vero ad substantiam et validitatem pertinere conjugii.
+
+18 Caveat autem Parochus, ne, quando conjuges in primis nuptiis benedictionem acceperint, eos in secundis benedicat, sive mulier sive etiam vir ad secundas nuptias transeat. Sed ubi ea viget consuetudo, ut, si hanc benedictionem vir tantum alias obtinuerit, nuptiæ benedicantur, ea servanda est; mulier vero vidua, cui semel benedictio sollemnis data sit, nequit in subsequentibus nuptiis eam iterum accipere, etiamsi ejus vir numquam uxorem duxerit.
+
+{{232}}19 Matrimonium quolibet anni tempore contrahi potest.
+
+Sollemnis tantum nuptiarum benedictio vetatur a prima Dominica Adventus usque ad diem Nativitatis Domini inclusive, et a Feria IV Cinerum usque ad Dominicam Paschatis inclusive.
+
+Ordinarii tamen locorum possunt, salvis legibus liturgicis, etiam prædictis temporibus eam permittere ex justa causa, monitis sponsis ut a nimia pompa abstineant.
+
+20 Matrimonium inter catholicos celebretur in ecclesia parœciali; in alia autem ecclesia vel oratorio sive publico sive semi-publico, nonnisi de licentia Ordinarii loci vel Parochi celebrari poterit.
+
+Matrimonium in ædibus privatis celebrari Ordinarii locorum in extraordinario tantum aliquo casu et accedente semper justa ac rationabili causa permittere possunt: sed in ecclesiis vel oratoriis sive Seminarii sive religiosarum, Ordinarii id ne permittant, nisi urgente necessitate, ac opportunis adhibitis cautelis.
+
+Matrimonia vero inter partem catholicam et partem acatholicam extra ecclesiam celebrentur; quod si Ordinarius prudenter judicet id servari non posse quin graviora oriantur mala, prudenti ejus arbitrio committitur hac super re dispensare.
+
+@caput CAPUT 2
+@title RITUS CELEBRANDI MATRIMONII SACRAMENTUM
+
+<^Parochus Matrimonio adfuturus, publicationibus factis ut dictum est, si nullum obstet legitimum impedimentum in ecclesia, superpelliceo et stola alba indutus, adhibito uno saltem Clerico superpelliceo pariter induto, qui librum et vas aquæ benedictæ cum aspersorio deferat, coram duobus saltem testibus, virum et mulierem ante altare genuflexos, quos parentum vel propinquorum suorum præsentia cohonestari decet, de consensu in Matrimonium interroget, utrumque singillatim in hunc modum vulgari sermone:>
+
+<Et primo quidem sponsum interroget:> N. Vis accípere N. hic præséntem in tuam legítimam uxórem juxta ritum sanctæ matris Ecclésiæ?
+
+<Respondeat sponsus:> Volo.

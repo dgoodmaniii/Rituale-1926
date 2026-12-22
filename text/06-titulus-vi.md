@@ -361,7 +361,7 @@ Et lux perpétua \* lúceat ei.
 Ego sum resurréctio et vita: qui credit in me, étiam si mórtuus fúerit, vivet: et omnis qui vivit et credit in me, non moriétur in ætérnum.
 :::
 
-[Postea Sacerdos dicit:]{.rubric}
+[[]{#kyrie-post-benedictus}Postea Sacerdos dicit:]{.rubric}
 
 ::: chant
 ![Cantus](images/chant/0166-2.png){.staves}
@@ -1469,3 +1469,413 @@ Réquiem ætérnam.
 
 [Antiphona]{.antiphon} Exáudi, Dómine, oratiónem meam: ad te omnis caro véniet.
 :::
+
+::: chant
+<!-- pdf 213 (rit-01.pdf p. 213) = p. 205 -->[]{#pg-205}![Cantus](images/chant/0213-1-2.png){.staves}
+
+[3 Antiphona]{.antiphon} [VII c]{.mode} Me suscépit \* déxtera tua, Dómine. [Ps.]{.rubric} Deus, Deus meus. Euouae.
+:::
+
+::: heading
+[Psalmus 62]{.psalm #ps-62-p205}
+:::
+
+[D]{.lettrine}eus, Deus meus, \* ad te de luce vígilo. \
+Sitívit in te ánima mea, \* quam multiplíciter tibi caro mea. \
+In terra desérta, et ínvia, et inaquósa: † sic in sancto appárui tibi, \* ut vidérem virtútem tuam, et glóriam tuam. \
+Quóniam mélior est misericórdia tua super vitas: \* lábia mea laudábunt te. \
+Sic benedícam te in vita mea: \* et in nómine tuo levábo manus meas. \
+Sicut ádipe et pinguédine repleátur ánima mea: \* et lábiis exsultatiónis laudábit os meum. \
+Si memor fui tui super stratum meum, † in matutínis meditábor in te: \* quia fuísti adjútor meus. \
+Et in velaménto alárum tuárum exsultábo, † adhǽsit ánima mea post te: \* me suscépit déxtera tua. \
+Ipsi vero in vanum quæsiérunt ánimam meam, † introíbunt in inferióra terræ: \* tradéntur in manus gládii, partes vúlpium erunt. \
+Rex vero lætábitur in Deo, † laudabúntur omnes qui jurant in eo: \* quia obstrúctum est os loquéntium iníqua. \
+Réquiem ætérnam.
+
+::: chant
+![Cantus](images/chant/0213-3.png){.staves}
+
+[Antiphona]{.antiphon} Me suscépit déxtera tua, Dómine.
+:::
+
+::: chant
+![Cantus](images/chant/0213-4.png){.staves}
+
+<!-- pdf 214 (rit-01.pdf p. 214) = p. 206 -->[]{#pg-206}![Cantus](images/chant/0214-1-2.png){.staves}
+
+[4 Antiphona]{.antiphon} [II D]{.mode} A porta ínferi \* érue, Dómine, ánimam meam. [Cant.]{.rubric} Ego dixi: In dimídio diérum meórum. Euouae.
+:::
+
+::: heading
+[Canticum Ezechiæ]{.canticle #canticum-ezechiae}
+
+[Is. 38, 10-20]{.citation}
+:::
+
+[E]{.lettrine}go dixi: In dimídio diérum meórum \* vadam ad portas ínferi. \
+Quæsívi resíduum annórum meórum. \* Dixi: Non vidébo Dóminum Deum in terra vivéntium. \
+Non aspíciam hóminem ultra, \* et habitatórem quiétis. \
+Generátio mea abláta est, et convolúta est a me, \* quasi tabernáculum pastórum. \
+Præcísa est velut a texénte, vita mea: † dum adhuc ordírer, succídit me: \* de mane usque ad vésperam fínies me. \
+Sperábam usque ad mane, \* quasi leo sic contrívit ómnia ossa mea: \
+De mane usque ad vésperam fínies me: † sicut pullus hirúndinis sic clamábo, \* meditábor ut colúmba: \
+Attenuáti sunt óculi mei, \* suspiciéntes in excélsum: \
+Dómine, vim pátior, respónde pro me. \* Quid dicam, aut quid respondébit mihi, cum ipse fécerit? \
+Recogitábo tibi omnes annos meos \* in amaritúdine ánimæ meæ. \
+Dómine, si sic vívitur, et in tálibus vita spíritus mei, † corrípies me, et vivificábis me. \* Ecce, in pace amaritúdo mea amaríssima: \
+Tu autem eruísti ánimam meam ut non períret: \* projecísti post tergum tuum ómnia peccáta mea. \
+Quia non inférnus confitébitur tibi, † neque mors laudábit te: \* non exspectábunt qui descéndunt in lacum, veritátem tuam. \
+Vivens vivens ipse confitébitur tibi, sicut et ego hódie: \* pater fíliis notam fáciet veritátem tuam. \
+Dómine, salvum me fac, \* et psalmos nostros cantábimus cunctis diébus vitæ nostræ in domo Dómini. \
+Réquiem ætérnam.
+
+::: chant
+<!-- pdf 215 (rit-01.pdf p. 215) = p. 207 -->[]{#pg-207}![Cantus](images/chant/0215-1-2.png){.staves}
+
+[Antiphona]{.antiphon} A porta ínferi érue, Dómine, ánimam meam.
+:::
+
+::: chant
+![Cantus](images/chant/0215-3-5.png){.staves}
+
+[5 Antiphona]{.antiphon} [VII a]{.mode} Omnis spíritus \* laudet Dóminum. [Ps.]{.rubric} Laudáte Dóminum in sanctis ejus. Euouae.
+:::
+
+::: heading
+[Psalmus 150]{.psalm #ps-150-p207}
+:::
+
+[L]{.lettrine}audáte Dóminum in sanctis ejus: \* laudáte eum in firmaménto virtútis ejus. \
+Laudáte eum in virtútibus ejus: \* laudáte eum secúndum multitúdinem magnitúdinis ejus. \
+Laudáte eum in sono tubæ: \* laudáte eum in psaltério, et cíthara. \
+Laudáte eum in týmpano, et choro: \* laudáte eum in chordis, et órgano. \
+Laudáte eum in cýmbalis benesonántibus: † laudáte eum in cýmbalis jubilatiónis: \* omnis spíritus laudet Dóminum. \
+Réquiem ætérnam.
+
+::: chant
+![Cantus](images/chant/0215-6.png){.staves}
+
+[Antiphona]{.antiphon} Omnis spíritus laudet Dóminum.
+:::
+
+::: chant
+<!-- pdf 216 (rit-01.pdf p. 216) = p. 208 -->[]{#pg-208}![Cantus](images/chant/0216-1-2.png){.staves}
+
+℣. Audívi vocem de cælo dicéntem mihi. \
+℟. Beáti mórtui qui in Dómino moriúntur.
+:::
+
+::: chant
+![Cantus](images/chant/0216-3-8.png){.staves}
+
+[Ad Benedictus, Antiphonæ]{.antiphon} [II D]{.mode} Ego sum \* resurréctio et vita: qui credit in me, étiam si mórtuus fúerit, vivet: et omnis qui vivit et credit in me, non moriétur in ætérnum. [Cant.]{.rubric} Benedíctus Dóminus Deus Israel. Euouae. Et eréxit.
+:::
+
+<!-- pdf 217 (rit-01.pdf p. 217) = p. 209 -->[]{#pg-209}
+
+::: heading
+[Canticum Zachariæ]{.canticle #benedictus-p209}
+
+[Luc. 1, 68-79]{.citation}
+:::
+
+[B]{.lettrine}enedíctus Dóminus, Deus Israel, \* quia visitávit, et fecit redemptiónem plebis suæ: \
+Et eréxit cornu salútis nobis: \* in domo David, púeri sui. \
+Sicut locútus est per os sanctórum, \* qui a sǽculo sunt, Prophetárum ejus: \
+Salútem ex inimícis nostris, \* et de manu ómnium, qui odérunt nos: \
+Ad faciéndam misericórdiam cum pátribus nostris: \* et memorári testaménti sui sancti. \
+Jusjurándum, quod jurávit ad Abraham, patrem nostrum, \* datúrum se nobis: \
+Ut sine timóre, de manu inimicórum nostrórum liberáti, \* serviámus illi. \
+In sanctitáte, et justítia coram ipso, \* ómnibus diébus nostris. \
+Et tu, puer, Prophéta Altíssimi vocáberis: \* præíbis enim ante fáciem Dómini paráre vias ejus: \
+Ad dandam sciéntiam salútis plebi ejus: \* in remissiónem peccatórum eórum: \
+Per víscera misericórdiæ Dei nostri: \* in quibus visitávit nos, óriens ex alto: \
+Illumináre his, qui in ténebris, et in umbra mortis sedent: \* ad dirigéndos pedes nostros in viam pacis. \
+Réquiem ætérnam.
+
+::: chant
+![Cantus](images/chant/0217-1-4.png){.staves}
+
+[Antiphona]{.antiphon} Ego sum resurréctio et vita: qui credit in me, étiam si mórtuus fúerit, vivet: et omnis qui vivit et credit in me, non moriétur in ætérnum.
+:::
+
+<!-- pdf 218 (rit-01.pdf p. 218) = p. 210 -->[]{#pg-210}[[]{#defunctorum-preces-ad-laudes}Deinde flexis genibus:]{.rubric}
+
+Pater noster [secreto usque ad]{.rubric} \
+℣. Et ne nos indúcas in tentatiónem. \
+℟. Sed líbera nos a malo.
+
+::: heading
+[Psalmus 129]{.psalm #ps-129-p210}
+:::
+
+[Qui non dicitur in die obitus seu depositionis defuncti, neque aliis diebus quibus Officium recitatur ritu duplici.]{.rubric}
+
+::: chant
+![Cantus](images/chant/0218-1-2.png){.staves}
+
+De profúndis clamávi ad te, Dómine: \* Dómine, exáudi vocem meam:
+:::
+
+Fiant aures tuæ intendéntes, \* in vocem deprecatiónis meæ. \
+Si iniquitátes observáveris, Dómine: \* Dómine, quis sustinébit? \
+Quia apud te propitiátio est: \* et propter legem tuam sustínui te, Dómine. \
+Sustínuit ánima mea in verbo ejus: \* sperávit ánima mea in Dómino. \
+A custódia matutína usque ad noctem: \* speret Israel in Dómino. \
+Quia apud Dóminum misericórdia: \* et copiósa apud eum redémptio. \
+Et ipse rédimet Israel, \* ex ómnibus iniquitátibus ejus. \
+Réquiem ætérnam \* dona eis, Dómine. \
+Et lux perpétua \* lúceat eis.
+
+[Deinde dicuntur [Preces et Oratio sive Orationes](#orationes-pro-defunctis)<!-- orig. pag. 168 --> Officio congruentes, ut supra in Vesperis.]{.rubric}
+
+[In Exsequiis vero defuncti, præsente corpore, dicuntur in fine Laudum [Preces et Oratio](#t6-c3-n5)<!-- orig. pag. 150 --> ut supra.]{.rubric}
+
+<!-- pdf 219 (rit-01.pdf p. 219) = p. 211 -->[]{#pg-211}
+
+::: heading
+[CAPUT 5]{.caput #t6-c5}
+
+[DE EXSEQUIIS ABSENTE DEFUNCTI CORPORE, SIVE IN DIE TERTIO, SEPTIMO, TRIGESIMO ET ANNIVERSARIO, SIVE IN ALIO DIE]{.title}
+:::
+
+[[S]{.lettrine}i faciendæ sint Exsequiæ absente corpore defuncti, in ecclesia dicitur pro temporis opportunitate Officium Defunctorum, cum uno vel tribus Nocturnis et Laudibus, aut etiam sine Laudibus. Deinde celebratur Missa sollemnis de Requie, si juxta rubricas Missalis permittatur.]{.rubric}
+
+[Post Missam, Celebrans deponit planetam et manipulum in plano ad cornu Epistolæ, accipit pluviale nigri coloris, et, præcedentibus duobus acolythis, uno cum navicula incensi et thuribulo, altero cum vasculo aquæ benedictæ et aspersorio, post eos Subdiacono cum Cruce, et duobus ceroferariis cum luminaribus accensis, et Clero, accedit cum Diacono a sinistris ad locum tumuli. Subdiaconus cum Cruce sistit se ad pedes tumuli seu lecticæ mortuorum contra Altare, medius inter dictos acolythos tenentes luminaria; Celebrans vero ex alia parte in capite loci inter Altare et tumulum, aliquantulum versus cornu Epistolæ, ita ut Crucem Subdiaconi respiciat; a sinistris ejus Diaconus, et prope eum alii duo acolythi deferentes thuribulum et vas aquæ benedictæ. Tunc, omissa Oratione]{.rubric} [Non intres](#non-intres), etc., [a Clero circumstante cantatur ℟.]{.rubric} [Líbera me, Dómine](#libera-me)<!-- orig. pag. 152 -->, etc., [ut supra. Interim ministratur incensum, benedicitur, et imponitur in thuribulum.]{.rubric}
+
+[[2]{.num #t6-c5-n2} Postea dicitur:]{.rubric} Kýrie, eléison. Christe, eléison. Kýrie, eléison.
+
+[Mox Sacerdos dicit:]{.rubric} Pater noster, [quod dum secreto continuatur, accipit aspersorium, et circuit tumulum aspergens, atque incensans eodem modo, ut [supra dictum est](#t6-c3-n10).]{.rubric}
+
+[Postea dicit:]{.rubric}
+
+℣. Et ne nos indúcas in tentatiónem. \
+℟. Sed líbera nos a malo. \
+℣. A porta ínferi. \
+℟. Erue, Dómine, ánimam ejus (ánimas eórum). \
+℣. Requiéscat (-ant) in pace. ℟. Amen. \
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. ℟. Et cum spíritu tuo.
+
+<!-- pdf 220 (rit-01.pdf p. 220) = p. 212 -->[]{#pg-212}Orémus. [Oratio]{.oration}
+
+[A]{.lettrine}bsólve, quǽsumus, Dómine, ánimam fámuli tui N. (fámulæ tuæ N., vel ánimas famulórum tuórum N. et N., vel ánimas famulárum tuárum N. et N., vel ánimas famulórum famularúmque tuárum) ab omni vínculo delictórum: ut, in resurrectiónis glória, inter Sanctos et eléctos tuos resuscitátus (-a) respíret (resuscitáti vel resuscitátæ respírent). Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Si defunctus fuerit Sacerdos vel Episcopus, in Oratione exprimitur nomen dignitatis.]{.rubric}
+
+[Loco præcedentis Orationis, Celebrans dicere potest Orationem, quæ dicta est in Missa, vel [aliam](#orationes-pro-defunctis)<!-- orig. pag. 168 --> convenientem, ut in Missali, vel ut supra, adhibita tamen conclusione brevi.]{.rubric}
+
+[Deinde Celebrans, faciens crucem manu dextera super tumulum, dicit:]{.rubric}
+
+℣. Réquiem ætérnam dona ei (eis), Dómine. \
+℟. Et lux perpétua lúceat ei (eis). \
+℣. Requiéscat (-ant) in pace. ℟. Amen. \
+℣. Anima ejus (Animæ eórum) et ánimæ ómnium fidélium defunctórum per misericórdiam Dei requiéscant in pace. ℟. Amen.
+
+[[3]{.num #t6-c5-n3} Deinde cum in sacristiam, præcedente Cruce, revertuntur, Celebrans inchoat sine cantu Antiphonam]{.rubric} Si iniquitátes, [et cum Clero recitat Psalmum]{.rubric} De profúndis; [postea ab omnibus repetitur Antiphona]{.rubric} Si iniquitátes, [et in sacristia dicuntur [Preces](#t6-c3-n15)<!-- orig. pag. 159 -->, ut supra.]{.rubric}
+
+[Quod si Absolutio facta fuerit pro omnibus fidelibus defunctis, Versus]{.rubric} Animæ eórum, [Antiphona]{.rubric} Si iniquitátes [et Psalmus cum Precibus non dicuntur.]{.rubric}
+
+[[4]{.num #t6-c5-n4} Prædictus autem ritus servatur pro defunctis adultis, tam Clericis quam laicis, quando Exsequiæ fiunt absente defuncti corpore, sive in die tertio, septimo, trigesimo et anniversario ab obitu vel depositione defuncti, sive in alio die.]{.rubric}
+
+::: heading
+[CAPUT 6]{.caput #t6-c6}
+
+[DE EXSEQUIIS PARVULORUM]{.title}
+:::
+
+[I]{.lettrine}n primis curent Parochi, ut, juxta vetustam et laudabilem ecclesiarum consuetudinem, parvulorum corpuscula non sepeliantur in communibus et promiscuis cœmeteriorum sepulturis; sed ut pro illis in <!-- pdf 221 (rit-01.pdf p. 221) = p. 213 -->[]{#pg-213}parœcialibus cœmeteriis, quatenus commode fieri potest, speciales et separatos ab aliis loculos et sepulturas habeant, in quibus non sepeliantur nisi infantes vel pueri, qui ante usum rationis obierint et baptizati fuerint.
+
+[2]{.num #t6-c6-n2} In funere parvulorum campanæ, si pulsentur, non sono lugubri sed potius festivo pulsari debent.
+
+::: heading
+[CAPUT 7]{.caput #t6-c7}
+
+[ORDO SEPELIENDI PARVULOS]{.title}
+:::
+
+[[C]{.lettrine}um infans vel puer baptizatus defunctus fuerit ante usum rationis, induitur juxta ætatem, et imponitur ei corona de floribus, seu de herbis aromaticis et odoriferis, in signum integritatis carnis et virginitatis; Parochus autem, superpelliceo et stola alba indutus, et alii de Clero, si adsint, præcedente Cruce, quæ sine hasta defertur, accedunt ad domum defuncti, cum clerico aspersorium deferente.]{.rubric}
+
+[Sacerdos aspergit corpus, deinde dicit:]{.rubric}
+
+::: chant
+![Cantus](images/chant/0221-1-2.png){.staves}
+
+[Antiphona]{.antiphon} [II D]{.mode} Sit nomen Dómini. [Ps.]{.rubric} Laudáte, púeri, Dóminum. Euouae.
+:::
+
+::: heading
+[Psalmus 112]{.psalm #ps-112-p213}
+:::
+
+[L]{.lettrine}audáte, púeri, Dóminum: \* laudáte nomen Dómini. \
+Sit nomen Dómini benedíctum, \* ex hoc nunc, et usque in sǽculum. \
+A solis ortu usque ad occásum, \* laudábile nomen Dómini. \
+Excélsus super omnes gentes Dóminus, \* et super cælos glória ejus. \
+Quis sicut Dóminus Deus noster, qui in altis hábitat, \* et humília réspicit in cælo et in terra? \
+Súscitans a terra ínopem, \* et de stércore érigens páuperem: \
+Ut cóllocet eum cum princípibus, \* cum princípibus pópuli sui. \
+Qui habitáre facit stérilem in domo, \* matrem filiórum lætántem. \
+Glória Patri.
+
+::: chant
+<!-- pdf 222 (rit-01.pdf p. 222) = p. 214 -->[]{#pg-214}![Cantus](images/chant/0222-1-2.png){.staves}
+
+[Antiphona]{.antiphon} Sit nomen Dómini benedíctum, ex hoc nunc et usque in sǽculum.
+:::
+
+[[2]{.num #t6-c7-n2} Dum portatur corpus ad ecclesiam, dicatur Ps. 118]{.rubric} [Beáti immaculáti](05-titulus-v.md#ps-118-p137)<!-- orig. pag. 137 -->; [et, si tempus superest, dici potest Ps. 148]{.rubric} [Laudáte Dóminum de cælis](#ps-148-p216)<!-- orig. pag. 216 -->; [in fine autem utriusque Psalmi dicitur:]{.rubric} Glória Patri, etc.
+
+[Cum pervenerint ad ecclesiam, dicatur:]{.rubric}
+
+::: chant
+![Cantus](images/chant/0222-3-4.png){.staves}
+
+[Antiphona]{.antiphon} [VI F]{.mode} Hic (Hæc) accípiet. [Ps.]{.rubric} Dómini est terra, et plenitúdo ejus. Euouae.
+:::
+
+::: heading
+[Psalmus 23]{.psalm #ps-23-p214}
+:::
+
+[D]{.lettrine}ómini est terra, et plenitúdo ejus: \* orbis terrárum, et univérsi qui hábitant in eo. \
+Quia ipse super mária fundávit eum: \* et super flúmina præparávit eum. \
+Quis ascéndet in montem Dómini? \* aut quis stabit in loco sancto ejus? \
+Innocens mánibus et mundo corde, † qui non accépit in vano ánimam suam, \* nec jurávit in dolo próximo suo. \
+Hic accípiet benedictiónem a Dómino: \* et misericórdiam a Deo, salutári suo. \
+Hæc est generátio quæréntium eum, \* quæréntium fáciem Dei Jacob. \
+Attóllite portas, príncipes, vestras, † et elevámini, portæ æternáles: \* et introíbit Rex glóriæ. \
+Quis est iste Rex glóriæ? † Dóminus fortis et potens: \* Dóminus potens in prœ́lio. \
+<!-- pdf 223 (rit-01.pdf p. 223) = p. 215 -->[]{#pg-215}Attóllite portas, príncipes, vestras, † et elevámini, portæ æternáles: \* et introíbit Rex glóriæ. \
+Quis est iste Rex glóriæ? \* Dóminus virtútum ipse est Rex glóriæ. \
+Glória Patri.
+
+::: chant
+![Cantus](images/chant/0223-1-4.png){.staves}
+
+[Antiphona]{.antiphon} Hic (Hæc) accípiet benedictiónem a Dómino, et misericórdiam a Deo salutári suo: quia hæc est generátio quæréntium Dóminum.
+:::
+
+[Postea Sacerdos dicit:]{.rubric} Kýrie, eléison.
+
+[Chorus prosequitur:]{.rubric} Christe, eléison. Kýrie, eléison [(ut [supra](#kyrie-post-benedictus)<!-- orig. pag. 158 -->).]{.rubric}
+
+[Sacerdos:]{.rubric} Pater noster [secreto.]{.rubric}
+
+[Interim corpus aspergit.]{.rubric}
+
+℣. Et ne nos indúcas in tentatiónem. \
+℟. Sed líbera nos a malo. \
+℣. Me autem propter innocéntiam suscepísti. \
+℟. Et confirmásti me in conspéctu tuo in ætérnum. \
+℣. Dóminus vobíscum. ℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens et mitíssime Deus, qui ómnibus párvulis renátis fonte baptísmatis, dum migrant a sǽculo, sine ullis eórum méritis vitam íllico largíris ætérnam, sicut ánimæ hujus párvuli (-læ) hódie crédimus te fecísse: † fac nos, quǽsumus, Dómine, per intercessiónem beátæ <!-- pdf 224 (rit-01.pdf p. 224) = p. 216 -->[]{#pg-216}Maríæ semper Vírginis et ómnium Sanctórum tuórum, hic purificátis tibi méntibus famulári, \* et in paradíso cum beátis párvulis perénniter sociári. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[Dum portatur ad tumulum, vel in eodem loco, si tunc non portetur, dicitur:]{.rubric}
+
+::: chant
+![Cantus](images/chant/0224-1-2.png){.staves}
+
+[Antiphona]{.antiphon} [IV E]{.mode} Júvenes. [Ps.]{.rubric} Laudáte Dóminum de cælis. Euouae.
+:::
+
+::: heading
+[Psalmus 148]{.psalm #ps-148-p216}
+:::
+
+[L]{.lettrine}audáte Dóminum de cælis: \* laudáte eum in excélsis. \
+Laudáte eum, omnes Angeli ejus, \* laudáte eum, omnes virtútes ejus. \
+Laudáte eum, sol et luna: \* laudáte eum, omnes stellæ et lumen. \
+Laudáte eum, cæli cælórum: \* et aquæ omnes, quæ super cælos sunt, laudent nomen Dómini. \
+Quia ipse dixit, et facta sunt: \* ipse mandávit, et creáta sunt. \
+Státuit ea in ætérnum, et in sǽculum sǽculi: \* præcéptum pósuit, et non præteríbit. \
+Laudáte Dóminum de terra, \* dracónes, et omnes abýssi. \
+Ignis, grando, nix, glácies, spíritus procellárum: \* quæ fáciunt verbum ejus: \
+Montes, et omnes colles: \* ligna fructífera, et omnes cedri. \
+Béstiæ, et univérsa pécora: \* serpéntes, et vólucres pennátæ: \
+Reges terræ, et omnes pópuli: \* príncipes, et omnes júdices terræ. \
+Júvenes, et vírgines: † senes cum junióribus laudent nomen Dómini: \* quia exaltátum est nomen ejus solíus. \
+Conféssio ejus super cælum, et terram: \* et exaltávit cornu pópuli sui. \
+Hymnus ómnibus sanctis ejus: \* fíliis Israel, pópulo appropinquánti sibi. \
+Glória Patri.
+
+::: chant
+<!-- pdf 225 (rit-01.pdf p. 225) = p. 217 -->[]{#pg-217}![Cantus](images/chant/0225-1-2.png){.staves}
+
+[Antiphona]{.antiphon} Júvenes et vírgines, senes cum junióribus laudent nomen Dómini.
+:::
+
+Kýrie, eléison. Christe, eléison. Kýrie, eléison. \
+Pater noster [secreto usque ad]{.rubric} \
+℣. Et ne nos indúcas in tentatiónem. \
+℟. Sed líbera nos a malo. \
+℣. Sínite párvulos veníre ad me. \
+℟. Tálium est enim regnum cælórum. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[O]{.lettrine}mnípotens sempitérne Deus, sanctæ puritátis amátor, qui ánimam hujus párvuli (-læ) ad cælórum regnum hódie misericórditer vocáre dignátus es: dignéris étiam, Dómine, ita nobíscum misericórditer ágere; † ut méritis tuæ sanctíssimæ passiónis, et intercessióne beátæ Maríæ semper Vírginis et ómnium Sanctórum tuórum, \* in eódem regno nos cum ómnibus Sanctis et eléctis tuis semper fácias congaudére: Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+[[3]{.num #t6-c7-n3} Deinde Sacerdos corpus aspergat aqua benedicta, et thurificet, similiter et tumulum: postea corpus sepeliatur.]{.rubric}
+
+[[4]{.num #t6-c7-n4} Cum autem revertuntur a sepulcro in ecclesiam, vel accedunt ad Altare, dicatur:]{.rubric}
+
+::: chant
+![Cantus](images/chant/0225-3.png){.staves}
+
+<!-- pdf 226 (rit-01.pdf p. 226) = p. 218 -->[]{#pg-218}![Cantus](images/chant/0226-1-2.png){.staves}
+
+[Antiphona]{.antiphon} [VII a]{.mode} Benedícite Dóminum. [Cant.]{.rubric} Benedícite, ómnia ópera Dómini, Dómino. Euouae.
+:::
+
+::: heading
+[Canticum trium Puerorum]{.canticle #benedicite-p218}
+
+[Dan. 3, 57-88 et 56]{.citation}
+:::
+
+[B]{.lettrine}enedícite, ómnia ópera Dómini, Dómino: \* laudáte et superexaltáte eum in sǽcula. \
+Benedícite, Angeli Dómini, Dómino: \* benedícite, cæli, Dómino. \
+Benedícite, aquæ omnes, quæ super cælos sunt, Dómino: \* benedícite, omnes virtútes Dómini, Dómino. \
+Benedícite, sol et luna, Dómino: \* benedícite, stellæ cæli, Dómino. \
+Benedícite, omnis imber et ros, Dómino: \* benedícite, omnes spíritus Dei, Dómino. \
+Benedícite, ignis et æstus, Dómino: \* benedícite, frigus et æstus, Dómino. \
+Benedícite, rores et pruína, Dómino: \* benedícite, gelu et frigus, Dómino. \
+Benedícite, glácies et nives, Dómino: \* benedícite, noctes et dies, Dómino. \
+Benedícite, lux et ténebræ, Dómino: \* benedícite, fúlgura et nubes, Dómino. \
+Benedícat terra Dóminum: \* laudet et superexáltet eum in sǽcula. \
+Benedícite, montes et colles, Dómino: \* benedícite, univérsa germinántia in terra, Dómino. \
+Benedícite, fontes, Dómino: \* benedícite, mária et flúmina, Dómino. \
+Benedícite, cete, et ómnia, quæ movéntur in aquis, Dómino: \* benedícite, omnes vólucres cæli, Dómino. \
+Benedícite, omnes béstiæ et pécora, Dómino: \* benedícite, fílii hóminum, Dómino. \
+Benedícat Israel Dóminum: \* laudet et superexáltet eum in sǽcula. \
+Benedícite, sacerdótes Dómini, Dómino: \* benedícite, servi Dómini, Dómino. \
+Benedícite, spíritus, et ánimæ justórum, Dómino: \* benedícite, sancti, et húmiles corde, Dómino. \
+Benedícite, Ananía, Azaría, Mísael, Dómino: \* laudáte et superexaltáte eum in sǽcula. \
+<!-- pdf 227 (rit-01.pdf p. 227) = p. 219 -->[]{#pg-219}Benedicámus Patrem et Fílium cum Sancto Spíritu: \* laudémus et superexaltémus eum in sǽcula. \
+Benedíctus es, Dómine, in firmaménto cæli: \* et laudábilis, et gloriósus, et superexaltátus in sǽcula.
+
+::: chant
+![Cantus](images/chant/0227-1-3.png){.staves}
+
+[Antiphona]{.antiphon} Benedícite Dóminum, omnes elécti ejus: ágite dies lætítiæ, et confitémini illi.
+:::
+
+[Deinde ante Altare dicit Sacerdos:]{.rubric}
+
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus, qui miro órdine Angelórum ministéria hominúmque dispénsas: † concéde propítius; ut, a quibus tibi ministrántibus in cælo semper assístitur, \* ab his in terra vita nostra muniátur. Per Christum, Dóminum nostrum. ℟. Amen.
+
+[[5]{.num #t6-c7-n5} Ritus superius descriptus servandus est etiam a Diacono eandem functionem peragente de Ordinarii loci vel Parochi licentia, gravi de causa concedenda, quæ in casu necessitatis legitime præsumitur.]{.rubric}
+
+* * *

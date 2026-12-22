@@ -254,7 +254,7 @@ Corpus Dómini nostri Jesu Christi custódiat ánimam tuam in vitam ætérnam. A
 
 [Si pluribus simul infirmis in eodem cubiculo vel loco Eucharistia præbeatur, Sacerdos dicat in plurali:]{.rubric} Dómine sancte, ..., ut accipiéntibus frátribus (soróribus) nostris, etc.
 
-[[23]{.num #t4-c4-n23} His expletis, si altera particula Sacramenti superfuerit (superesse autem semper debet, præterquam in casu jam dicto), velum humerale reassumit, genuflectit, surgit, et cum Sacramento in pyxide velo humerali cooperta facit signum crucis super infirmum nihil dicens. Tunc reverenter illud deferens, ordine quo venerat, revertitur ad ecclesiam, dicendo Psalmum]{.rubric} [Laudáte Dóminum de cælis](#ps-148-p216), etc., [et alios Psalmos et Hymnos, prout tempus feret.]{.rubric}
+[[23]{.num #t4-c4-n23} His expletis, si altera particula Sacramenti superfuerit (superesse autem semper debet, præterquam in casu jam dicto), velum humerale reassumit, genuflectit, surgit, et cum Sacramento in pyxide velo humerali cooperta facit signum crucis super infirmum nihil dicens. Tunc reverenter illud deferens, ordine quo venerat, revertitur ad ecclesiam, dicendo Psalmum]{.rubric} [Laudáte Dóminum de cælis](06-titulus-vi.md#ps-148-p216), etc., [et alios Psalmos et Hymnos, prout tempus feret.]{.rubric}
 
 [[24]{.num #t4-c4-n24} Cum pervenerit ad ecclesiam, ponit Sacramentum super Altare, genuflectit, ac deinde dicit:]{.rubric}
 
