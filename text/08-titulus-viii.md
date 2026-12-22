@@ -1097,7 +1097,7 @@ Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta: \* tunc i
 Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et tibi, pater, quia peccávi nimis cogitatióne, verbo et ópere: mea culpa, mea culpa, mea máxima culpa. Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et te, pater, oráre pro me ad Dóminum, Deum nostrum.
 :::
 
-[[5]{.num #t8-c31-n5} Qua finita, Delegatus, assumpto baculo pastorali in sinistra manu, si est Episcopus, et adhuc sedens cooperto capite incipit Psalmum]{.rubric} [Miserére](#ps-50-p266)<!-- orig. pag. 266 -->, [in cujus fine dicitur]{.rubric} Glória Patri: [et deinde incipit Psalmum]{.rubric} [Deus misereátur](#ps-66-p306)<!-- orig. pag. 306 -->.
+[[5]{.num #t8-c31-n5} Qua finita, Delegatus, assumpto baculo pastorali in sinistra manu, si est Episcopus, et adhuc sedens cooperto capite incipit Psalmum]{.rubric} [Miserére](#ps-50-p266)<!-- orig. pag. 266 -->, [in cujus fine dicitur]{.rubric} Glória Patri: [et deinde incipit Psalmum]{.rubric} [Deus misereátur](09-titulus-ix.md#ps-66-p306)<!-- orig. pag. 306 -->.
 
 <!-- pdf 278 (rit-01.pdf p. 278) = p. 270 -->[]{#pg-270}[[6]{.num #t8-c31-n6} Hi Psalmi recitantur sine cantu, alternatim a Delegato et a Clero, super universum Clerum et populum genuflexum.]{.rubric}
 
@@ -1234,7 +1234,7 @@ Humiliáte vos ad apostólicam Benedictiónem.
 
 [A]{.lettrine}uctoritáte Dei omnipoténtis, et beatórum Apostolórum Petri et Pauli, et sanctíssimi Dómini nostri Papæ N. benedíco vos, et omnes hujus loci: In nómine Patris, et Fílii, ✠ et Spíritus Sancti. ℟. Amen.
 
-[[19]{.num #t8-c31-n19} Demum cantatur Hymnus]{.rubric} [Te Deum](#te-deum)<!-- orig. pag. 316 -->, [inchoatus a Delegato; quo finito, Delegatus cantat Orationem pro gratiarum actione:]{.rubric}
+[[19]{.num #t8-c31-n19} Demum cantatur Hymnus]{.rubric} [Te Deum](09-titulus-ix.md#te-deum)<!-- orig. pag. 316 -->, [inchoatus a Delegato; quo finito, Delegatus cantat Orationem pro gratiarum actione:]{.rubric}
 
 Orémus. [Oratio]{.oration}
 

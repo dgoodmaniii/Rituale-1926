@@ -374,5 +374,3 @@ In nómine Christi. Amen.
 [Alia Ant.]{.antiphon} %(II) Respónsum * accépit Símeon a Spíritu Sancto, non visúrum se mortem, nisi vidéret Christum Dómini: et cum indúcerent púerum in templum, accépit eum in ulnas suas, et benedíxit Deum, et dixit: Nunc dimíttis, Dómine, servum tuum in pace.
 
 <Et ingrediendo ecclesiam, cantatur:>
-
-!m 9

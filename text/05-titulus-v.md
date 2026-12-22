@@ -492,7 +492,7 @@ Kýrie, eléison. \
 Christe, eléison. \
 Kýrie, eléison.
 
-Pater noster [secreto usque ad]{.rubric}
+[]{#litaniae-sanctorum-preces}Pater noster [secreto usque ad]{.rubric}
 
 ℣. Et ne nos indúcas in tentatiónem. \
 ℟. Sed líbera nos a malo.

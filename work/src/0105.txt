@@ -305,7 +305,7 @@ Kýrie, eléison.
 Christe, eléison.
 Kýrie, eléison.
 
-Pater noster <secreto usque ad>
+{#litaniae-sanctorum-preces}Pater noster <secreto usque ad>
 
 V/ Et ne nos indúcas in tentatiónem.
 R/ Sed líbera nos a malo.
