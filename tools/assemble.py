@@ -76,7 +76,7 @@ class A:
                 cls, tx, i = mm.groups()
                 if cls == 'titulus': s.tit = f't{roman(tx.split()[1])}'; s.prefix = s.tit; i = i or s.tit; s.label = 'Tit. '+tx.split()[1]
                 elif cls == 'caput':
-                    n = tx.split()[1]; n = '1' if n == 'UNICUM' else n
+                    n = tx.split()[1]; n = '1' if n == 'UNICUM' else str(roman(n)) if re.fullmatch('[IVX]+', n) else n
                     s.prefix = f'{s.tit}-c{n}'; i = i or s.prefix; s.label = re.sub(r' cap\..*','',s.label)+f' cap. {n}'
                 elif cls == 'item':
                     s.base = getattr(s,'base','x'); s.prefix = f'{s.base}-{tx.strip(".")}'; i = i or s.prefix

@@ -195,7 +195,7 @@ Exsultábunt Dómino ossa humiliáta.
 
 Auctoritáte mihi concéssa, ego te absólvo a vínculo excommunicatiónis, quam incurrísti ([vel]{.rubric} incurrísse declarátus [-a] es) propter tale factum, et restítuo te communióni fidélium, in nómine Patris, et Fílii, ✠ et Spíritus Sancti. Amen.
 
-[[5]{.num #t3-c4-n5} Deinde dicatur Psalmus]{.rubric} [De profúndis](#ps-129-p102)<!-- orig. pag. 102 -->, [et in fine:]{.rubric}
+[[5]{.num #t3-c4-n5} Deinde dicatur Psalmus]{.rubric} [De profúndis](05-titulus-v.md#ps-129-p102)<!-- orig. pag. 102 -->, [et in fine:]{.rubric}
 
 ℣. Réquiem ætérnam dona ei, Dómine. \
 ℟. Et lux perpétua lúceat ei. \

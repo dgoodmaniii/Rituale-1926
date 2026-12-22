@@ -1725,11 +1725,11 @@ N. Vade (Ite) in pace, et Dóminus sit tecum (vobíscum). ℟. Amen.
 [extra pervigilium Paschæ et Pentecostes, cum aqua consecrata non habetur]{.subtitle}
 :::
 
-[[P]{.lettrine}rimum lavatur, et mundatur vas Baptisterii, deinde limpida aqua repletur. Tum Sacerdos cum suis Clericis, vel etiam aliis Presbyteris, cruce et duobus cereis præcedentibus, ac thuribulo et incenso, et cum vasculis Chrismatis, et Olei Catechumenorum accedit ad Fontem, et ibi, vel ante Altare Baptisterii, dicit [Litanias ordinarias, prout habentur infra](#litaniae-sanctorum)<!-- orig. pag. 104 -->, post septem Psalmos Pænitentiales.]{.rubric}
+[[P]{.lettrine}rimum lavatur, et mundatur vas Baptisterii, deinde limpida aqua repletur. Tum Sacerdos cum suis Clericis, vel etiam aliis Presbyteris, cruce et duobus cereis præcedentibus, ac thuribulo et incenso, et cum vasculis Chrismatis, et Olei Catechumenorum accedit ad Fontem, et ibi, vel ante Altare Baptisterii, dicit [Litanias ordinarias, prout habentur infra](05-titulus-v.md#litaniae-sanctorum)<!-- orig. pag. 104 -->, post septem Psalmos Pænitentiales.]{.rubric}
 
 [[2]{.num #t2-c8-n2} Potest etiam dicere Litanias breviores, ut in Missali in Sabbato Sancto.]{.rubric}
 
-[[3]{.num #t2-c8-n3} Sed ante]{.rubric} ℣. [Ut nos exaudíre dignéris](#litaniae-sanctorum-ut-nos-exaudire), [dicat et secundo repetat sequentem versum:]{.rubric}
+[[3]{.num #t2-c8-n3} Sed ante]{.rubric} ℣. [Ut nos exaudíre dignéris](05-titulus-v.md#litaniae-sanctorum-ut-nos-exaudire), [dicat et secundo repetat sequentem versum:]{.rubric}
 
 Ut Fontem istum ad regenerándam tibi novam prolem bene ✠ dícere, et conse ✠ cráre dignéris. ℟. Te rogámus, audi nos.
 
