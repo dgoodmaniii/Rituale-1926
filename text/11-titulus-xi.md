@@ -110,7 +110,7 @@ Orémus. [Oratio]{.oration}
 
 [Hæc dicens, signat se et obsessum in fronte, ore et pectore.]{.rubric}
 
-[In princípio erat Verbum](#ev-in-principio-p119)<!-- orig. pag. 119 -->, etc. [ut supra.]{.rubric}
+[In princípio erat Verbum](05-titulus-v.md#ev-in-principio-p119)<!-- orig. pag. 119 -->, etc. [ut supra.]{.rubric}
 
 ::: heading
 [Léctio sancti Evangélii secúndum Marcum]{.lesson}
@@ -203,3 +203,321 @@ Orémus. [Oratio]{.oration}
 [Canticum]{.rubric} [Magníficat](06-titulus-vi.md#magnificat-p166)<!-- orig. pag. 166 -->, [ut supra; in fine]{.rubric} Glória Patri.
 
 [Canticum]{.rubric} [Benedíctus](06-titulus-vi.md#benedictus-p209)<!-- orig. pag. 209 -->, [ut supra; in fine]{.rubric} Glória Patri.
+
+<!-- pdf 353 (rit-02.pdf p. 53) = p. 345 -->[]{#pg-345}
+
+::: heading
+[Symbolum Athanasianum]{.canticle #symbolum-athanasianum}
+:::
+
+[Q]{.lettrine}uicúmque vult salvus esse, \* ante ómnia opus est, ut téneat cathólicam fidem: \
+Quam nisi quisque íntegram inviolatámque serváverit, \* absque dúbio in ætérnum períbit. \
+Fides autem cathólica hæc est: \* ut unum Deum in Trinitáte, et Trinitátem in unitáte venerémur. \
+Neque confundéntes persónas, \* neque substántiam separántes. \
+Alia est enim persóna Patris, ália Fílii, \* ália Spíritus Sancti: \
+Sed Patris, et Fílii, et Spíritus Sancti una est divínitas, \* æquális glória, coætérna majéstas. \
+Qualis Pater, talis Fílius, \* talis Spíritus Sanctus. \
+Increátus Pater, increátus Fílius, \* increátus Spíritus Sanctus. \
+Imménsus Pater, imménsus Fílius, \* imménsus Spíritus Sanctus. \
+Ætérnus Pater, ætérnus Fílius, \* ætérnus Spíritus Sanctus. \
+Et tamen non tres ætérni, \* sed unus ætérnus. \
+Sicut non tres increáti, nec tres imménsi, \* sed unus increátus, et unus imménsus. \
+Simíliter omnípotens Pater, omnípotens Fílius, \* omnípotens Spíritus Sanctus. \
+Et tamen non tres omnipoténtes, \* sed unus omnípotens. \
+Ita Deus Pater, Deus Fílius, \* Deus Spíritus Sanctus. \
+Et tamen non tres Dii, \* sed unus est Deus. \
+Ita Dóminus Pater, Dóminus Fílius, \* Dóminus Spíritus Sanctus. \
+Et tamen non tres Dómini, \* sed unus est Dóminus. \
+Quia, sicut singillátim unamquámque persónam Deum ac Dóminum confitéri christiána veritáte compéllimur: \* ita tres Deos aut Dóminos dícere cathólica religióne prohibémur. \
+Pater a nullo est factus: \* nec creátus, nec génitus. \
+Fílius a Patre solo est: \* non factus, nec creátus, sed génitus. \
+Spíritus Sanctus a Patre et Fílio: \* non factus, nec creátus, nec génitus, sed procédens. \
+Unus ergo Pater, non tres Patres: unus Fílius, non tres Fílii: \* unus Spíritus Sanctus, non tres Spíritus Sancti. \
+<!-- pdf 354 (rit-02.pdf p. 54) = p. 346 -->[]{#pg-346}Et in hac Trinitáte nihil prius aut postérius, nihil majus aut minus: \* sed totæ tres persónæ coætérnæ sibi sunt et coæquáles. \
+Ita ut per ómnia, sicut jam supra dictum est, \* et únitas in Trinitáte, et Trínitas in unitáte veneránda sit. \
+Qui vult ergo salvus esse, \* ita de Trinitáte séntiat. \
+Sed necessárium est ad ætérnam salútem, \* ut Incarnatiónem quoque Dómini nostri Jesu Christi fidéliter credat. \
+Est ergo fides recta, ut credámus et confiteámur, \* quia Dóminus noster Jesus Christus, Dei Fílius, Deus et homo est. \
+Deus est ex substántia Patris ante sǽcula génitus: \* et homo est ex substántia matris in sǽculo natus. \
+Perféctus Deus, perféctus homo: \* ex ánima rationáli et humána carne subsístens. \
+Æquális Patri secúndum divinitátem: \* minor Patre secúndum humanitátem. \
+Qui, licet Deus sit et homo, \* non duo tamen, sed unus est Christus. \
+Unus autem non conversióne divinitátis in carnem, \* sed assumptióne humanitátis in Deum. \
+Unus omníno, non confusióne substántiæ, \* sed unitáte persónæ. \
+Nam sicut ánima rationális et caro unus est homo: \* ita Deus et homo unus est Christus. \
+Qui passus est pro salúte nostra: descéndit ad ínferos: \* tértia die resurréxit a mórtuis. \
+Ascéndit ad cælos, sedet ad déxteram Dei Patris omnipoténtis: \* inde ventúrus est judicáre vivos et mórtuos. \
+Ad cujus advéntum omnes hómines resúrgere habent cum corpóribus suis: \* et redditúri sunt de factis própriis ratiónem. \
+Et qui bona egérunt, ibunt in vitam ætérnam: \* qui vero mala, in ignem ætérnum. \
+Hæc est fides cathólica, \* quam nisi quisque fidéliter firmitérque credíderit, salvus esse non póterit. \
+Glória Patri.
+
+[Psalmus 90]{.rubric} [Qui hábitat](05-titulus-v.md#ps-90-p118)<!-- orig. pag. 118 -->, [ut supra.]{.rubric}
+
+::: heading
+[Psalmus 67]{.psalm #ps-67-p346}
+:::
+
+[E]{.lettrine}xsúrgat Deus, et dissipéntur inimíci ejus, \* et fúgiant qui odérunt eum, a fácie ejus. \
+Sicut déficit fumus, defíciant: \* sicut fluit cera a fácie ignis, sic péreant peccatóres a fácie Dei. \
+<!-- pdf 355 (rit-02.pdf p. 55) = p. 347 -->[]{#pg-347}Et justi epuléntur, et exsúltent in conspéctu Dei: \* et delecténtur in lætítia. \
+Cantáte Deo, psalmum dícite nómini ejus: \* iter fácite ei, qui ascéndit super occásum: Dóminus nomen illi. \
+Exsultáte in conspéctu ejus: \* turbabúntur a fácie ejus, patris orphanórum, et júdicis viduárum. \
+Deus in loco sancto suo: \* Deus qui inhabitáre facit uníus moris in domo: \
+Qui edúcit vinctos in fortitúdine, \* simíliter eos, qui exásperant, qui hábitant in sepúlcris. \
+Deus, cum egrederéris in conspéctu pópuli tui, \* cum pertransíres in desérto: \
+Terra mota est, étenim cæli distillavérunt a fácie Dei Sínai, \* a fácie Dei Israel. \
+Plúviam voluntáriam segregábis, Deus, hereditáti tuæ: \* et infirmáta est, tu vero perfecísti eam. \
+Animália tua habitábunt in ea: \* parásti in dulcédine tua páuperi, Deus. \
+Dóminus dabit verbum evangelizántibus, \* virtúte multa. \
+Rex virtútum dilécti dilécti: \* et speciéi domus divídere spólia. \
+Si dormiátis inter médios cleros, pennæ colúmbæ deargentátæ, \* et posterióra dorsi ejus in pallóre auri. \
+Dum discérnit cæléstis reges super eam, nive dealbabúntur in Selmon: \* mons Dei, mons pinguis. \
+Mons coagulátus, mons pinguis: \* ut quid suspicámini montes coagulátos? \
+Mons, in quo beneplácitum est Deo habitáre in eo: \* étenim Dóminus habitábit in finem. \
+Currus Dei decem mílibus múltiplex, mília lætántium: \* Dóminus in eis in Sina in sancto. \
+Ascendísti in altum, cepísti captivitátem: \* accepísti dona in homínibus: \
+Etenim non credéntes, \* inhabitáre Dóminum Deum. \
+Benedíctus Dóminus die cotídie: \* prósperum iter fáciet nobis Deus salutárium nostrórum. \
+Deus noster, Deus salvos faciéndi: \* et Dómini Dómini éxitus mortis. \
+Verúmtamen Deus confrínget cápita inimicórum suórum: \* vérticem capílli perambulántium in delíctis suis. \
+Dixit Dóminus: Ex Basan convértam, \* convértam in profúndum maris: \
+Ut intingátur pes tuus in sánguine: \* lingua canum tuórum ex inimícis, ab ipso. \
+<!-- pdf 356 (rit-02.pdf p. 56) = p. 348 -->[]{#pg-348}Vidérunt ingréssus tuos, Deus, \* ingréssus Dei mei: regis mei qui est in sancto. \
+Prævenérunt príncipes conjúncti psalléntibus, \* in médio juvenculárum tympanistriárum. \
+In ecclésiis benedícite Deo Dómino, \* de fóntibus Israel. \
+Ibi Bénjamin adulescéntulus, \* in mentis excéssu. \
+Príncipes Juda, duces eórum: \* príncipes Zábulon, príncipes Néphthali. \
+Manda, Deus, virtúti tuæ: \* confírma hoc, Deus, quod operátus es in nobis. \
+A templo tuo in Jerúsalem, \* tibi ófferent reges múnera. \
+Increpa feras arúndinis, congregátio taurórum in vaccis populórum: \* ut exclúdant eos, qui probáti sunt argénto. \
+Díssipa gentes, quæ bella volunt: vénient legáti ex Ægýpto: \* Æthiópia prævéniet manus ejus Deo. \
+Regna terræ, cantáte Deo: \* psállite Dómino. \
+Psállite Deo, qui ascéndit super cælum cæli, \* ad Oriéntem. \
+Ecce, dabit voci suæ vocem virtútis, date glóriam Deo super Israel, \* magnificéntia ejus, et virtus ejus in núbibus. \
+Mirábilis Deus in sanctis suis, Deus Israel ipse dabit virtútem, et fortitúdinem plebi suæ, \* benedíctus Deus. — Glória Patri.
+
+[Ps\. 69]{.rubric} [Deus, in adjutórium meum](05-titulus-v.md#ps-69-p106)<!-- orig. pag. 106 -->, [ut supra, Ps. 53]{.rubric} [Deus, in nómine tuo](#ps-53-p336)<!-- orig. pag. 336 -->, [ut supra, Ps. 117]{.rubric} [Confitémini Dómino](05-titulus-v.md#ps-117-p136)<!-- orig. pag. 136 -->, [ut supra.]{.rubric}
+
+::: heading
+[Psalmus 34]{.psalm #ps-34-p348}
+:::
+
+[J]{.lettrine}údica, Dómine, nocéntes me, \* expúgna impugnántes me. \
+Apprehénde arma et scutum: \* et exsúrge in adjutórium mihi. \
+Effúnde frámeam, et conclúde advérsus eos, qui persequúntur me: \* dic ánimæ meæ: Salus tua ego sum. \
+Confundántur et revereántur, \* quæréntes ánimam meam. \
+Avertántur retrórsum, et confundántur \* cogitántes mihi mala. \
+Fiant tamquam pulvis ante fáciem venti: \* et Angelus Dómini coárctans eos. \
+Fiat via illórum ténebræ et lúbricum: \* et Angelus Dómini pérsequens eos. \
+Quóniam gratis abscondérunt mihi intéritum láquei sui: \* supervácue exprobravérunt ánimam meam. \
+Véniat illi láqueus, quem ignórat: et cáptio, quam abscóndit, apprehéndat eum: \* et in láqueum cadat in ipsum. \
+<!-- pdf 357 (rit-02.pdf p. 57) = p. 349 -->[]{#pg-349}Anima autem mea exsultábit in Dómino: \* et delectábitur super salutári suo. \
+Omnia ossa mea dicent: \* Dómine, quis símilis tibi? \
+Erípiens ínopem de manu fortiórum ejus: \* egénum et páuperem a diripiéntibus eum. \
+Surgéntes testes iníqui, \* quæ ignorábam interrogábant me. \
+Retribuébant mihi mala pro bonis: \* sterilitátem ánimæ meæ. \
+Ego autem cum mihi molésti essent, \* induébar cilício. \
+Humiliábam in jejúnio ánimam meam: \* et orátio mea in sinu meo convertétur. \
+Quasi próximum, et quasi fratrem nostrum, sic complacébam: \* quasi lugens et contristátus, sic humiliábar. \
+Et advérsum me lætáti sunt, et convenérunt: \* congregáta sunt super me flagélla, et ignorávi. \
+Dissipáti sunt, nec compúncti, tentavérunt me, subsannavérunt me subsannatióne: \* frenduérunt super me déntibus suis. \
+Dómine, quando respícies? \* restítue ánimam meam a malignitáte eórum, a leónibus únicam meam. \
+Confitébor tibi in ecclésia magna, \* in pópulo gravi laudábo te. \
+Non supergáudeant mihi qui adversántur mihi iníque: \* qui odérunt me gratis et ánnuunt óculis. \
+Quóniam mihi quidem pacífice loquebántur: \* et in iracúndia terræ loquéntes, dolos cogitábant. \
+Et dilatavérunt super me os suum: \* dixérunt: Euge, euge, vidérunt óculi nostri. \
+Vidísti, Dómine, ne síleas: \* Dómine, ne discédas a me. \
+Exsúrge et inténde judício meo: \* Deus meus, et Dóminus meus in causam meam. \
+Júdica me secúndum justítiam tuam, Dómine, Deus meus, \* et non supergáudeant mihi. \
+Non dicant in córdibus suis: Euge, euge, ánimæ nostræ: \* nec dicant: Devorávimus eum. \
+Erubéscant et revereántur simul, \* qui gratulántur malis meis. \
+Induántur confusióne et reveréntia \* qui magna loquúntur super me. \
+Exsúltent et læténtur qui volunt justítiam meam: \* et dicant semper: Magnificétur Dóminus, qui volunt pacem servi ejus. \
+<!-- pdf 358 (rit-02.pdf p. 58) = p. 350 -->[]{#pg-350}Et lingua mea meditábitur justítiam tuam, \* tota die laudem tuam. \
+Glória Patri.
+
+::: heading
+[Psalmus 30]{.psalm #ps-30-p350}
+:::
+
+[I]{.lettrine}n te, Dómine, sperávi, non confúndar in ætérnum: \* in justítia tua líbera me. \
+Inclína ad me aurem tuam, \* accélera ut éruas me. \
+Esto mihi in Deum protectórem, et in domum refúgii: \* ut salvum me fácias. \
+Quóniam fortitúdo mea, et refúgium meum es tu: \* et propter nomen tuum dedúces me, et enútries me. \
+Edúces me de láqueo hoc, quem abscondérunt mihi: \* quóniam tu es protéctor meus. \
+In manus tuas comméndo spíritum meum: \* redemísti me, Dómine, Deus veritátis. \
+Odísti observántes vanitátes, \* supervácue. \
+Ego autem in Dómino sperávi: \* exsultábo, et lætábor in misericórdia tua. \
+Quóniam respexísti humilitátem meam, \* salvásti de necessitátibus ánimam meam. \
+Nec conclusísti me in mánibus inimíci: \* statuísti in loco spatióso pedes meos. \
+Miserére mei, Dómine, quóniam tríbulor: \* conturbátus est in ira óculus meus, ánima mea, et venter meus: \
+Quóniam defécit in dolóre vita mea: \* et anni mei in gemítibus. \
+Infirmáta est in paupertáte virtus mea: \* et ossa mea conturbáta sunt. \
+Super omnes inimícos meos factus sum oppróbrium et vicínis meis valde: \* et timor notis meis. \
+Qui vidébant me, foras fugérunt a me: \* oblivióni datus sum, tamquam mórtuus a corde. \
+Factus sum tamquam vas pérditum: \* quóniam audívi vituperatiónem multórum commorántium in circúitu. \
+In eo dum convenírent simul advérsum me, \* accípere ánimam meam consiliáti sunt. \
+Ego autem in te sperávi, Dómine: \* dixi: Deus meus es tu: in mánibus tuis sortes meæ. \
+Eripe me de manu inimicórum meórum, \* et a persequéntibus me. \
+Illústra fáciem tuam super servum tuum, salvum me fac in misericórdia tua: \* Dómine, non confúndar, quóniam invocávi te. \
+Erubéscant ímpii, et deducántur in inférnum: \* muta fiant lábia dolósa. \
+<!-- pdf 359 (rit-02.pdf p. 59) = p. 351 -->[]{#pg-351}Quæ loquúntur advérsus justum iniquitátem, \* in supérbia, et in abusióne. \
+Quam magna multitúdo dulcédinis tuæ, Dómine, \* quam abscondísti timéntibus te. \
+Perfecísti eis, qui sperant in te, \* in conspéctu filiórum hóminum. \
+Abscóndes eos in abscóndito faciéi tuæ \* a conturbatióne hóminum. \
+Próteges eos in tabernáculo tuo \* a contradictióne linguárum. \
+Benedíctus Dóminus: \* quóniam mirificávit misericórdiam suam mihi in civitáte muníta. \
+Ego autem dixi in excéssu mentis meæ: \* Projéctus sum a fácie oculórum tuórum. \
+Ideo exaudísti vocem oratiónis meæ, \* dum clamárem ad te. \
+Dilígite Dóminum, omnes sancti ejus: \* quóniam veritátem requíret Dóminus, et retríbuet abundánter faciéntibus supérbiam. \
+Viríliter ágite, et confortétur cor vestrum, \* omnes, qui sperátis in Dómino. \
+Glória Patri.
+
+::: heading
+[Psalmus 21]{.psalm #ps-21-p351}
+:::
+
+[D]{.lettrine}eus, Deus meus, réspice in me: quare me dereliquísti? \* longe a salúte mea verba delictórum meórum. \
+Deus meus, clamábo per diem, et non exáudies: \* et nocte, et non ad insipiéntiam mihi. \
+Tu autem in sancto hábitas, \* laus Israel. \
+In te speravérunt patres nostri: \* speravérunt, et liberásti eos. \
+Ad te clamavérunt, et salvi facti sunt: \* in te speravérunt, et non sunt confúsi. \
+Ego autem sum vermis, et non homo: \* oppróbrium hóminum, et abjéctio plebis. \
+Omnes vidéntes me, derisérunt me: \* locúti sunt lábiis, et movérunt caput. \
+Sperávit in Dómino, erípiat eum: \* salvum fáciat eum, quóniam vult eum. \
+Quóniam tu es, qui extraxísti me de ventre: \* spes mea ab ubéribus matris meæ. In te projéctus sum ex útero: \
+De ventre matris meæ Deus meus es tu, \* ne discésseris a me: \
+Quóniam tribulátio próxima est: \* quóniam non est qui ádjuvet. \
+Circumdedérunt me vítuli multi: \* tauri pingues obsedérunt me. \
+Aperuérunt super me os suum, \* sicut leo rápiens et rúgiens. \
+<!-- pdf 360 (rit-02.pdf p. 60) = p. 352 -->[]{#pg-352}Sicut aqua effúsus sum: \* et dispérsa sunt ómnia ossa mea. \
+Factum est cor meum tamquam cera liquéscens \* in médio ventris mei. \
+Aruit tamquam testa virtus mea, et lingua mea adhǽsit fáucibus meis: \* et in púlverem mortis deduxísti me. \
+Quóniam circumdedérunt me canes multi: \* concílium malignántium obsédit me. \
+Fodérunt manus meas et pedes meos: \* dinumeravérunt ómnia ossa mea. \
+Ipsi vero consideravérunt et inspexérunt me: \* divisérunt sibi vestiménta mea, et super vestem meam misérunt sortem. \
+Tu autem, Dómine, ne elongáveris auxílium tuum a me: \* ad defensiónem meam cónspice. \
+Erue a frámea, Deus, ánimam meam: \* et de manu canis únicam meam: \
+Salva me ex ore leónis: \* et a córnibus unicórnium humilitátem meam. \
+Narrábo nomen tuum frátribus meis: \* in médio ecclésiæ laudábo te. \
+Qui timétis Dóminum, laudáte eum: \* univérsum semen Jacob, glorificáte eum. \
+Tímeat eum omne semen Israel: \* quóniam non sprevit, neque despéxit deprecatiónem páuperis: \
+Nec avértit fáciem suam a me: \* et cum clamárem ad eum, exaudívit me. \
+Apud te laus mea in ecclésia magna: \* vota mea reddam in conspéctu timéntium eum. \
+Edent páuperes, et saturabúntur: et laudábunt Dóminum qui requírunt eum: \* vivent corda eórum in sǽculum sǽculi. \
+Reminiscéntur et converténtur ad Dóminum \* univérsi fines terræ: \
+Et adorábunt in conspéctu ejus \* univérsæ famíliæ géntium. \
+Quóniam Dómini est regnum: \* et ipse dominábitur géntium. \
+Manducavérunt et adoravérunt omnes pingues terræ: \* in conspéctu ejus cadent omnes qui descéndunt in terram. \
+Et ánima mea illi vivet: \* et semen meum sérviet ipsi. \
+Annuntiábitur Dómino generátio ventúra: \* et annuntiábunt cæli justítiam ejus pópulo qui nascétur, quem fecit Dóminus. \
+Glória Patri.
+
+::: heading
+[Psalmus 3]{.psalm #ps-3-p352}
+:::
+
+[D]{.lettrine}ómine, quid multiplicáti sunt qui tríbulant me? \* multi insúrgunt advérsum me. \
+<!-- pdf 361 (rit-02.pdf p. 61) = p. 353 -->[]{#pg-353}Multi dicunt ánimæ meæ: \* Non est salus ipsi in Deo ejus. \
+Tu autem, Dómine, suscéptor meus es, \* glória mea, et exáltans caput meum. \
+Voce mea ad Dóminum clamávi: \* et exaudívit me de monte sancto suo. \
+Ego dormívi, et soporátus sum: \* et exsurréxi, quia Dóminus suscépit me. \
+Non timébo mília pópuli circumdántis me: \* exsúrge, Dómine, salvum me fac, Deus meus. \
+Quóniam tu percussísti omnes adversántes mihi sine causa: \* dentes peccatórum contrivísti. \
+Dómini est salus: \* et super pópulum tuum benedíctio tua. \
+Glória Patri.
+
+::: heading
+[Psalmus 10]{.psalm #ps-10-p353}
+:::
+
+[I]{.lettrine}n Dómino confído: quómodo dícitis ánimæ meæ: \* Tránsmigra in montem sicut passer? \
+Quóniam ecce peccatóres intendérunt arcum, paravérunt sagíttas suas in pháretra, \* ut sagíttent in obscúro rectos corde. \
+Quóniam quæ perfecísti, destruxérunt: \* justus autem quid fecit? \
+Dóminus in templo sancto suo, \* Dóminus in cælo sedes ejus: \
+Oculi ejus in páuperem respíciunt: \* pálpebræ ejus intérrogant fílios hóminum. \
+Dóminus intérrogat justum et ímpium: \* qui autem díligit iniquitátem, odit ánimam suam. \
+Pluet super peccatóres láqueos: \* ignis, et sulphur, et spíritus procellárum pars cálicis eórum. \
+Quóniam justus Dóminus, et justítias diléxit: \* æquitátem vidit vultus ejus. \
+Glória Patri.
+
+::: heading
+[Psalmus 12]{.psalm #ps-12-p353}
+:::
+
+[U]{.lettrine}squequo, Dómine, obliviscéris me in finem? \* Usquequo avértis fáciem tuam a me? \
+Quámdiu ponam consília in ánima mea, \* dolórem in corde meo per diem? \
+Usquequo exaltábitur inimícus meus super me? \* réspice, et exáudi me, Dómine, Deus meus. \
+Illúmina óculos meos ne umquam obdórmiam in morte: \* nequándo dicat inimícus meus: Præválui advérsus eum. \
+Qui tríbulant me, exsultábunt si motus fúero: \* ego autem in misericórdia tua sperávi. \
+Exsultábit cor meum in salutári tuo: cantábo Dómino qui bona tríbuit mihi: \* et psallam nómini Dómini altíssimi. — Glória Patri.
+
+<!-- pdf 362 (rit-02.pdf p. 62) = p. 354 -->[]{#pg-354}
+
+::: heading
+[Oratio post liberationem]{.oration}
+:::
+
+[O]{.lettrine}rámus te, Deus omnípotens, ut spíritus iniquitátis ámplius non hábeat potestátem in hoc fámulo tuo N. (hac fámula tua N.), sed ut fúgiat, et non revertátur: ingrediátur in eum (eam), Dómine, te jubénte, bónitas et pax Dómini nostri Jesu Christi, per quem redémpti sumus, et ab omni malo non timeámus, quia Dóminus nobíscum est: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
+
+::: heading
+[CAPUT 3]{.caput #t11-c3}
+
+[EXORCISMUS IN SATANAM ET ANGELOS APOSTATICOS]{.title}
+:::
+
+[Sequens exorcismus recitari potest ab Episcopis, nec non a Sacerdotibus, qui ab Ordinariis suis ad id auctoritatem habeant.]{.rubric}
+
+In nómine Patris, et Fílii, et Spíritus Sancti. Amen.
+
+::: heading
+[Ad S. Michaelem Archangelum]{.section}
+
+[Precatio]{.oration}
+:::
+
+[P]{.lettrine}rinceps gloriosíssime cæléstis milítiæ, sancte Míchael Archángele, defénde nos in prœ́lio advérsus príncipes et potestátes, advérsus mundi rectóres tenebrárum harum, contra spirituália nequítiæ, in cæléstibus. Veni in auxílium hóminum; quos Deus ad imáginem similitúdinis suæ fecit, et a tyránnide diáboli emit prétio magno. — Te custódem et patrónum sancta venerátur Ecclésia; tibi trádidit Dóminus ánimas redemptórum in supérna felicitáte locándas. Deprecáre Deum pacis, ut cónterat sátanam sub pédibus nostris, ne ultra váleat captívos tenére hómines, et Ecclésiæ nocére. Offer nostras preces in conspéctu Altíssimi, ut cito antícipent nos misericórdiæ Dómini, et apprehéndas dracónem, serpéntem antíquum, qui est diábolus et sátanas, et ligátum mittas in abýssum, ut non sedúcat ámplius gentes.
+
+<!-- pdf 363 (rit-02.pdf p. 63) = p. 355 -->[]{#pg-355}
+
+::: heading
+[Exorcismus]{.exorcism}
+:::
+
+[I]{.lettrine}n nómine Jesu Christi Dei et Dómini nostri, intercedénte immaculáta Vírgine Dei Genetríce María, beáto Michaéle Archángelo, beátis Apóstolis Petro et Paulo et ómnibus Sanctis, et sacra ministérii nostri auctoritáte confísi, ad infestatiónes diabólicæ fraudis repelléndas secúri aggrédimur.
+
+::: heading
+[Psalmus 67]{.psalm #ps-67-p355}
+:::
+
+[E]{.lettrine}xsúrgat Deus, et dissipéntur inimíci ejus, et fúgiant qui odérunt eum, a fácie ejus. \
+Sicut déficit fumus, defíciant: sicut fluit cera a fácie ignis, sic péreant peccatóres a fácie Dei.
+
+℣. Ecce Crucem Dómini, fúgite, partes advérsæ. \
+℟. Vicit Leo de tribu Juda, radix David. \
+℣. Fiat misericórdia tua, Dómine, super nos. \
+℟. Quemádmodum sperávimus in te.
+
+[E]{.lettrine}xorcizámus te, omnis immúnde spíritus, omnis satánica potéstas, omnis incúrsio infernális adversárii, omnis légio, omnis congregátio et secta diabólica, in nómine et virtúte Dómini nostri Jesu ✠ Christi, eradicáre et effugáre a Dei Ecclésia, ab animábus ad imáginem Dei cónditis ac pretióso divíni Agni sánguine redémptis ✠. Non ultra áudeas, serpens callidíssime, decípere humánum genus, Dei Ecclésiam pérsequi, ac Dei eléctos excútere et cribráre sicut tríticum ✠. Imperat tibi Deus altíssimus ✠, cui in magna tua supérbia te símilem habéri adhuc præsúmis; qui omnes hómines vult salvos fíeri, et ad agnitiónem veritátis veníre. Imperat tibi Deus Pater ✠; ímperat tibi Deus Fílius ✠; ímperat tibi Deus Spíritus Sanctus ✠. Imperat tibi Christus, ætérnum Dei Verbum caro factum ✠, qui pro salúte géneris nostri tua invídia pérditi, humiliávit semetípsum factus obœ́diens usque ad mortem; qui Ecclésiam suam ædificávit supra firmam petram et portas ínferi advérsus eam numquam esse prævalitúras edíxit, cum ea ipse permansúrus ómnibus diébus usque ad consummatiónem sǽculi. Imperat tibi sacraméntum Crucis ✠, omniúmque christiánæ fídei <!-- pdf 364 (rit-02.pdf p. 64) = p. 356 -->[]{#pg-356}Mysteriórum virtus ✠. Imperat tibi excélsa Dei Génetrix Virgo María ✠, quæ superbíssimum caput tuum a primo instánti immaculátæ Conceptiónis in sua humilitáte contrívit. Imperat tibi fides sanctórum Apostolórum Petri et Pauli ceterorúmque Apostolórum ✠. Imperat tibi Mártyrum sanguis, ac pia Sanctórum et Sanctárum ómnium intercéssio ✠.
+
+Ergo, draco maledícte et omnis légio diabólica, adjurámus te per Deum ✠ vivum, per Deum ✠ verum, per Deum ✠ sanctum, per Deum, qui sic diléxit mundum, ut Fílium suum unigénitum daret, ut omnis, qui credit in eum, non péreat, sed hábeat vitam ætérnam: cessa decípere humánas creatúras, eísque ætérnæ perditiónis venénum propináre: désine Ecclésiæ nocére et ejus libertáti láqueos injícere. Vade, sátana, invéntor et magíster omnis falláciæ, hostis humánæ salútis. Da locum Christo, in quo nihil invenísti de opéribus tuis: da locum Ecclésiæ uni, sanctæ, cathólicæ, et Apostólicæ, quam Christus ipse acquisívit sánguine suo. Humiliáre sub poténti manu Dei; contremísce et éffuge, invocáto a nobis sancto et terríbili Nómine Jesu, quem ínferi tremunt, cui Virtútes cælórum et Potestátes et Dominatiónes subjéctæ sunt; quem Chérubim et Séraphim indeféssis vócibus laudant, dicéntes: Sanctus, Sanctus, Sanctus Dóminus Deus Sábaoth.
+
+℣. Dómine, exáudi oratiónem meam. \
+℟. Et clamor meus ad te véniat. \
+℣. Dóminus vobíscum. \
+℟. Et cum spíritu tuo.
+
+Orémus. [Oratio]{.oration}
+
+[D]{.lettrine}eus cæli, Deus terræ, Deus Angelórum, Deus Archangelórum, Deus Patriarchárum, Deus Prophetárum, Deus Apostolórum, Deus Mártyrum, Deus Confessórum, Deus Vírginum, Deus qui potestátem habes donáre vitam post mortem, réquiem post labórem: quia non est Deus præter te, nec esse potest nisi tu, creátor ómnium visibílium et invisibílium, cujus regni non erit finis: humíliter majestáti glóriæ tuæ supplicámus, ut ab omni infernálium spirítuum potestáte, <!-- pdf 365 (rit-02.pdf p. 65) = p. 357 -->[]{#pg-357}láqueo, deceptióne et nequítia nos poténter liberáre, et incólumes custodíre dignéris. Per Christum, Dóminum nostrum. ℟. Amen.
+
+Ab insídiis diáboli, líbera nos, Dómine.
+
+Ut Ecclésiam tuam secúra tibi fácias libertáte servíre, te rogámus, audi nos.
+
+Ut inimícos sanctæ Ecclésiæ humiliáre dignéris, te rogámus, audi nos.
+
+[Et aspergatur locus aqua benedicta.]{.rubric}
+
+* * *

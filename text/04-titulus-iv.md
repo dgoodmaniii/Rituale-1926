@@ -149,7 +149,7 @@ Præceptum paschalis communionis adhuc urget, si quis illud præscripto tempore,
 
 [3]{.num #t4-c3-n3} Obligatio præcepti communionis sumendæ, quæ impuberes gravat, in eos quoque ac præcipue recidit, qui ipsorum curam habere debent, idest in parentes, tutores, confessarium, institutores et Parochum.
 
-[4]{.num #t4-c3-n4} Dabit quoque operam Parochus, quoad ejus fieri potest, ut in ipso die sanctissimo Paschæ fideles communicent; quo <!-- pdf 92 (rit-01.pdf p. 92) = p. 84 -->[]{#pg-84}die ipse per se, nisi legitime impediatur, parœciæ suæ fidelibus hoc Sacramentum ministrabit. In ceteris vero servabit ea, quæ in libro [de statu animarum, ut infra](#t12-c6), præscribuntur.
+[4]{.num #t4-c3-n4} Dabit quoque operam Parochus, quoad ejus fieri potest, ut in ipso die sanctissimo Paschæ fideles communicent; quo <!-- pdf 92 (rit-01.pdf p. 92) = p. 84 -->[]{#pg-84}die ipse per se, nisi legitime impediatur, parœciæ suæ fidelibus hoc Sacramentum ministrabit. In ceteris vero servabit ea, quæ in libro [de statu animarum, ut infra](12-titulus-xii.md#t12-c6), præscribuntur.
 
 [5]{.num #t4-c3-n5} Ægrotis quoque parœcialibus, etiamsi communionem extra præscriptos paschales dies sumpserint, in paschalibus diebus illam deferet, ac ministrabit.
 

@@ -434,7 +434,7 @@ N. Vade (Ite) in pace, et Dóminus sit tecum (vobíscum). ℟. Amen.
 
 [[33]{.num #t2-c2-n33} Commonendi sunt etiam parentes, et alii, si opus fuerit, ne filios hebræis, aliisve infidelibus, vel hæreticis mulieribus ullo modo lactandos, aut nutriendos tradant.]{.rubric}
 
-[[34]{.num #t2-c2-n34} Antequam infans ex ecclesia asportetur, aut susceptores discedant, eorum nomina, et alia de administrato Baptismo ad [præscriptam formam](#t12-c2) in Baptismali libro Parochus accurate describat.]{.rubric}
+[[34]{.num #t2-c2-n34} Antequam infans ex ecclesia asportetur, aut susceptores discedant, eorum nomina, et alia de administrato Baptismo ad [præscriptam formam](12-titulus-xii.md#t12-c2) in Baptismali libro Parochus accurate describat.]{.rubric}
 
 [[35]{.num #t2-c2-n35} Si Baptismus nec a proprio Parocho nec eo præsente administratus fuerit, minister de ipso collato quamprimum proprium ratione domicilii Parochum baptizati certiorem reddat.]{.rubric}
 

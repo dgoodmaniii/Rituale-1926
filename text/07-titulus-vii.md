@@ -136,7 +136,7 @@ Orémus. [Oratio]{.oration}
 
 [[6]{.num #t7-c2-n6} Ceterum, sicubi aliæ laudabiles consuetudines et cæremoniæ in celebrando Matrimonii Sacramento adhibentur, eas convenit retineri.]{.rubric}
 
-[[7]{.num #t7-c2-n7} Celebrato Matrimonio, Parochus vel qui ejus vices gerit, quamprimum describat in libro Matrimoniorum nomina conjugum ac testium, locum et diem celebrati Matrimonii, atque alia juxta [formulam præscriptam](#t12-c4); idque licet alius Sacerdos vel a se vel ab Ordinario delegatus Matrimonio adstiterit.]{.rubric}
+[[7]{.num #t7-c2-n7} Celebrato Matrimonio, Parochus vel qui ejus vices gerit, quamprimum describat in libro Matrimoniorum nomina conjugum ac testium, locum et diem celebrati Matrimonii, atque alia juxta [formulam præscriptam](12-titulus-xii.md#t12-c4); idque licet alius Sacerdos vel a se vel ab Ordinario delegatus Matrimonio adstiterit.]{.rubric}
 
 <!-- pdf 235 (rit-01.pdf p. 235) = p. 227 -->[]{#pg-227}[Præterea Parochus in libro quoque Baptizatorum adnotet conjugem tali die in sua parœcia Matrimonium contraxisse. Quod si conjux alibi baptizatus fuerit, Matrimonii Parochus notitiam initi contractus ad Parochum Baptismi sive per se sive per Curiam episcopalem transmittat, ut Matrimonium in Baptizatorum librum referatur.]{.rubric}
 
