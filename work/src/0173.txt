@@ -1,0 +1,336 @@
+{{173}}et veritáte tua: * quóniam magnificásti super omne, nomen sanctum tuum.
+In quacúmque die invocávero te, exáudi me: * multiplicábis in ánima mea virtútem.
+Confiteántur tibi, Dómine, omnes reges terræ: * quia audiérunt ómnia verba oris tui:
+Et cantent in viis Dómini: * quóniam magna est glória Dómini.
+Quóniam excélsus Dóminus, et humília réspicit: * et alta a longe cognóscit.
+Si ambulávero in médio tribulatiónis, vivificábis me: † et super iram inimicórum meórum extendísti manum tuam, * et salvum me fecit déxtera tua.
+Dóminus retríbuet pro me: † Dómine, misericórdia tua in sǽculum: * ópera mánuum tuárum ne despícias.
+Réquiem ætérnam.
+
+!m 1-2
+[Antiphona]{.antiphon} Opera mánuum tuárum, Dómine, ne despícias.
+
+!m 3-4
+V/ Audívi vocem de cælo dicéntem mihi.
+R/ Beáti mórtui, qui in Dómino moriúntur.
+
+!m 5
+{{174}}!m 1-3
+[Ad Magnificat, Antiphona]{.antiphon} %(VII c) Omne * quod dat mihi Pater, ad me véniet: et eum qui venit ad me, non ejíciam foras. <Cant.> Magníficat * ánima mea Dóminum. Et exsultávit spíritus meus.
+
+@canticle Canticum Beatæ Mariæ Virginis {#magnificat-p166}
+@citation Luc. 1, 46-55
+
+^Magníficat * ánima mea Dóminum:
+Et exsultávit spíritus meus * in Deo, salutári meo.
+Quia respéxit humilitátem ancíllæ suæ: * ecce enim, ex hoc beátam me dicent omnes generatiónes.
+Quia fecit mihi magna qui potens est: * et sanctum nomen ejus.
+Et misericórdia ejus a progénie in progénies * timéntibus eum.
+Fecit poténtiam in bráchio suo: * dispérsit supérbos mente cordis sui.
+Depósuit poténtes de sede, * et exaltávit húmiles.
+Esuriéntes implévit bonis: * et dívites dimísit inánes.
+Suscépit Israel, púerum suum, * recordátus misericórdiæ suæ.
+Sicut locútus est ad patres nostros, * Abraham, et sémini ejus in sǽcula.
+Réquiem ætérnam.
+
+!m 4-5
+[Antiphona]{.antiphon} Omne quod dat mihi Pater, ad me véniet: et eum qui venit ad me, non ejíciam foras.
+
+{{175}}<{#defunctorum-preces-ad-vesperas}Preces infrascriptæ dicuntur flexis genibus, similiter et ad Laudes.>
+
+Pater noster <secreto usque ad>
+V/ Et ne nos indúcas in tentatiónem.
+R/ Sed líbera nos a malo.
+
+<Sequens Psalmus> Lauda, ánima mea <non dicitur in die obitus seu depositionis defuncti, neque aliis diebus quibus Officium recitatur ritu duplici.>
+
+@psalm Psalmus 145
+
+!m 1-3
+Lauda, ánima mea, Dóminum: † laudábo Dóminum in vita mea: * psallam Deo meo quámdiu fúero.
+
+Nolíte confídere in princípibus: * in fíliis hóminum, in quibus non est salus.
+Exíbit spíritus ejus, et revertétur in terram suam: * in illa die períbunt omnes cogitatiónes eórum.
+Beátus, cujus Deus Jacob adjútor ejus, † spes ejus in Dómino Deo ipsíus: * qui fecit cælum et terram, mare, et ómnia, quæ in eis sunt.
+Qui custódit veritátem in sǽculum, † facit judícium injúriam patiéntibus: * dat escam esuriéntibus.
+Dóminus solvit compedítos: * Dóminus illúminat cæcos.
+Dóminus érigit elísos, * Dóminus díligit justos.
+Dóminus custódit ádvenas, † pupíllum et víduam suscípiet: * et vias peccatórum dispérdet.
+Regnábit Dóminus in sǽcula, Deus tuus, Sion, * in generatiónem et generatiónem.
+Réquiem ætérnam.
+
+{{176}}<Deinde:>
+
+V/ A porta ínferi.
+R/ Erue, Dómine, ánimam ejus (ánimas eórum).
+V/ Requiéscat (-ant) in pace. R/ Amen.
+V/ Dómine, exáudi oratiónem meam.
+R/ Et clamor meus ad te véniat.
+V/ Dóminus vobíscum.
+R/ Et cum spíritu tuo.
+
+Orémus.
+
+<{#orationes-pro-defunctis}Dicitur Oratio conveniens ex iis, quæ sequuntur; deinde ℣.> {Réquiem ætérnam|requiem-post-orationes|171} <cum reliquis, ut infra.>
+
+@occasion In die depositionis defuncti | ~O
+
+^Absólve, quǽsumus, Dómine, ánimam fámuli tui N. (fámulæ tuæ N.), ut defúnctus (-a) sǽculo tibi vivat: † et quæ per fragilitátem carnis humána conversatióne commísit, * tu vénia misericordíssimæ pietátis abstérge. Per Dóminum nostrum Jesum Christum, Fílium tuum: † Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, * per ómnia sǽcula sæculórum. R/ Amen.
+
+@oration Vel alia Oratio:
+
+^Deus, cui próprium est miseréri semper et párcere, te súpplices exorámus pro ánima fámuli tui N. (fámulæ tuæ N.), quam hódie de hoc sǽculo migráre jussísti: † ut non tradas eam in manus inimíci, neque obliviscáris in finem, sed júbeas eam a sanctis Angelis súscipi, et ad pátriam paradísi perdúci; * ut, quia in te sperávit et crédidit, non pœnas inférni sustíneat, sed gáudia ætérna possídeat. Per Dóminum nostrum.
+
+@occasion In die tertio, septimo et trigesimo depositionis defuncti | ~O
+
+^Quǽsumus, Dómine, ut ánimæ fámuli tui N. (fámulæ tuæ N.), cujus depositiónis diem tértium (vel séptimum, vel trigésimum) commemorámus, † Sanctórum atque electórum tuórum largíri dignéris consórtium; * et rorem misericórdiæ tuæ perénnem infúndas. Per Dóminum nostrum.
+
+{{177}}@occasion In Anniversario | ~O
+
+^Deus, indulgentiárum Dómine: † da ánimæ fámuli tui N. (fámulæ tuæ N., vel animábus famulórum famularúmque tuárum), cujus (quorum) anniversárium depositiónis diem commemorámus, * refrigérii sedem, quiétis beatitúdinem, et lúminis claritátem. Per Dóminum nostrum.
+
+@occasion Pro defuncto Summo Pontifice | ~O
+
+^Deus, qui inter summos sacerdótes fámulum tuum N. ineffábili tua dispositióne connumerári voluísti: † præsta, quǽsumus; ut, qui unigéniti Fílii tui vices in terris gerébat, * sanctórum tuórum pontíficum consórtio perpétuo aggregétur. Per eúndem Dóminum nostrum.
+
+@occasion Pro defuncto Episcopo | ~O
+
+^Deus, qui inter apostólicos sacerdótes fámulum tuum N. (fámulos tuos N. et N.) pontificáli fecísti dignitáte vigére: † præsta, quǽsumus; * ut eórum quoque perpétuo aggregé(n)tur consórtio. Per Dóminum nostrum.
+
+<Pro Episcopo Cardinali defuncto dicatur:> fámulum tuum N. Epíscopum Cardinálem pontificáli fecísti dignitáte.
+
+<Pro Presbytero Cardinali, qui episcopali dignitate auctus fuerit:> fámulum tuum N. Presbýterum Cardinálem pontificáli fecísti dignitáte.
+
+<Pro Presbytero Cardinali, qui episcopali dignitate auctus non fuerit:> fámulum tuum N. Presbýterum Cardinálem sacerdotáli fecísti dignitáte.
+
+<Pro Diacono Cardinali, qui fuerit Sacerdos:> fámulum tuum N. Diáconum Cardinálem sacerdotáli fecísti dignitáte.
+
+<Pro Diacono autem Cardinali, qui in ordine Presbyteratus non fuerit constitutus, dicatur Oratio> {Inclína, Dómine|oratio-inclina-pro-uno-defuncto}, <quæ habetur paulo infra, hoc modo:> ut ánimam fámuli tui N. Diáconi Cardinális, quam de hoc sǽculo, etc.
+
+@occasion Pro defuncto Sacerdote | ~O
+
+^Deus, qui inter apostólicos sacerdótes fámulum tuum N. (fámulos tuos N. et N.) sacerdotáli fecísti dignitáte vigére: † præsta, quǽsumus; * ut eórum {{178}}quoque perpétuo aggregé(n)tur consórtio. Per Dóminum nostrum.
+
+@oration Item alia Oratio
+
+^Præsta, quǽsumus, Dómine: † ut ánima fámuli tui N. Sacerdótis, quem, in hoc sǽculo commorántem, sacris munéribus decorásti, * in cælésti sede gloriósa semper exsúltet. Per Dóminum nostrum.
+
+@occasion Pro uno Defuncto {#oratio-inclina-pro-uno-defuncto} | ~O
+
+^Inclína, Dómine, aurem tuam ad preces nostras, quibus misericórdiam tuam súpplices deprecámur: † ut ánimam fámuli tui N., quam de hoc sǽculo migráre jussísti, in pacis ac lucis regióne constítuas, * et Sanctórum tuórum júbeas esse consórtem. Per Dóminum nostrum.
+
+@occasion Pro una Defuncta | ~O
+
+^Quǽsumus, Dómine, pro tua pietáte miserére ánimæ fámulæ tuæ N.: † et a contágiis mortalitátis exútam, * in ætérnæ salvatiónis partem restítue. Per Dóminum nostrum.
+
+@occasion Pro defunctis fratribus, propinquis et benefactoribus | ~O
+
+^Deus, véniæ largítor et humánæ salútis amátor: † quǽsumus cleméntiam tuam; ut nostræ congregatiónis fratres, propínquos et benefactóres, qui ex hoc sǽculo transiérunt, * beáta María semper Vírgine intercedénte cum ómnibus Sanctis tuis, ad perpétuæ beatitúdinis consórtium perveníre concédas. Per Dóminum nostrum.
+
+@occasion Pro patre et matre | ~O
+
+^Deus, qui nos patrem et matrem honoráre præcepísti: † miserére cleménter animábus patris et matris meæ, eorúmque peccáta dimítte; * meque eos in ætérnæ claritátis gáudio fac vidére. Per Dóminum nostrum.
+
+<Si Officium fit pro pluribus patribus et matribus, dicatur> animábus paréntum nostrórum, <et ubi dicitur> meque, <dicatur> nosque.
+
+<Si pro patre tantum, dicatur> ánimæ patris mei, <vel> nostri.
+
+{{179}}<Si pro matre tantum, dicatur> ánimæ matris meæ, <vel> nostræ.
+
+@occasion In Officio pro Defunctis in genere | ~O
+
+^Deus, qui inter apostólicos sacerdótes fámulos tuos pontificáli seu sacerdotáli fecísti dignitáte vigére: † præsta, quǽsumus; * ut eórum quoque perpétuo aggregéntur consórtio.
+
+^Deus, véniæ largítor et humánæ salútis amátor: † quǽsumus cleméntiam tuam; ut nostræ congregatiónis fratres, propínquos et benefactóres, qui ex hoc sǽculo transiérunt, * beáta María semper Vírgine intercedénte cum ómnibus Sanctis tuis, ad perpétuæ beatitúdinis consórtium perveníre concédas.
+
+^Fidélium, Deus, ómnium cónditor et redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum: † ut indulgéntiam, quam semper optavérunt, * piis supplicatiónibus consequántur: Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus, * per ómnia sǽcula sæculórum. R/ Amen.
+
+<{#requiem-post-orationes}Post Orationem dicitur (semper plurali numero):>
+
+V/ Réquiem ætérnam dona eis, Dómine.
+R/ Et lux perpétua lúceat eis.
+
+<Deinde Cantores:>
+
+!m 1
+V/ Requiéscant in pace.
+R/ Amen.
+
+@hour AD MATUTINUM {#defunctorum-ad-matutinum}
+
+<Quoties Matutinum vel delationem cadaveris ad ecclesiam ac Responsorium> {Subveníte|t6-c3-n3}, <vel Matutinum et Laudes diei currentis immediate non sequatur, dicitur secreto> Pater noster, Ave, María <et> Credo; <secus absolute incipitur ab Invitatorio, vel ab Antiphona Nocturni.>
+
+<Sequens Invitatorium dicitur semper in Officio Defunctorum, quando persolvitur cum tribus Nocturnis, etiam sub ritu semiduplici, aut cum unico quidem Nocturno, sed sub ritu duplici. In reliquis vero casibus omittitur.>
+
+<Nocturni enim inferius positi, præterquam in die Commemorationis Omnium Fidelium Defunctorum, omnes dici {{180}}possunt vel etiam unus tantum, ita tamen, ut extra diem depositionis, in qua semper dicitur primus Nocturnus, Dominica, Feria II et V dicatur primus, Feria III et VI secundus, et Feria IV et Sabbato tertius Nocturnus.>
+
+@part-of-office Invitatorium
+
+!m 1
+%(VI) Regem, cui ómnia vivunt, * Veníte, adorémus.
+
+<Chorus repetit:> Regem, cui ómnia vivunt, * Veníte, adorémus.
+
+@psalm Psalmus 94
+
+!m 2-5
+Veníte, exsultémus Dómino, jubilémus Deo, salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei. Regem.
+
+!m 6-7
+{{181}}!m 1-3
+Quóniam Deus magnus Dóminus, et Rex magnus super omnes deos: quóniam non repéllet Dóminus plebem suam, quia in manu ejus sunt omnes fines terræ, et altitúdines móntium ipse cónspicit. * Veníte.
+
+!m 4-9
+Quóniam ipsíus est mare, et ipse fecit illud, et áridam fundavérunt manus ejus: veníte, adorémus, et procidámus ante Deum: plorémus coram Dómino, qui fecit nos: quia ipse est Dóminus, Deus noster; nos autem pópulus ejus, et oves páscuæ ejus. Regem.
+
+{{182}}!m 1-5
+Hódie, si vocem ejus audiéritis, nolíte obduráre corda vestra, sicut in exacerbatióne secúndum diem tentatiónis in desérto: ubi tentavérunt me patres vestri, probavérunt et vidérunt ópera mea. * Veníte.
+
+!m 6-9
+{{183}}!m 1
+Quadragínta annis próximus fui generatióni huic, et dixi: Semper hi errant corde; ipsi vero non cognovérunt vias meas, quibus jurávi in ira mea: Si introíbunt in réquiem meam. Regem.
+
+!m 2-3
+Réquiem ætérnam dona eis, Dómine: et lux perpétua lúceat eis. * Veníte. Regem.
+
+@nocturn IN I NOCTURNO {#defunctorum-nocturnus-1}
+@occasion Pro Dominica, Feria II et V
+
+!m 4-6
+[1 Antiphona]{.antiphon} %(VII c) Dírige, * Dómine Deus meus, in conspéctu tuo viam meam. <Ps.> Verba mea áuribus pércipe, Dómine. Euouae.
+
+@psalm Psalmus 5
+
+^Verba mea áuribus pércipe, Dómine, * intéllege clamórem meum.
+Inténde voci oratiónis meæ, * Rex meus et Deus meus.
+Quóniam ad te orábo: * Dómine, mane exáudies vocem meam.
+Mane astábo tibi et vidébo: * quóniam non Deus volens iniquitátem tu es.
+Neque habitábit juxta te malígnus: * neque permanébunt injústi ante óculos tuos.
+{{184}}Odísti omnes, qui operántur iniquitátem: * perdes omnes, qui loquúntur mendácium.
+Virum sánguinum et dolósum abominábitur Dóminus: * ego autem in multitúdine misericórdiæ tuæ.
+Introíbo in domum tuam: * adorábo ad templum sanctum tuum in timóre tuo.
+Dómine, deduc me in justítia tua: * propter inimícos meos dírige in conspéctu tuo viam meam.
+Quóniam non est in ore eórum véritas: * cor eórum vanum est.
+Sepúlcrum patens est guttur eórum, † linguis suis dolóse agébant, * júdica illos, Deus.
+Décidant a cogitatiónibus suis, † secúndum multitúdinem impietátum eórum expélle eos, * quóniam irritavérunt te, Dómine.
+Et læténtur omnes, qui sperant in te, * in ætérnum exsultábunt: et habitábis in eis.
+Et gloriabúntur in te omnes, qui díligunt nomen tuum, * quóniam tu benedíces justo.
+Dómine, ut scuto bonæ voluntátis tuæ * coronásti nos.
+Réquiem ætérnam.
+
+!m 1-2
+[Antiphona]{.antiphon} Dírige, Dómine Deus meus, in conspéctu tuo viam meam.
+
+!m 3-4
+{{185}}!m 1-2
+[2 Antiphona]{.antiphon} %(VIII G) Convértere, Dómine, * et éripe ánimam meam, quóniam non est in morte qui memor sit tui. <Ps.> Dómine, ne in furóre tuo árguas me. Euouae.
+
+@psalm Psalmus 6
+
+^Dómine, ne in furóre tuo árguas me, * neque in ira tua corrípias me.
+Miserére mei, Dómine, quóniam infírmus sum: * sana me, Dómine, quóniam conturbáta sunt ossa mea.
+Et ánima mea turbáta est valde: * sed tu, Dómine, úsquequo?
+Convértere, Dómine, et éripe ánimam meam: * salvum me fac propter misericórdiam tuam.
+Quóniam non est in morte qui memor sit tui: * in inférno autem quis confitébitur tibi?
+Laborávi in gémitu meo, † lavábo per síngulas noctes lectum meum: * lácrimis meis stratum meum rigábo.
+Turbátus est a furóre óculus meus: * inveterávi inter omnes inimícos meos.
+Discédite a me, omnes, qui operámini iniquitátem: * quóniam exaudívit Dóminus vocem fletus mei.
+Exaudívit Dóminus deprecatiónem meam, * Dóminus oratiónem meam suscépit.
+Erubéscant, et conturbéntur veheménter omnes inimíci mei: * convertántur et erubéscant valde velóciter.
+Réquiem ætérnam.
+
+!m 3-4
+[Antiphona]{.antiphon} Convértere, Dómine, et éripe ánimam meam, quóniam non est in morte qui memor sit tui.
+
+{{186}}!m 1-4
+[3 Antiphona]{.antiphon} %(VIII G) Nequándo * rápiat ut leo ánimam meam, dum non est qui rédimat, neque qui salvum fáciat. <Ps.> Dómine, Deus meus, in te sperávi. Euouae.
+
+@psalm Psalmus 7
+
+^Dómine, Deus meus, in te sperávi: * salvum me fac ex ómnibus persequéntibus me, et líbera me.
+Nequándo rápiat ut leo ánimam meam, * dum non est qui rédimat, neque qui salvum fáciat.
+Dómine, Deus meus, si feci istud, * si est iníquitas in mánibus meis:
+Si réddidi retribuéntibus mihi mala, * décidam mérito ab inimícis meis inánis.
+Persequátur inimícus ánimam meam, † et comprehéndat, et concúlcet in terra vitam meam, * et glóriam meam in púlverem dedúcat.
+Exsúrge, Dómine, in ira tua: * et exaltáre in fínibus inimicórum meórum.
+Et exsúrge, Dómine, Deus meus, in præcépto quod mandásti: * et synagóga populórum circúmdabit te.
+Et propter hanc in altum regrédere: * Dóminus júdicat pópulos.
+Júdica me, Dómine, secúndum justítiam meam, * et secúndum innocéntiam meam super me.
+Consumétur nequítia peccatórum, et díriges justum, * scrutans corda et renes, Deus.
+Justum adjutórium meum a Dómino, * qui salvos facit rectos corde.
+{{187}}Deus judex justus, fortis, et pátiens: * numquid iráscitur per síngulos dies?
+Nisi convérsi fuéritis, gládium suum vibrábit: * arcum suum teténdit, et parávit illum.
+Et in eo parávit vasa mortis: * sagíttas suas ardéntibus effécit.
+Ecce, partúriit injustítiam: * concépit dolórem, et péperit iniquitátem.
+Lacum apéruit, et effódit eum: * et íncidit in fóveam quam fecit.
+Convertétur dolor ejus in caput ejus: * et in vérticem ipsíus iníquitas ejus descéndet.
+Confitébor Dómino secúndum justítiam ejus: * et psallam nómini Dómini altíssimi.
+Réquiem ætérnam.
+
+!m 1-4
+[Antiphona]{.antiphon} Nequándo rápiat ut leo ánimam meam, dum non est qui rédimat, neque qui salvum fáciat.
+V/ A porta ínferi.
+R/ Erue, Dómine, ánimas eórum.
+
+Pater noster <totum secreto.>
+
+<Lectiones leguntur sine Absolutione, Benedictionibus et Titulo.>
+
+@lesson Lectio I | @citation Job 7, 16-21
+
+^Parce mihi, Dómine: nihil enim sunt dies mei. Quid est homo, quia magníficas eum? aut quid appónis erga eum cor tuum? Vísitas eum dilúculo, et súbito probas illum. Usquequo non {{188}}parcis mihi, nec dimíttis me, ut glútiam salívam meam? Peccávi, quid fáciam tibi, o custos hóminum? Quare posuísti me contrárium tibi, et factus sum mihimetípsi gravis? Cur non tollis peccátum meum, et quare non aufers iniquitátem meam? Ecce nunc, in púlvere dórmiam: et si mane me quæsíeris, non subsístam.
+
+<Lectiones terminantur sine> Tu autem, <vel alia conclusione.>
+
+!m 1-7
+{{189}}!m 1
+[Resp.]{.responsory} %(VIII) Credo * quod Redémptor meus vivit, et in novíssimo die de terra surrectúrus sum: * Et in carne mea vidébo Deum Salvatórem meum.
+V/ Quem visúrus sum ego ipse, et non álius, et óculi mei conspectúri sunt. * Et in carne.
+
+@lesson Lectio II | @citation Job 10, 1-7
+
+^Tædet ánimam meam vitæ meæ, dimíttam advérsum me elóquium meum, loquar in amaritúdine ánimæ meæ. Dicam Deo: Noli me condemnáre: índica mihi cur me ita júdices. Numquid bonum tibi vidétur, si calumniéris me et ópprimas me, opus mánuum tuárum, et consílium impiórum ádjuves? Numquid óculi cárnei tibi sunt: aut sicut videt homo, et tu vidébis? Numquid sicut dies hóminis dies tui, et anni tui sicut humána sunt témpora, ut quæras iniquitátem meam, et peccátum meum scrutéris? Et scias quia nihil ímpium fécerim, cum sit nemo qui de manu tua possit erúere.
+
+!m 2-6
+{{190}}!m 1
+[Resp.]{.responsory} %(IV) Qui Lázarum * resuscitásti a monuménto fœ́tidum: * Tu eis, Dómine, dona réquiem et locum indulgéntiæ.
+V/ Qui ventúrus es judicáre vivos et mórtuos, et sǽculum per ignem. * Tu eis.
+
+@lesson Lectio III | @citation Job 10, 8-12
+
+^Manus tuæ fecérunt me, et plasmavérunt me totum in circúitu: et sic repénte præcípitas me? Meménto, quæso, quod sicut lutum féceris me, et in púlverem redúces me. Nonne sicut lac mulsísti me, et sicut cáseum me coagulásti? Pelle et cárnibus vestísti me: óssibus et nervis compegísti me. Vitam et misericórdiam tribuísti mihi, et visitátio tua custodívit spíritum meum.
+
+!m 2-7
+{{191}}!m 1-4
+[Resp.]{.responsory} %(VIII) Dómine, * quando véneris judicáre terram, ubi me abscóndam a vultu iræ tuæ? * Quia peccávi nimis in vita mea.
+V/ Commíssa mea pavésco, et ante te erubésco: dum véneris judicáre, noli me condemnáre. * Quia.
+V/ Réquiem ætérnam dona eis, Dómine: et lux perpétua lúceat eis. * Quia.
+
+<Postea {ad Laudes|defunctorum-ad-laudes|202}, ut infra, quando dicitur unum tantum Nocturnum.>
+
+<Si vero Laudes omnino omittantur, post III Responsorium dicuntur> {Pater noster|defunctorum-preces-ad-laudes|210} <et Preces, ut infra ad Laudes.>
+
+@nocturn IN II NOCTURNO {#defunctorum-nocturnus-2}
+@occasion Pro Feria III et VI
+
+!m 5-7
+[1 Antiphona]{.antiphon} %(VIII G) In loco páscuæ * ibi me collocávit. <Ps.> Dóminus regit me, et nihil mihi déerit. Euouae.
+
+{{192}}@psalm Psalmus 22
+
+^Dóminus regit me, et nihil mihi déerit: * in loco páscuæ ibi me collocávit.
+Super aquam refectiónis educávit me: * ánimam meam convértit.
+Dedúxit me super sémitas justítiæ, * propter nomen suum.
+Nam, et si ambulávero in médio umbræ mortis, non timébo mala: * quóniam tu mecum es.
+Virga tua, et báculus tuus: * ipsa me consoláta sunt.
+Parásti in conspéctu meo mensam, * advérsus eos, qui tríbulant me.
+Impinguásti in óleo caput meum: * et calix meus inébrians quam præclárus est!
+Et misericórdia tua subsequétur me * ómnibus diébus vitæ meæ:
+Et ut inhábitem in domo Dómini, * in longitúdinem diérum.
+Réquiem ætérnam.
+
+!m 1
+[Antiphona]{.antiphon} In loco páscuæ ibi me collocávit.
+
+!m 2-5
+[2 Antiphona]{.antiphon} %(VIII G) Delícta * juventútis meæ et ignorántias meas ne memíneris, Dómine. <Ps.> Ad te, Dómine, levávi ánimam meam. Euouae.

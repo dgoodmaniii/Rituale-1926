@@ -1,0 +1,423 @@
+
+
+{{153}}20 Cadavera fidelium sepelienda sunt in cœmeterio rite benedicto. Parœciæ autem suum quæque cœmeterium habeant, nisi unum pluribus commune ab Ordinario loci sit legitime constitutum.
+
+21 Sepulcra Sacerdotum et Clericorum cujuscumque ordinis, ubi fieri potest, a sepulcris laicorum separata sint, ac decentiore loco sita; præterea, ubi id commodum fuerit, alia pro Sacerdotibus, alia pro inferioris ordinis Ecclesiæ ministris parentur.
+
+22 In ecclesiis cadavera ne sepeliantur, nisi agatur de cadaveribus Episcoporum residentialium, Abbatum vel Prælatorum nullius in propria ecclesia sepeliendis, vel Romani Pontificis, regalium personarum aut S. R. E. Cardinalium.
+
+23 Subtus altare nullum sit reconditum cadaver; cadavera autem quæ prope altare sepulta forte sunt, distent ab eo saltem spatio unius metri; secus Missam in altari celebrare non licet, donec cadaver removeatur.
+
+24 Ceterum nemo christianus in communione fidelium defunctus, extra ecclesiam, aut cœmeterium rite benedictum sepeliri debet; sed si necessitas cogat ex aliquo eventu aliquando ad tempus aliter fieri, curetur, ut, quatenus fieri possit, corpus in locum sacrum quamprimum transferatur; et interim semper Crux capiti illius apponi debet, ad significandum illum in Christo quievisse.
+
+25 Nullum porro cadaver perpetuæ sepulturæ ecclesiasticæ ubivis traditum exhumare licet, nisi de licentia Ordinarii.
+
+@caput CAPUT 2
+@title DE IIS QUIBUS NEGANDA EST ECCLESIASTICA SEPULTURA
+
+^Ignorare non debet Parochus, qui ab ecclesiastica sepultura ipso jure sunt excludendi, ne quemquam ad illam contra sacrorum Canonum decreta umquam admittat.
+
+2 Ad sepulturam ecclesiasticam non sunt admittendi qui sine Baptismo decesserint.
+
+Catechumeni, qui nulla sua culpa sine Baptismo moriantur, baptizatis accensendi sunt.
+
+3 Ecclesiastica sepultura privantur, nisi ante mortem aliqua dederint pænitentiæ signa:
+
+1º Notorii apostatæ a christiana fide, aut sectæ hæreticæ vel schismaticæ aut sectæ massonicæ aliisve ejusdem generis societatibus notorie addicti;
+
+{{154}}2º Excommunicati vel interdicti post sententiam condemnatoriam vel declaratoriam;
+
+3º Qui se ipsi occiderint deliberato consilio;
+
+4º Mortui in duello aut ex vulnere inde relato;
+
+5º Qui mandaverint suum corpus cremationi tradi;
+
+6º Alii peccatores publici et manifesti.
+
+Occurrente prædictis in casibus aliquo dubio, consulatur, si tempus sinat, Ordinarius; permanente dubio, cadaver sepulturæ ecclesiasticæ tradatur, ita tamen ut removeatur scandalum.
+
+4 Excluso ab ecclesiastica sepultura deneganda quoque sunt tum quælibet Missa exsequialis, etiam anniversaria, tum alia publica officia funebria.
+
+@caput CAPUT 3
+@title EXSEQUIARUM ORDO
+
+<^Constituto tempore quo corpus ad ecclesiam deferendum est, convocetur Clerus, et alii qui funeri interesse debent, et in parœcialem vel in aliam ecclesiam, juxta loci consuetudinem, ordine conveniant; ac, datis certis campanæ signis, eo modo et ritu quo in eo loco fieri solet, Parochus, indutus superpelliceo et stola nigra, vel etiam pluviali ejusdem coloris, clerico præferente Crucem et alio aquam benedictam, ad domum defuncti una cum aliis procedit. Distribuuntur cerei et accenduntur intorticia.>
+
+<Mox ordinatur processio, præcedentibus laicorum confraternitatibus, si adsint: tum sequitur Clerus regularis et sæcularis per ordinem; binique procedunt, prælata Cruce, devote Psalmos, ut infra, decantantes, Parocho præcedente feretrum cum luminibus; inde sequuntur alii funus comitantes, et pro defuncto Deum rite deprecantes sub silentio.>
+
+<2 Parochus vero, antequam cadaver efferatur, illud aspergit aqua benedicta; mox dicit sine cantu Antiphonam:> Si iniquitátes.
+
+@psalm Psalmus 129
+
+^De profúndis clamávi ad te, Dómine: * Dómine, exáudi vocem meam:
+Fiant aures tuæ intendéntes, * in vocem deprecatiónis meæ.
+Si iniquitátes observáveris, Dómine: * Dómine, quis sustinébit?
+Quia apud te propitiátio est: * et propter legem tuam sustínui te, Dómine.
+Sustínuit ánima mea in verbo ejus: * sperávit ánima mea in Dómino.
+{{155}}A custódia matutína usque ad noctem: * speret Israel in Dómino.
+Quia apud Dóminum misericórdia: * et copiósa apud eum redémptio.
+Et ipse rédimet Israel, * ex ómnibus iniquitátibus ejus.
+Réquiem ætérnam * dona ei, Dómine.
+Et lux perpétua * lúceat ei.
+
+<Si Exsequiæ fiant pro pluribus defunctis, in hoc versu, et in omnibus versiculis et Orationibus, pro singulari ponatur numerus pluralis, præterquam in Oratione> {Non intres|non-intres|151}, <ut infra.>
+
+<Deinde Parochus repetit Antiphonam totam:> Si iniquitátes observáveris, Dómine: Dómine, quis sustinébit?
+
+<Tum cadaver effertur, Parochusque de domo procedens, statim gravi voce intonat Antiphonam:>
+
+!m 1-2
+%(I f) Exsultábunt Dómino. <Cantores inchoant:> Miserére mei, Deus. Euouae.
+
+<Clero alternatim prosequente:>
+
+@psalm Psalmus 50
+
+^Miserére mei, Deus, * secúndum magnam misericórdiam tuam.
+Et secúndum multitúdinem miseratiónum tuárum, * dele iniquitátem meam.
+Amplius lava me ab iniquitáte mea: * et a peccáto meo munda me.
+Quóniam iniquitátem meam ego cognósco: * et peccátum meum contra me est semper.
+Tibi soli peccávi, et malum coram te feci: * ut justificéris in sermónibus tuis, et vincas cum judicáris.
+Ecce enim, in iniquitátibus concéptus sum: * et in peccátis concépit me mater mea.
+Ecce enim, veritátem dilexísti: * incérta et occúlta sapiéntiæ tuæ manifestásti mihi.
+Aspérges me hyssópo, et mundábor: * lavábis me, et super nivem dealbábor.
+Audítui meo dabis gáudium et lætítiam: * et exsultábunt ossa humiliáta.
+{{156}}Avérte fáciem tuam a peccátis meis: * et omnes iniquitátes meas dele.
+Cor mundum crea in me, Deus: * et spíritum rectum ínnova in viscéribus meis.
+Ne projícias me a fácie tua: * et spíritum sanctum tuum ne áuferas a me.
+Redde mihi lætítiam salutáris tui: * et spíritu principáli confírma me.
+Docébo iníquos vias tuas: * et ímpii ad te converténtur.
+Líbera me de sanguínibus, Deus, Deus salútis meæ: * et exsultábit lingua mea justítiam tuam.
+Dómine, lábia mea apéries: * et os meum annuntiábit laudem tuam.
+Quóniam si voluísses sacrifícium, dedíssem útique: * holocáustis non delectáberis.
+Sacrifícium Deo spíritus contribulátus: * cor contrítum, et humiliátum, Deus, non despícies.
+Benígne fac, Dómine, in bona voluntáte tua Sion: * ut ædificéntur muri Jerúsalem.
+Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta: * tunc impónent super altáre tuum vítulos.
+Réquiem ætérnam * dona ei, Dómine.
+Et lux perpétua * lúceat ei.
+
+<Ac si longitudo itineris postulaverit, dicantur Psalmi Graduales,> {Ad Dóminum cum tribulárer|ps-119-p162|166 [sic, pro 162]}, etc., <vel alii Psalmi ex {Officio Defunctorum|t6-c4}, et in fine cujuslibet Psalmi dicitur:> Réquiem ætérnam dona ei, Dómine, etc.; <qui Psalmi devote, distincte, gravique voce recitari debent usque ad ecclesiam.>
+
+<3 Ad ingressum ecclesiæ repetitur Antiphona:>
+
+!m 1
+%(I) Exsultábunt Dómino ossa humiliáta.
+
+<Deinde, ecclesiam ingressi, cantant Responsorium, Cantore incipiente et Clero alternatim respondente, videlicet:>
+
+!m 2
+{{157}}!m 1-9
+{{158}}!m 1
+%(IV) Subveníte, * Sancti Dei, occúrrite, Angeli Dómini: * Suscipiéntes ánimam ejus: † Offeréntes eam in conspéctu Altíssimi.
+V/ Suscípiat te Christus, qui vocávit te: et in sinum Abrahæ Angeli dedúcant te. * Suscipiéntes ánimam ejus: † Offeréntes eam in conspéctu Altíssimi.
+V/ Réquiem ætérnam dona ei, Dómine: et lux perpétua lúceat ei. † Offeréntes eam in conspéctu Altíssimi.
+
+<4 Deposito feretro in medio ecclesiæ, ita ut defuncti pedes, nisi fuerit Sacerdos, sint versus Altare majus, si vero fuerit Sacerdos, caput sit versus ipsum Altare, et cereis accensis circa corpus, statim, nisi quid impediat, dicatur Officium Defunctorum, cum Invitatorio, tribus Nocturnis, et Laudibus, ut {infra ponitur|t6-c4}, et duplicentur Antiphonæ.>
+
+<Si vero, delato ad ecclesiam cadavere, statim persolvi non debeant Officium et Missa, quæ serius vel die sequenti habeantur, tunc, cantato Responsorio> Subveníte, <dicatur:> Kýrie, eléison. Christe, eléison. Kýrie, eléison. Pater noster, etc., <cum sequentibus Versiculis et Oratione, ut infra, {num. 5|t6-c3-n5}, adhibita conclusione brevi> Per Christum, Dóminum nostrum. R/ Amen. <Deinde:> V/ Réquiem ætérnam dona ei, Dómine. R/ Et lux perpétua lúceat ei. V/ Requiéscat in pace. R/ Amen.
+
+<5 Ad finem Officii Defunctorum, post repetitam Antiphonam Cantici Benedictus> Ego sum resurréctio, etc. <(vel post Nocturnum vel Nocturnos, si Laudes omittantur), dicitur flexis genibus (cantando ut {infra|t6-c3-n10|154}):>
+
+Pater noster <secreto usque ad>
+V/ Et ne nos indúcas in tentatiónem.
+R/ Sed líbera nos a malo.
+V/ A porta ínferi.
+R/ Erue, Dómine, ánimam ejus.
+V/ Requiéscat in pace.
+R/ Amen.
+V/ Dómine, exáudi oratiónem meam.
+R/ Et clamor meus ad te véniat.
+V/ Dóminus vobíscum.
+R/ Et cum spíritu tuo.
+
+Orémus. ~O
+
+^Absólve, quǽsumus, Dómine, ánimam fámuli tui N. (fámulæ tuæ N.) ab omni vínculo delictórum: † ut in resurrectiónis glória * inter Sanctos et eléctos tuos resuscitátus (-a) respíret. Per Dóminum nostrum Jesum Christum, Fílium tuum: † Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, * per ómnia sǽcula sæculórum. R/ Amen.
+
+{{159}}<Si defunctus fuerit Sacerdos, post nomen proprium addatur vox> Sacerdótis.
+
+<Vel dicatur {alia Oratio|orationes-pro-defunctis|168 et seqq.} conveniens, ut infra.>
+
+<Post Orationem, si hæc non dicitur immediate ante Exsequias vel Missam vel Absolutionem, adduntur ℣℣.> {Réquiem ætérnam|requiem-post-orationes|171} <et> {Requiéscant|requiem-post-orationes|171}, <ut infra.>
+
+<Omnes Orationes in Exsequiis et in Officio Defunctorum cantantur in tono feriali, id est recto tono, vel in altero tono feriali ad libitum.>
+
+<Conclusio longa Orationum adhibetur tantummodo in Missa et Officio, extra vero semper brevis.>
+
+<6 Dum in Officio dicuntur Laudes, Sacerdos cum Ministris paratur ad celebrandam Missam sollemnem pro defuncto, si tempus congruens sit, ut in die depositionis in Missali Romano.>
+
+<7 Finita Missa, Celebrans, depositis casula seu planeta et manipulo in plano ad cornu Epistolæ, accipit pluviale nigri coloris, Diacono et Subdiacono paratis remanentibus, depositis tamen manipulis. Tum Subdiaconus accipit Crucem, et, præcedentibus duobus acolythis, uno cum thuribulo et navicula incensi, alio cum vase aquæ benedictæ et aspersorio, accedit ad feretrum et se sistit ad caput defuncti cum Cruce, medius inter duos acolythos seu ceroferarios cum candelabris et candelis accensis. Post eum omnes alii de Clero veniunt ordinatim in gradu suo cum candelis accensis, et stant in circuitu feretri: ultimo loco sequitur Celebrans cum Diacono a sinistris, et, facta prius reverentia Altari, sistit se contra Crucem ad pedes defuncti, retro astantibus ei a sinistris duobus acolythis, uno cum thuribulo et navicula incensi, altero cum vase aquæ benedictæ et aspersorio. Tunc, Diacono tenente librum, junctis manibus absolute dicit sequentem Orationem (nulla numeri aut generis facta mutatione, etiamsi pro pluribus aut pro femina dicatur):>
+
+{#non-intres}^Non intres in judícium cum servo tuo, Dómine, quia nullus apud te justificábitur homo, nisi per te ómnium peccatórum ei tribuátur remíssio. Non ergo eum, quǽsumus, tua judiciális senténtia premat, quem tibi vera supplicátio fídei christiánæ comméndat: sed, grátia tua illi succurrénte, mereátur evádere judícium ultiónis, qui dum víveret, insignítus est signáculo sanctæ Trinitátis: Qui vivis et regnas in sǽcula sæculórum. R/ Amen.
+
+{{160}}<8 Deinde, Cantore incipiente, Clerus circumstans cantat sequens Responsorium:>
+
+{#libera-me}
+
+!m 1-8
+{{161}}!m 1-5
+%(I) Líbera me, Dómine, * de morte ætérna, in die illa treménda: * Quando cæli movéndi sunt et terra: † Dum véneris judicáre sǽculum per ignem.
+V/ Tremens factus sum ego, et tímeo, dum discússio vénerit, atque ventúra ira. * Quando cæli movéndi sunt et terra.
+V/ Dies illa, dies iræ, calamitátis et misériæ, dies magna et amára valde. † Dum véneris judicáre sǽculum per ignem.
+V/ Réquiem ætérnam dona eis, Dómine: et lux perpétua lúceat eis.
+
+<Repet.> Líbera me, Dómine, <usque ad> V/ Tremens.
+
+<9 Dum repetitur prædictum Responsorium, Sacerdos, Diacono ministrante, accipit incensum de navicula et ponit in thuribulum, benedicens illud more solito. Finito Responsorio, Cantor cum primo Choro dicit:>
+
+!m 6
+Kýrie, eléison.
+
+<Et secundus Chorus respondet:>
+
+!m 7
+Christe, eléison.
+
+{{162}}<Deinde omnes simul dicunt:>
+
+!m 1
+Kýrie, eléison.
+
+<10 Mox Sacerdos dicit alta voce:>
+
+!m 2
+Pater noster.
+
+<Et secreto continuatur ab omnibus. Ipse interim accipit de manu Diaconi aspersorium aquæ benedictæ, eodemque Diacono comitante a dexteris et anteriorem fimbriam pluvialis sublevante, circumiens feretrum, aspergit corpus defuncti aqua benedicta, ter a parte sinistra cadaveris et ter a dextera. Cum transit ante Altare et ante Crucem, quæ est ex adverso, profunde se inclinat, Diacono genuflectente; si transit ante Sacramentum, genuflectit. Deinde, reversus ad locum suum, Diacono ministrante, accipit thuribulum, et eodem modo quo asperserat, circuit feretrum, et corpus incensat; postea, reddito thuribulo, stans in loco suo, Diacono librum apertum ante ipsum tenente, junctis manibus dicit:>
+
+!m 3-6
+{{163}}!m 1
+V/ Et ne nos indúcas in tentatiónem.
+R/ Sed líbera nos a malo.
+V/ A porta ínferi.
+R/ Erue, Dómine, ánimam ejus.
+V/ Requiéscat in pace.
+R/ Amen.
+V/ Dómine, exáudi oratiónem meam.
+R/ Et clamor meus ad te véniat.
+
+V/ Dóminus vobíscum. R/ Et cum spíritu tuo.
+
+Orémus. ~O
+
+^Deus, cui próprium est miseréri semper et párcere: te súpplices exorámus pro ánima fámuli tui N. (fámulæ tuæ N.), quam hódie de hoc sǽculo migráre jussísti, † ut non tradas eam in manus inimíci, neque obliviscáris in finem, sed júbeas eam a sanctis Angelis súscipi, et ad pátriam paradísi perdúci; * ut, quia in te sperávit et crédidit, non pœnas inférni sustíneat, sed gáudia ætérna possídeat. Per Christum, Dóminum nostrum. R/ Amen.
+
+<Si defunctus fuerit Sacerdos, in Oratione dicatur:> pro ánima fámuli tui N. Sacerdótis, quam, etc.
+
+<11 Finita Oratione, corpus defertur ad sepulcrum, si tunc deferendum sit; dum autem portatur, vel in eodem loco, si tunc non portetur, Clerici cantant Antiphonam:>
+
+{#in-paradisum}
+
+!m 2-5
+{{164}}!m 1-2
+%(VII) In paradísum * dedúcant te Angeli: in tuo advéntu suscípiant te Mártyres, et perdúcant te in civitátem sanctam Jerúsalem. Chorus Angelórum te suscípiat, et cum Lázaro quondam páupere ætérnam hábeas réquiem.
+
+<12 Cum autem pervenerit ad sepulcrum, si non sit benedictum, Sacerdos illud benedicit, dicens hanc Orationem:>
+
+Orémus. ~O
+
+^Deus, cujus miseratióne ánimæ fidélium requiéscunt, hunc túmulum bene + dícere dignáre, eíque Angelum tuum sanctum députa custódem: et quorum quarúmque córpora hic sepeliúntur, ánimas eórum ab ómnibus absólve vínculis delictórum, ut in te semper cum Sanctis tuis sine fine læténtur. Per Christum, Dóminum nostrum. R/ Amen.
+
+<Si sepulcrum pro uno tantum inserviat, dicatur:> et cujus corpus hic sepelítur, ánimam ejus … lætétur.
+
+<13 Dicta Oratione, Sacerdos aqua benedicta aspergat, deinde incenset corpus defuncti et tumulum.>
+
+<Quod si sepulcrum jam sit benedictum, omittitur tum benedictio sepulcri, tum aspersio et incensatio corporis ac tumuli.>
+
+<14 Deinde, etiamsi corpus tunc ad sepulturam delatum non fuerit, Sacerdos prosequatur Officium, ut infra, quod numquam omittitur; et intonet Antiphonam:>
+
+!m 3-4
+%(II) Ego sum. <Cant.> Benedíctus Dóminus Deus Israel. Euouae. Et eréxit.
+
+{{165}}@canticle Canticum Zachariæ {#benedictus-p157}
+@citation Luc. 1, 68-79
+
+^Benedíctus Dóminus, Deus Israel, * quia visitávit, et fecit redemptiónem plebis suæ:
+Et eréxit cornu salútis nobis: * in domo David, púeri sui.
+Sicut locútus est per os sanctórum, * qui a sǽculo sunt, Prophetárum ejus:
+Salútem ex inimícis nostris, * et de manu ómnium, qui odérunt nos:
+Ad faciéndam misericórdiam cum pátribus nostris: * et memorári testaménti sui sancti.
+Jusjurándum, quod jurávit ad Abraham, patrem nostrum, * datúrum se nobis:
+Ut sine timóre, de manu inimicórum nostrórum liberáti, * serviámus illi.
+In sanctitáte, et justítia coram ipso, * ómnibus diébus nostris.
+Et tu, puer, Prophéta Altíssimi vocáberis: * præíbis enim ante fáciem Dómini paráre vias ejus:
+Ad dandam sciéntiam salútis plebi ejus: * in remissiónem peccatórum eórum:
+Per víscera misericórdiæ Dei nostri: * in quibus visitávit nos, óriens ex alto:
+Illumináre his, qui in ténebris, et in umbra mortis sedent: * ad dirigéndos pedes nostros in viam pacis.
+Réquiem ætérnam * dona ei, Dómine.
+Et lux perpétua * lúceat ei.
+
+<Et repetitur Antiphona:>
+
+!m 1-3
+{{166}}!m 1
+Ego sum resurréctio et vita: qui credit in me, étiam si mórtuus fúerit, vivet: et omnis qui vivit et credit in me, non moriétur in ætérnum.
+
+<Postea Sacerdos dicit:>
+
+!m 2
+Kýrie, eléison. <Chorus prosequitur:> Christe, eléison.
+
+<Sacerdos:>
+
+!m 3
+Kýrie, eléison. Pater noster.
+
+<Interim corpus, quin circumeat, aspergit.>
+
+V/ Et ne nos indúcas in tentatiónem.
+R/ Sed líbera nos a malo.
+V/ A porta ínferi.
+R/ Erue, Dómine, ánimam ejus.
+V/ Requiéscat in pace.
+R/ Amen.
+V/ Dómine, exáudi oratiónem meam.
+R/ Et clamor meus ad te véniat.
+V/ Dóminus vobíscum.
+R/ Et cum spíritu tuo.
+
+Orémus. ~O
+
+^Fac, quǽsumus, Dómine, hanc cum servo tuo defúncto (ancílla tua defúncta) misericórdiam, ut factórum suórum in pœnis non recípiat vicem, qui (quæ) tuam in votis ténuit voluntátem: † ut, sicut hic eum (eam) vera fides junxit fidélium turmis; * ita illic eum (eam) tua miserátio sóciet angélicis choris. Per Christum, Dóminum nostrum. R/ Amen.
+
+<Deinde Celebrans, faciens crucem manu dextera super feretrum, dicit:>
+
+V/ Réquiem ætérnam dona ei, Dómine.
+R/ Et lux perpétua lúceat ei.
+V/ Requiéscat in pace. R/ Amen.
+{{167}}V/ Anima ejus, et ánimæ ómnium fidélium defunctórum, per misericórdiam Dei requiéscant in pace. R/ Amen.
+
+<15 Deinde cum a sepulcro in ecclesiam vel ab ecclesia in sacristiam, præcedente Cruce, revertuntur, Celebrans inchoat sine cantu Antiphonam> Si iniquitátes, <et cum Clero recitat Psalmum> {De profúndis, etc.|ps-129-p146|146}, <ut supra.>
+
+<In fine Psalmi additur in numero plurali:>
+
+Réquiem ætérnam * dona eis, Dómine.
+Et lux perpétua * lúceat eis.
+
+<Et ab omnibus repetitur tota Antiphona:>
+
+Si iniquitátes observáveris, Dómine: Dómine, quis sustinébit?
+
+<Deinde in sacristia Sacerdos, antequam paramentis exuatur, dicit sequentes Preces:>
+
+Kýrie, eléison. Christe, eléison. Kýrie, eléison.
+Pater noster <secreto usque ad>
+V/ Et ne nos indúcas in tentatiónem.
+R/ Sed líbera nos a malo.
+V/ A porta ínferi.
+R/ Erue, Dómine, ánimas eórum.
+V/ Requiéscant in pace. R/ Amen.
+V/ Dómine, exáudi oratiónem meam.
+R/ Et clamor meus ad te véniat.
+V/ Dóminus vobíscum. R/ Et cum spíritu tuo.
+
+Orémus. ~O
+
+^Fidélium, Deus, ómnium cónditor et redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum: ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur: Qui vivis et regnas in sǽcula sæculórum. R/ Amen.
+
+V/ Réquiem ætérnam dona eis, Dómine.
+R/ Et lux perpétua lúceat eis.
+V/ Requiéscant in pace. R/ Amen.
+
+<16 Si vero, ob rationabilem causam, ex. gr. ob temporis angustiam vel aliorum funerum instantem necessitatem, prædictum Officium Defunctorum cum tribus Nocturnis et Laudibus dici non possit; deposito in ecclesia feretro cum corpore, dicatur saltem primum Nocturnum cum Laudibus, vel {{168}}etiam sine Laudibus, incipiendo ab Invitatorio> Regem, cui ómnia vivunt. <Et postea omnia alia dicantur, quæ supra præscripta sunt dicenda post Officium Defunctorum et Missam.>
+
+<17 Quod si ob rationabilem causam ne unum quidem Nocturnum sine Laudibus dici possit, aliæ prædictæ preces et suffragia numquam omittantur.>
+
+<18 Missa vero, si hora sit congruens, ritu pro defunctis, ut in die obitus, præsente corpore, ne omittatur, nisi obstet magna diei sollemnitas, aut aliqua necessitas aliter suadeat: et post Missam fiat ut supra.>
+
+<19 Ritus superius descriptus servandus est pro defunctis adultis, tam Clericis quam laicis, etiam a Diacono Exsequias peragente de Ordinarii loci vel Parochi licentia, gravi de causa concedenda, quæ in casu necessitatis legitime præsumitur.>
+
+@caput CAPUT 4
+@title OFFICIUM DEFUNCTORUM
+
+<^Dicitur in Choro in die depositionis et aliis diebus pro temporis opportunitate et ecclesiarum consuetudine. In die vero depositionis, in die post acceptum mortis nuntium, et tertio, septimo, trigesimo et anniversario, etiam late sumpto, et quoties sollemniter celebratur Officium, duplicantur Antiphonæ; et in fine omnium Psalmorum semper dicitur:> Réquiem ætérnam * dona eis, Dómine. Et lux perpétua * lúceat eis; <etiam si pro uno tantum fiat Officium. (Psalmi incipiuntur ut infra notatur, etiam quando non duplicantur Antiphonæ.)>
+
+@hour AD VESPERAS {#defunctorum-ad-vesperas}
+
+<Quoties Vesperæ vel delationem cadaveris ad ecclesiam ac Responsorium> {Subveníte|t6-c3-n3}, <vel Officium diei currentis immediate non sequantur, dicitur secreto> Pater noster <et> Ave, María; <secus absolute incipitur a sequenti>
+
+!m 1-2
+{{169}}!m 1
+[1 Antiphona]{.antiphon} %(III b) Placébo Dómino * in regióne vivórum. <Ps.> Diléxi, quóniam exáudiet Dóminus. Euouae.
+
+@psalm Psalmus 114
+
+^Diléxi, quóniam exáudiet Dóminus * vocem oratiónis meæ.
+Quia inclinávit aurem suam mihi: * et in diébus meis invocábo.
+Circumdedérunt me dolóres mortis: * et perícula inférni invenérunt me.
+Tribulatiónem et dolórem invéni: * et nomen Dómini invocávi.
+O Dómine, líbera ánimam meam: † miséricors Dóminus, et justus, * et Deus noster miserétur.
+Custódiens párvulos Dóminus: * humiliátus sum, et liberávit me.
+Convértere, ánima mea, in réquiem tuam: * quia Dóminus benefécit tibi.
+Quia erípuit ánimam meam de morte: † óculos meos a lácrimis, * pedes meos a lapsu.
+Placébo Dómino * in regióne vivórum.
+
+<In fine omnium Psalmorum dicitur:>
+
+Réquiem ætérnam * dona eis, Dómine.
+Et lux perpétua * lúceat eis.
+
+!m 2
+[Antiphona]{.antiphon} Placébo Dómino in regióne vivórum.
+
+!m 3-5
+[2 Antiphona]{.antiphon} %(II D) Heu me! * quia incolátus meus prolongátus est. <Ps.> Ad Dóminum cum tribulárer clamávi. Euouae.
+
+{{170}}@psalm Psalmus 119
+
+^Ad Dóminum cum tribulárer clamávi: * et exaudívit me.
+Dómine, líbera ánimam meam a lábiis iníquis, * et a lingua dolósa.
+Quid detur tibi, aut quid apponátur tibi * ad linguam dolósam?
+Sagíttæ poténtis acútæ, * cum carbónibus desolatóriis.
+Heu mihi, quia incolátus meus prolongátus est: † habitávi cum habitántibus Cedar: * multum íncola fuit ánima mea.
+Cum his, qui odérunt pacem, eram pacíficus: * cum loquébar illis, impugnábant me gratis.
+Réquiem ætérnam.
+
+!m 1-2
+[Antiphona]{.antiphon} Heu me! quia incolátus meus prolongátus est.
+
+!m 3-6
+[3 Antiphona]{.antiphon} %(VIII G) Dóminus * custódit te ab omni malo: custódiat ánimam tuam Dóminus. <Ps.> Levávi óculos meos in montes. Euouae. (Vel Euouae.)
+
+{{171}}@psalm Psalmus 120
+
+^Levávi óculos meos in montes, * unde véniet auxílium mihi.
+Auxílium meum a Dómino, * qui fecit cælum et terram.
+Non det in commotiónem pedem tuum: * neque dormítet qui custódit te.
+Ecce, non dormitábit neque dórmiet, * qui custódit Israel.
+Dóminus custódit te, Dóminus protéctio tua, * super manum déxteram tuam.
+Per diem sol non uret te: * neque luna per noctem.
+Dóminus custódit te ab omni malo: * custódiat ánimam tuam Dóminus.
+Dóminus custódiat intróitum tuum, et éxitum tuum: * ex hoc nunc, et usque in sǽculum.
+Réquiem ætérnam.
+
+!m 1-2
+[Antiphona]{.antiphon} Dóminus custódit te ab omni malo: custódiat ánimam tuam Dóminus.
+
+!m 3-5
+[4 Antiphona]{.antiphon} %(VIII G) Si iniquitátes * observáveris, Dómine: Dómine, quis sustinébit? <Ps.> De profúndis clamávi ad te, Dómine. Euouae.
+
+@psalm Psalmus 129
+
+^De profúndis clamávi ad te, Dómine: * Dómine, exáudi vocem meam:
+Fiant aures tuæ intendéntes, * in vocem deprecatiónis meæ.
+Si iniquitátes observáve{{172}}ris, Dómine: * Dómine, quis sustinébit?
+Quia apud te propitiátio est: * et propter legem tuam sustínui te, Dómine.
+Sustínuit ánima mea in verbo ejus: * sperávit ánima mea in Dómino.
+A custódia matutína usque ad noctem: * speret Israel in Dómino.
+Quia apud Dóminum misericórdia: * et copiósa apud eum redémptio.
+Et ipse rédimet Israel, * ex ómnibus iniquitátibus ejus.
+Réquiem ætérnam.
+
+!m 1-2
+[Antiphona]{.antiphon} Si iniquitátes observáveris, Dómine: Dómine, quis sustinébit?
+
+!m 3-5
+[5 Antiphona]{.antiphon} %(II D) Opera * mánuum tuárum, Dómine, ne despícias. <Ps.> Confitébor tibi, Dómine, in toto corde meo. Euouae.
+
+@psalm Psalmus 137
+
+^Confitébor tibi, Dómine, in toto corde meo: * quóniam audísti verba oris mei.
+In conspéctu Angelórum psallam tibi: * adorábo ad templum sanctum tuum, et confitébor nómini tuo.
+Super misericórdia tua, 

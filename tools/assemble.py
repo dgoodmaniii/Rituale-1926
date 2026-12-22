@@ -14,7 +14,8 @@ Notation (see work/CONVENTIONS.md):
   ~E                  heading "Exorcismus (In plurali pro pluribus)";  --- rule across the page
   {text|id|54}        cross-reference; 54 = page printed in the book (comment)
   {#id}               anchor
-  !m 1-3              staves 1-3 of the current page (image)
+  !m 1-3              staves 1-3 of the current page (image); several such lines may follow
+                      one another, and the words sung come after them   %(VIII G)  mode
   !img name alt       illustration images/name.png
   newline in a paragraph = line break
 """
@@ -40,7 +41,7 @@ def page_comment(pdf):
 class A:
     def __init__(s):
         s.out = {}; s.file = None; s.prefix = ''; s.page = 0; s.ids = {}; s.links = []; s.err = []; s.tit=''; s.loc = {}
-        s.label = ''
+        s.label = ''; s.staves = []
     def add(s, t): s.out[s.file].append(t)
     def reg(s, i):
         if i in s.ids: s.err.append(f'duplicate id {i} (pdf {s.page})')
@@ -48,6 +49,7 @@ class A:
     def inline(s, t):
         t = re.sub(r'(?<!!)\{\{(\d+)\}\}', s._page, t)
         t = t.replace('~OP', '<(In plurali pro pluribus)> [Oratio]{.oration}').replace('~O', '[Oratio]{.oration}')
+        t = re.sub(r'%\(([^)]+)\)', r'[\1]{.mode}', t)
         t = re.sub(r'\{([^{}|]+)\|([^{}|]+)(?:\|([^{}|]*))?\}', s._link, t)
         t = re.sub(r'(?<![\]}\w])\{#([\w-]+)\}', lambda m: (s.reg(m[1]), f'[]{{#{m[1]}}}')[1], t)
         t = re.sub(r'\^(\[\]\{[^}]*\})?(\w)', r'[\2]{.lettrine}', t)
@@ -115,15 +117,25 @@ class A:
             if re.match(r'(\{\{\d+\}\}\s*)?@', ls[0]): s.heading(ls); continue
             if ls[0].startswith(':::'):
                 s.add(ls[0]+'\n'+s.inline('\n'.join(ls[1:-1])).replace('\n', ' \\\n')+'\n'+ls[-1]); continue
-            m = re.match(r'(\{\{\d+\}\}\s*)?!(m|img) (\S+)(?: (.*))?$', ls[0])
+            m = re.match(r'(\{\{\d+\}\}\s*)?!img (\S+)(?: (.*))?$', ls[0])
             if m:
                 pg = s.inline(m[1].strip()) if m[1] else ''
-                if m[2] == 'm':
-                    f = f'chant/{s.page:04d}-{m[3]}.png'; alt = 'Cantus'; c = '.chant'
-                else: f = m[3]+'.jpg'; alt = m[4] or ''; c = '.plate'
+                f = m[2]+'.jpg'
                 if not os.path.exists(f'{ROOT}/text/images/{f}'): s.err.append('missing image '+f)
-                s.add(f'{pg}![{alt}](images/{f}){{{c}}}'); 
+                s.add(f'{pg}![{m[3] or ""}](images/{f}){{.plate}}')
                 if ls[1:]: s.para('\n'.join(ls[1:]))
+                continue
+            if re.match(r'(\{\{\d+\}\}\s*)?!m ', ls[0]):
+                # chant: the staves (images), then the words sung
+                o = []
+                while ls and (m := re.match(r'(\{\{\d+\}\}\s*)?!m (\S+)$', ls[0])):
+                    pg = s.inline(m[1].strip()) if m[1] else ''
+                    f = f'chant/{s.page:04d}-{m[2]}.png'
+                    s.staves.append((s.page, m[2]))
+                    if not os.path.exists(f'{ROOT}/text/images/{f}'): s.err.append('missing image '+f)
+                    o.append(f'{pg}![Cantus](images/{f}){{.staves}}'); ls.pop(0)
+                if ls: o.append(s.inline('\n'.join(ls)).replace('\n', ' \\\n'))
+                s.add('::: chant\n'+'\n\n'.join(o)+'\n:::')
                 continue
             s.para('\n'.join(ls))
     def finish(s):
