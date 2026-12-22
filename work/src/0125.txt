@@ -186,7 +186,7 @@ Aspérges me, Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealb
 
 <3 Deinde, accensa candela, genibus flexis, cum omnibus circumstantibus breves Litanias devote recitat, in hunc modum:>
 
-^Kýrie, eléison.
+{#litaniae-commendationis}^Kýrie, eléison.
 Christe, eléison.
 Kýrie, eléison.
 Sancta María, ora pro eo (ea).

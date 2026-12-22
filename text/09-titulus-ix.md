@@ -464,7 +464,7 @@ In sempitérna sǽcula. Amen.
 
 [[5]{.num #t9-c5-n5} Peracta Processione, et Sanctissimo Sacramento ad Ecclesiam reportato, et super Altare deposito, omnes Ecclesiastici, qui adsint, hinc inde ordine genuflexi illud reverenter adorantes, dum Sacerdos de more incensat, sequentem Hymni partem concinant:]{.rubric}
 
-[T]{.lettrine}antum ergo Sacraméntum \
+[]{#tantum-ergo-p303}[T]{.lettrine}antum ergo Sacraméntum \
 Venerémur cérnui: \
 Et antíquum documéntum \
 Novo cedat rítui: \

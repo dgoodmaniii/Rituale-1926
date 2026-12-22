@@ -378,7 +378,7 @@ R/ Et glória Dómini super te orta est.
 
 <Et aspergatur aqua benedicta. Deinde a Clero cantetur sequens Hymnus:>
 
-^Ut queant laxis resonáre fibris
+{#ut-queant-laxis}^Ut queant laxis resonáre fibris
 Mira gestórum fámuli tuórum,
 {{410}}Solve pollúti lábii reátum,
 Sancte Joánnes.

@@ -21,7 +21,7 @@
 
 ~W
 
-<Deinde benedicuntur parvæ cruces rubri coloris, Scapularibus adnectendæ.>
+{#benedictio-parvarum-crucium}<Deinde benedicuntur parvæ cruces rubri coloris, Scapularibus adnectendæ.>
 
 ~A
 ~D
@@ -36,7 +36,7 @@
 
 ~WW
 
-<Postea benedicitur corona Domini pro agonizantibus.>
+{#benedictio-coronae-pro-agonizantibus}<Postea benedicitur corona Domini pro agonizantibus.>
 
 ~A
 V/ Benedíces corónæ anni benignitátis tuæ.
@@ -149,7 +149,7 @@ Sancte Joseph, Protéctor noster, ora pro nobis.
 
 ~W
 
-<Deinde benedicitur corona.>
+{#benedictio-coronae-cincturatorum}<Deinde benedicitur corona.>
 
 ~OO
 

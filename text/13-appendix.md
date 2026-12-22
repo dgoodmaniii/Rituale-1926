@@ -1082,7 +1082,7 @@ Orémus. [Oratio]{.oration}
 
 [Et aspergatur aqua benedicta. Deinde a Clero cantetur sequens Hymnus:]{.rubric}
 
-[U]{.lettrine}t queant laxis resonáre fibris \
+[]{#ut-queant-laxis}[U]{.lettrine}t queant laxis resonáre fibris \
 Mira gestórum fámuli tuórum, \
 <!-- pdf 410 (rit-02.pdf p. 110) = p. 402 -->[]{#pg-402}Solve pollúti lábii reátum, \
 Sancte Joánnes.
@@ -2936,7 +2936,7 @@ Orémus. [Oratio]{.oration}
 
 <!-- pdf 470 (rit-02.pdf p. 170) = p. 462 -->[]{#pg-462}![Cantus](images/chant/0470-1-3.png){.staves}
 
-[K]{.lettrine}ýrie, eléison. Christe, eléison. Kýrie, eléison. Christe, audi nos. Christe, exáudi nos. \
+[]{#litaniae-vigiliae-epiphaniae}[K]{.lettrine}ýrie, eléison. Christe, eléison. Kýrie, eléison. Christe, audi nos. Christe, exáudi nos. \
 Pater de cælis, Deus, miserére nobis. \
 Fili, Redémptor mundi, Deus, miserére nobis. \
 Spíritus Sancte, Deus, miserére nobis. \
@@ -4171,7 +4171,7 @@ Orémus. [Oratio]{.oration}
 
 [A]{.lettrine}ctiónes nostras, quǽsumus, Dómine, aspirándo prǽveni, et adjuvándo proséquere: ut cuncta nostra orátio et operátio a te semper incípiat, et per te cœpta finiátur. Per Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
 
-<!-- pdf 516 (rit-02.pdf p. 216) = p. 508 -->[]{#pg-508}[Deinde fit benedictio tabularum pictarum seu imaginum Stationum, si adsint.]{.rubric}
+<!-- pdf 516 (rit-02.pdf p. 216) = p. 508 -->[]{#pg-508}[]{#benedictio-tabularum-viae-crucis}[Deinde fit benedictio tabularum pictarum seu imaginum Stationum, si adsint.]{.rubric}
 
 ℣. Adjutórium nostrum in nómine Dómini. \
 ℟. Qui fecit cælum et terram. \
@@ -4184,7 +4184,7 @@ Orémus. [Oratio]{.oration}
 
 [Tunc Sacerdos eas aspergit aqua benedicta, et incensat. In Oratorio privato omitti potest incensatio.]{.rubric}
 
-[Postea Sacerdos benedicit quatuordecim Cruces, quæ ex ligno esse debent.]{.rubric}
+[]{#benedictio-crucium-viae-crucis}[Postea Sacerdos benedicit quatuordecim Cruces, quæ ex ligno esse debent.]{.rubric}
 
 ℣. Adjutórium nostrum in nómine Dómini. \
 ℟. Qui fecit cælum et terram. \
@@ -4381,7 +4381,7 @@ Orémus. [Oratio]{.oration}
 
 [A]{.lettrine}ctiónes nostras, quǽsumus, Dómine, aspirándo prǽveni, et adjuvándo proséquere: ut cuncta nostra orátio et operátio, a te semper incípiat, et per te cœpta finiátur. Per Christum, Dóminum nostrum. ℟. Amen.
 
-[Deinde fit benedictio tabularum pictarum seu imaginum Stationum.]{.rubric}
+[]{#benedictio-tabularum-viae-matris}[Deinde fit benedictio tabularum pictarum seu imaginum Stationum.]{.rubric}
 
 ℣. Adjutórium nostrum in nómine Dómini. \
 ℟. Qui fecit cælum et terram. \
@@ -5316,7 +5316,7 @@ Orémus. [Oratio]{.oration}
 
 [Et aspergatur aqua benedicta.]{.rubric}
 
-[Deinde benedicuntur parvæ cruces rubri coloris, Scapularibus adnectendæ.]{.rubric}
+[]{#benedictio-parvarum-crucium}[Deinde benedicuntur parvæ cruces rubri coloris, Scapularibus adnectendæ.]{.rubric}
 
 ℣. Adjutórium nostrum in nómine Dómini. \
 ℟. Qui fecit cælum et terram. \
@@ -5333,7 +5333,7 @@ Orémus. [Oratio]{.oration}
 
 [Et aspergantur aqua benedicta.]{.rubric}
 
-[Postea benedicitur corona Domini pro agonizantibus.]{.rubric}
+[]{#benedictio-coronae-pro-agonizantibus}[Postea benedicitur corona Domini pro agonizantibus.]{.rubric}
 
 ℣. Adjutórium nostrum in nómine Dómini. \
 ℟. Qui fecit cælum et terram. \
@@ -5473,7 +5473,7 @@ Orémus. [Oratio]{.oration}
 
 [Et aspergatur aqua benedicta.]{.rubric}
 
-[Deinde benedicitur corona.]{.rubric}
+[]{#benedictio-coronae-cincturatorum}[Deinde benedicitur corona.]{.rubric}
 
 Orémus. [Oratio]{.oration}
 

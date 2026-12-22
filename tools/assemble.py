@@ -50,11 +50,13 @@ def page_comment(pdf):
 class A:
     def __init__(s):
         s.out = {}; s.file = None; s.prefix = ''; s.page = 0; s.ids = {}; s.links = []; s.err = []; s.tit=''; s.loc = {}
-        s.label = ''; s.staves = []
+        s.label = ''; s.staves = []; s.heads = []; s.idloc = {}; s.idpage = {}; s.idxlog = []
     def add(s, t): s.out[s.file].append(t)
     def reg(s, i):
         if i in s.ids: s.err.append(f'duplicate id {i} (pdf {s.page})')
-        s.ids[i] = s.file
+        s.ids[i] = s.file; s.idpage[i] = printed(s.page)
+        n = s.prefix[len(getattr(s, 'base', '~'))+1:] if s.prefix.startswith(getattr(s, 'base', '~')+'-') else ''
+        s.idloc[i] = s.label + (f', {n}' if n else '')
     def inline(s, t):
         t = re.sub(r'(?<!!)\{\{(\d+)\}\}', s._page, t)
         t = t.replace('~OP', '<(In plurali pro pluribus)> [Oratio]{.oration}').replace('~O', '[Oratio]{.oration}')
@@ -97,9 +99,34 @@ class A:
                     if i in s.ids: i += 'b'
                 if s.page not in s.loc or s.loc[s.page] == '' or pre: s.loc[s.page] = s.label
                 if i: s.reg(i)
+                if cls in ('title', 'part', 'section', 'subtitle', 'hour'): s.heads.append([printed(s.page), i or s.prefix, tx])
                 spans.append(f'[{s.inline(tx)}]{{.{cls}'+(f' #{i}' if i else '')+'}')
             o.append(' '.join(spans))
         s.add((pre+'\n\n' if pre else '')+'::: heading\n'+'\n\n'.join(o)+'\n:::')
+    def target(s, text, page):
+        """The text that an index entry refers to: the psalm of that number, or the
+        heading on (or running over) that page whose words agree best with the entry."""
+        m = re.match(r'(\d+) ', text)
+        if m and s.file == '14-indices' and f'ps-{m[1]}-p{page}' in s.ids: return f'ps-{m[1]}-p{page}'
+        stem = lambda x: {w[:5] for w in re.findall(r'[a-zæœ]{4,}', re.sub('[áéíóúýǽœ́]', lambda k: dict(zip('áéíóúýǽ', 'aeiouyæ')).get(k[0], k[0]), x.lower()))}
+        c = [h for h in s.heads if h[0] == page] or [h for h in s.heads if h[0].isdigit() and int(h[0]) < int(page)][-1:]
+        b = max(c, key=lambda h: len(stem(h[2]) & stem(text)))
+        s.idxlog.append((text, page, b[1], b[2], len(stem(b[2]) & stem(text)), len(c)))
+        return b[1]
+    def index(s, ls):
+        o = []
+        for l in ls:
+            m = re.match(r'(\{\{\d+\}\})?>> (.*?) \| (.*)$', l)
+            pg = s.inline(m[1]) if m[1] else ''
+            t, c = m[2], []
+            for r in m[3].split():
+                p, _, i = r.partition('='); i = i or s.target(t, p)
+                s.links.append((i, s.page, t)); c.append((p, i))
+            t = re.sub(r' ([Rr])$', r' [\1]{.reserved}', t)
+            t = re.sub(r'^(\d+) ', r'[\1]{.num} ', s.inline(t))
+            if s.short: o.append(f'- {pg}[{t}](@@{c[0][1]}@@)<!-- orig. pag. {c[0][0]} -->')
+            else: o.append(f'- {pg}{t}: ' + '; '.join(f'[{s.idloc.get(i, "?")}](@@{i}@@)<!-- orig. pag. {p} -->' for p, i in c))
+        s.add('\n'.join(o))
     def para(s, p):
         pg = ''
         m = re.match(r'((?:\{\{\d+\}\}\s*)+)(.*)', p, re.S)
@@ -115,16 +142,18 @@ class A:
         src = re.sub(r'~(A|D|X|K|WW|W|OO|G)(?![A-Za-z])', lambda m: MACRO[m[1]], src)
         for b in re.split(r'\n[ \t]*\n', src):
             ls = [l.rstrip() for l in b.strip().split('\n') if l.strip()]
-            while ls and re.match(r':(file|prefix|base|label)\b', ls[0]):
+            while ls and re.match(r':(file|prefix|base|label|short)\b', ls[0]):
                 k, v = ls.pop(0)[1:].split(' ', 1)
                 if k == 'file': s.file = v; s.out.setdefault(v, [])
                 elif k == 'label': s.label = v
+                elif k == 'short': s.short = v == 'yes'
                 elif k == 'base': s.base = v; s.prefix = v
                 else: s.prefix = v
             if not ls: continue
             if ls[0] == '~E': ls[0] = '@exorcism Exorcismus | <(In plurali pro pluribus)>'
             if ls[0] == '---': s.add('* * *'); continue
             if re.match(r'(\{\{\d+\}\}\s*)?@', ls[0]): s.heading(ls); continue
+            if re.match(r'(\{\{\d+\}\})?>> ', ls[0]): s.index(ls); continue
             if ls[0].startswith(':::'):
                 s.add(ls[0]+'\n'+s.inline('\n'.join(ls[1:-1])).replace('\n', ' \\\n')+'\n'+ls[-1]); continue
             m = re.match(r'(\{\{\d+\}\}\s*)?!img (\S+)(?: (.*))?$', ls[0])
@@ -163,4 +192,5 @@ if __name__ == '__main__':
     # a source file that does not begin with an empty line continues the last paragraph
     a.run(''.join(open(f).read().rstrip('\n') for f in sorted(glob.glob(ROOT+'/work/src/*.txt'))))
     a.finish()
+    if '-i' in sys.argv: print('\n'.join(' | '.join(map(str, x)) for x in a.idxlog))
     print('\n'.join(a.err)); print(len(a.ids), 'ids', len(a.links), 'links', len(a.err), 'problems')

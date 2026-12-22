@@ -73,7 +73,7 @@ R/ Et renovábis fáciem terræ.
 
 ^Actiónes nostras, quǽsumus, Dómine, aspirándo prǽveni, et adjuvándo proséquere: ut cuncta nostra orátio et operátio a te semper incípiat, et per te cœpta finiátur. Per Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. R/ Amen.
 
-{{516}}<Deinde fit benedictio tabularum pictarum seu imaginum Stationum, si adsint.>
+{{516}}{#benedictio-tabularum-viae-crucis}<Deinde fit benedictio tabularum pictarum seu imaginum Stationum, si adsint.>
 
 ~A
 ~D
@@ -84,7 +84,7 @@ R/ Et renovábis fáciem terræ.
 
 <Tunc Sacerdos eas aspergit aqua benedicta, et incensat. In Oratorio privato omitti potest incensatio.>
 
-<Postea Sacerdos benedicit quatuordecim Cruces, quæ ex ligno esse debent.>
+{#benedictio-crucium-viae-crucis}<Postea Sacerdos benedicit quatuordecim Cruces, quæ ex ligno esse debent.>
 
 ~A
 ~D
@@ -264,7 +264,7 @@ R/ Et renovábis fáciem terræ.
 
 ^Actiónes nostras, quǽsumus, Dómine, aspirándo prǽveni, et adjuvándo proséquere: ut cuncta nostra orátio et operátio, a te semper incípiat, et per te cœpta finiátur. ~G
 
-<Deinde fit benedictio tabularum pictarum seu imaginum Stationum.>
+{#benedictio-tabularum-viae-matris}<Deinde fit benedictio tabularum pictarum seu imaginum Stationum.>
 
 ~A
 ~D

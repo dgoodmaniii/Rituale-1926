@@ -1,0 +1,876 @@
+
+
+:file 14-indices
+:prefix ix
+:base ix
+:label Indices
+:short yes
+{{601}}@part INDICES {#indices}
+
+@part I | @part INDEX RITUALIS {#index-ritualis}
+
+@section Titulus I
+
+>> Caput unicum. De iis quæ in administratione Sacramentorum generaliter servanda sunt | 1=t1-c1
+
+@section Titulus II
+
+>> Cap. 1 De Sacramento Baptismi rite administrando | 5=t2-c1
+>> Cap. 2 Ordo Baptismi parvulorum | 13=t2-c2
+>> Cap. 3 De Baptismo adultorum | 20=t2-c3
+>> Cap. 4 Ordo Baptismi adultorum | 22=t2-c4
+>> Cap. 5 Ordo supplendi omissa super infantem baptizatum | 41=t2-c5
+>> Cap. 6 Ordo supplendi omissa super adultum baptizatum | 47=t2-c6
+>> Cap. 7 Ritus servandus, cum Episcopus baptizat | 62=t2-c7
+>> Cap. 8 Benedictio Fontis seu aquæ baptismalis extra pervigilium Paschæ et Pentecostes, cum aqua consecrata non habetur | 63=t2-c8
+
+@section Titulus III
+
+>> Cap. 1 De Sacramento Pænitentiæ | 67=t3-c1
+>> Ordo ministrandi Sacramentum Pænitentiæ | 68=ordo-ministrandi-paenitentiam
+>> Cap. 2 Absolutionis forma communis | 70=t3-c2
+>> Cap. 3 De modo absolvendi ab excommunicatione extra sacramentalem confessionem | 71=t3-c3
+>> Cap. 4 Ritus absolvendi excommunicatum jam mortuum | 74=t3-c4
+>> Cap. 5 De modo absolvendi a suspensione vel ab interdicto extra sacramentalem confessionem et dispensandi super irregularitate | 75=t3-c5
+
+@section Titulus IV
+
+>> Cap. 1 De sanctissimo Eucharistiæ Sacramento | 77=t4-c1
+>> Cap. 2 Ordo administrandi sacram communionem | 80=t4-c2
+>> Cap. 3 De communione paschali | 83=t4-c3
+>> Cap. 4 De communione infirmorum | 84=t4-c4
+
+@section Titulus V
+
+>> Cap. 1 De Sacramento Extremæ Unctionis | 91=t5-c1
+>> Cap. 2 Ordo ministrandi Sacramentum Extremæ Unctionis | 93=t5-c2
+>> Cap. 3 Septem Psalmi Pænitentiales cum Litaniis Sanctorum | 98=t5-c3
+>> Cap. 4 De visitatione et cura infirmorum | 109=t5-c4
+>> Cap. 5 Modus juvandi morientes | 120=t5-c5
+>> Cap. 6 Ritus benedictionis Apostolicæ cum indulgentia plenaria in articulo mortis | 121=t5-c6
+>> Cap. 7 Ordo commendationis animæ | 124=t5-c7
+>> Cap. 8 De exspiratione | 140=t5-c8
+
+@section Titulus VI
+
+{{602}}>> Cap. 1 De Exsequiis | 143=t6-c1
+>> Cap. 2 De iis quibus neganda est ecclesiastica sepultura | 145=t6-c2
+>> Cap. 3 Exsequiarum ordo | 146=t6-c3
+>> Cap. 4 Officium defunctorum | 160=t6-c4
+>> Ad Vesperas | 160=defunctorum-ad-vesperas
+>> Ad Matutinum | 171=defunctorum-ad-matutinum
+>> In I Nocturno | 175=defunctorum-nocturnus-1
+>> In II Nocturno | 183=defunctorum-nocturnus-2
+>> In III Nocturno | 191=defunctorum-nocturnus-3
+>> Ad Laudes | 202=defunctorum-ad-laudes
+>> Cap. 5 De Exsequiis absente defuncti corpore, sive in die tertio, septimo, trigesimo et anniversario, sive in alio die | 211=t6-c5
+>> Cap. 6 De Exsequiis parvulorum | 212=t6-c6
+>> Cap. 7 Ordo sepeliendi parvulos | 213=t6-c7
+
+@section Titulus VII
+
+>> Cap. 1 De Sacramento Matrimonii | 221=t7-c1
+>> Cap. 2 Ritus celebrandi Matrimonii Sacramentum | 224=t7-c2
+>> Cap. 3 De benedictione mulieris post partum | 227=t7-c3
+
+@section Titulus VIII
+
+>> Cap. 1 De benedictionibus regulæ generales | 231=t8-c1
+>> Cap. 2 Ordo ad faciendam aquam benedictam | 232=t8-c2
+>> Cap. 3 Benedictio candelarum | 234=t8-c3
+>> Cap. 4 Benedictio domorum in Sabbato sancto et reliquo Tempore Paschali | 235=t8-c4
+>> Cap. 5 Benedictio domorum extra Tempus Paschale | 236=t8-c5
+>> Cap. 6 Benedictio loci vel domus | 237=t8-c6
+>> Cap. 7 Alia benedictio domus | 237=t8-c7
+>> Cap. 8 Benedictio thalami | 238=t8-c8
+>> Cap. 9 Benedictio navis | 238=t8-c9
+>> Cap. 10 Benedictio super fruges et vineas | 239=t8-c10
+>> Cap. 11 Benedictio peregrinorum ad loca sancta prodeuntium | 239=t8-c11
+>> Cap. 12 Benedictio peregrinorum post reditum | 242=t8-c12
+
+@subtitle Benedictiones esculentorum præsertim in Pascha
+
+>> Cap. 13 Benedictio agni | 243=t8-c13
+>> Cap. 14 Benedictio ovorum | 244=t8-c14
+>> Cap. 15 Benedictio panis | 244=t8-c15
+>> Cap. 16 Alia benedictio panis | 245=t8-c16
+>> Cap. 17 Benedictio novorum fructuum | 245=t8-c17
+>> Cap. 18 Benedictio ad quodcumque comestibile | 245=t8-c18
+>> Cap. 19 Benedictio olei | 246=t8-c19
+
+@subtitle Benedictiones ab Episcopis vel ab aliis facultatem habentibus faciendæ
+
+>> Cap. 20 Benedictio sacerdotalium indumentorum | 247=t8-c20
+>> Cap. 21 Benedictio mapparum seu tobalearum altaris | 248=t8-c21
+>> Cap. 22 Benedictio pallæ et corporalis | 249=t8-c22
+>> Cap. 23 Benedictio tabernaculi seu vasculi pro sacrosancta Eucharistia conservanda | 250=t8-c23
+>> Cap. 24 Sollemnis benedictio crucis | 250=t8-c24
+>> Cap. 25 Sollemnis benedictio imaginis Jesu Christi, D. N. vel B. Mariæ Virg. vel alius Sancti | 251=t8-c25
+{{603}}>> Cap. 26 Ritus benedicendi et imponendi primarium lapidem pro ecclesia ædificanda | 252=t8-c26
+>> Cap. 27 Ritus benedicendi novam Ecclesiam seu oratorium publicum | 257=t8-c27
+>> Cap. 28 Ritus reconciliandi ecclesiam violatam, quæ fuerit tantummodo benedicta | 261=t8-c28
+>> Cap. 29 Ritus benedicendi novum cœmeterium | 264=t8-c29
+>> Cap. 30 Ritus reconciliandi cœmeterium violatum | 265=t8-c30
+>> Cap. 31 Ritus benedicendi populos et agros ex Apostolicæ Sedis indulto | 268=t8-c31
+>> Cap. 32 Ritus benedictionis Apostolicæ statis diebus super populum elargiendæ, servandus a Regularibus quibus a S. Sede hujusmodi facultas indulta est vel indulgebitur | 274=t8-c32
+>> Cap. 33 Ritus absolutionis generalis et benedictionis Papalis ex Apostolicæ Sedis indulto pro regularibus Ordinibus et Tertiariis ad eos pertinentibus | 276=t8-c33
+
+@section Titulus IX
+
+>> Cap. 1 De processionibus | 281=t9-c1
+>> Cap. 2 De processione in Festo Purificationis B. M. V. | 282=t9-c2
+>> Cap. 3 De processione in die Palmarum | 286=t9-c3
+>> Cap. 4 De processione in Litaniis majoribus in Festo S. Marci Ev., et in minoribus triduo Rogationum ante Ascensionem Domini | 296=t9-c4
+>> Cap. 5 De processione in Festo sanctissimi Corporis Christi | 297=t9-c5
+>> Cap. 6 De processione ad petendam pluviam | 304=t9-c6
+>> Cap. 7 De processione ad postulandam serenitatem | 306=t9-c7
+>> Cap. 8 De processione ad repellendam tempestatem | 307=t9-c8
+>> Cap. 9 De processione tempore penuriæ et famis | 309=t9-c9
+>> Cap. 10 De processione tempore mortalitatis et pestis | 310=t9-c10
+>> Cap. 11 De processione tempore belli | 311=t9-c11
+>> Cap. 12 De processione in quacumque tribulatione | 315=t9-c12
+>> Cap. 13 De processione pro gratiarum actione | 316=t9-c13
+>> Cap. 14 De processione in translatione sacrarum Reliquiarum | 323=t9-c14
+
+@section Titulus X
+
+>> Cap. 1 Litaniæ sanctissimi nominis Jesu | 325=t10-c1
+>> Cap. 2 Litaniæ de sacro Corde Jesu | 327=t10-c2
+>> Cap. 3 Litaniæ Lauretanæ B. Mariæ Virg. | 329=t10-c3
+>> Cap. 4 Litaniæ de S. Joseph | 331=t10-c4
+
+@section Titulus XI
+
+>> Cap. 1 De exorcizandis obsessis a dæmonio | 333=t11-c1
+>> Cap. 2 Ritus exorcizandi obsessos a dæmonio | 336=t11-c2
+>> Cap. 3 Exorcismus in satanam et angelos apostaticos | 354=t11-c3
+
+@section Titulus XII
+
+>> Cap. 1 De libris habendis apud Parochos | 359=t12-c1
+>> Cap. 2 Forma describendi baptizatos in primo libro | 360=t12-c2
+>> Cap. 3 Forma describendi confirmatos in secundo libro | 361=t12-c3
+>> Cap. 4 Forma describendi conjugatos in tertio libro | 361=t12-c4
+>> Cap. 5 Forma describendi defunctos in quarto libro | 363=t12-c5
+>> Cap. 6 Forma describendi statum animarum in quinto libro | 364=t12-c6
+
+---
+
+{{604}}@part II | @part INDEX APPENDICIS {#index-appendicis}
+
+@section De Baptismo
+
+>> Benedictio Fontis seu aquæ baptismalis (per formulam breviorem de speciali Apostolicæ Sedis indulto) | 367=app-benedictio-fontis
+
+@section De Confirmatione
+
+>> Instructio pro simplici Sacerdote Sacram. Confirmationis ex Sedis Apostolicæ delegatione administrante | 368=app-de-confirmatione
+
+@section De sanctissima Eucharistia
+
+>> Instructio a S. R. C. edita die 11 Martii 1858 pro Sacerdote facultatem habente bis Missam eodem die celebrandi | 374=app-binatio
+>> Instructio a S. R. C. edita die 12 Januarii 1921 pro Sacerdote cæcutiente circa Missarum celebrationem eidem ex indulto Apostolico concessam | 375=app-caecutiens
+>> Litaniæ, Preces et Orationes, quæ dici debent in expositione XL Horarum in alma Urbe | 377=app-litaniae-xl-horarum
+
+@section De Matrimonio
+
+>> I Benedictio nuptialis extra Missam danda ex Apostolico indulto quando Missa non dicitur | 383=app-matrimonium-1
+>> II Preces recitandæ extra Missam super conjuges ex Apostolicæ Sedis indulto, quando benedictio nuptialis non permittitur | 384=app-matrimonium-2
+
+@section De consecratione Altarium exsecratorum
+
+>> I Ritus seu formula brevior consecrationis altaris immobilis, quod amisit consecrationem ob separationem, etsi momentaneam, tabulæ seu mensæ a stipite: uti in casu de quo agit Codex Juris Canonici in can. 1200, § 1 | 385=app-altaria-exsecrata-1
+>> II Ritus seu formula brevior consecrationis altaris quod amisit consecrationem: uti in casa<!-- sic: pro casu --> de quo agit Codex Juris Canonici in can. 1200, § 2, nn. 1 et 2 | 386=app-altaria-exsecrata-2
+
+@section De benedictionibus
+@subtitle Benedictiones non reservatæ
+
+>> 1 Benedictio populi cum aqua benedicta, diebus Dominicis impertienda | 391=app-bnr-1
+>> 2 Benedictio vini in Festo S. Joannis Ap. et Ev. | 393=app-bnr-2
+>> 3 Alia benedictio vini in Festo S. Joannis Ap. et Ev. | 394=app-bnr-3
+>> 4 Benedictio auri, thuris et myrrhæ in Festo Epiphaniæ | 396=app-bnr-4
+>> 5 Benedictio cretæ in Festo Epiphaniæ | 397=app-bnr-5
+>> 6 Benedictio domorum in Festo Epiphaniæ | 397=app-bnr-6
+>> 7 Benedictio candelarum in Festo S. Blasii Ep. et Mart. | 399=app-bnr-7
+>> 8 Benedictio panis, vini, aquæ et fructuum contra gutturis ægritudinem in Festo S. Blasii Ep. et Mart. | 400=app-bnr-8
+>> 9 Benedictio crucium in agris, vineis, etc., plantandarum quæ fit in Festo Inventionis S. Crucis vel Dominica proxima | 400=app-bnr-9
+>> 10 Benedictio rogi, quæ fit a Clero extra ecclesiam in Vigilia Nativitatis S. Joannis Baptistæ | 401=app-bnr-10
+{{605}}>> 11 Benedictio herbarum in Festo Assumptionis B. M. V. | 402=app-bnr-11
+>> 12 Benedictio seminum et segetum in Festo Nativitatis B. M. V. | 405=app-bnr-12
+>> 13 Benedictio instrumentorum organi in ecclesia | 406=app-bnr-13
+>> 14 Benedictio vexilli processionalis cujuslibet Societatis | 407=app-bnr-14
+>> 15 Benedictio metalli pro campana, dum ære conflatur | 408=app-bnr-15
+>> 16 Benedictio oratorii privati seu domestici | 408=app-bnr-16
+>> 17 Benedictio officinæ librariæ et machinæ typographicæ | 409=app-bnr-17
+>> 18 Benedictio bibliothecæ | 410=app-bnr-18
+>> 19 Benedictio archivi | 411=app-bnr-19
+>> 20 Benedictio domus scholaris | 411=app-bnr-20
+>> 21 Alia benedictio domus scholaris | 412=app-bnr-21
+>> 22 Benedictio primarii lapidis ædificii | 418=app-bnr-22
+>> 23 Benedictio sollemnis navis piscatoriæ | 418=app-bnr-23
+>> 24 Benedictio viæ ferreæ et curruum | 422=app-bnr-24
+>> 25 Benedictio vehiculi seu currus | 423=app-bnr-25
+>> 26 Benedictio machinæ itineri aërio destinatæ | 423=app-bnr-26
+>> 27 Benedictio pontis | 425=app-bnr-27
+>> 28 Benedictio fontis | 425=app-bnr-28
+>> 29 Benedictio putei | 426=app-bnr-29
+>> 30 Benedictio ignis | 426=app-bnr-30
+>> 31 Benedictio machinæ ad exstinguendum incendium | 427=app-bnr-31
+>> 32 Benedictio seismographi | 429=app-bnr-32
+>> 33 Benedictio fornacis calcariæ | 430=app-bnr-33
+>> 34 Benedictio fornacis fusoriæ metallicæ vel coctoriæ laterum et tegularum | 431=app-bnr-34
+>> 35 Benedictio seminum | 431=app-bnr-35
+>> 36 Benedictio camporum vel alpium vel pascuorum | 432=app-bnr-36
+>> 37 Benedictio contra inundationes aquarum | 434=app-bnr-37
+>> 38 Benedictio uvarum | 434=app-bnr-38
+>> 39 Benedictio horrei seu segetum demessarum | 435=app-bnr-39
+>> 40 Benedictio pistrini | 435=app-bnr-40
+>> 41 Benedictio adulti ægrotantis | 436=app-bnr-41
+>> 42 Eadem benedictio pro pluribus infirmis | 437=app-bnr-42
+>> 43 Benedictio peregrinorum ægrotantium | 438=app-bnr-43
+>> 44 Benedictio mulieris prægnantis in periculis partus | 439=app-bnr-44
+>> 45 Benedictio infantis | 441=app-bnr-45
+>> 46 Benedictio pueri ad obtinendam super ipsum misericordiam Dei | 442=app-bnr-46
+>> 47 Benedictio puerorum, cum præsertim in ecclesia præsentantur | 443=app-bnr-47
+>> 48 Benedictio puerorum ægrotantium | 445=app-bnr-48
+>> 49 Benedictio vestis in honorem B. Mariæ Virg. | 448=app-bnr-49
+>> 50 Benedictio vestis in honorem B. Mariæ Virg. vel alicujus Sancti canonizati | 448=app-bnr-50
+>> 51 Benedictio cinguli in honorem Domini nostri Jesu Christi | 449=app-bnr-51
+>> 52 Benedictio cinguli in honorem B. Mariæ Virg. vel alicujus Sancti canonizati | 449=app-bnr-52
+>> 53 Benedictio linteaminum pro infirmis | 450=app-bnr-53
+>> 54 Benedictio lecticæ pro infirmis | 450=app-bnr-54
+>> 55 Benedictio vini pro infirmis | 451=app-bnr-55
+>> 56 Benedictio cujuscumque medicinæ | 452=app-bnr-56
+>> 57 Benedictio panis et placentarum | 452=app-bnr-57
+>> 58 Benedictio cerevisiæ | 452=app-bnr-58
+>> 59 Benedictio casei vel butyri | 453=app-bnr-59
+>> 60 Benedictio laridi | 453=app-bnr-60
+>> 61 Benedictio volucrum | 454=app-bnr-61
+>> 62 Benedictio apum | 454=app-bnr-62
+{{606}}>> 63 Benedictio bombycum | 455=app-bnr-63
+>> 64 Benedictio pecorum et armentorum | 455=app-bnr-64
+>> 65 Benedictio equorum aliorumve animalium | 456=app-bnr-65
+>> 66 Benedictio animalium gravi infirmitate laborantium | 457=app-bnr-66
+>> 67 Alia benedictio animalium gravi infirmitate laborantium | 458=app-bnr-67
+>> 68 Benedictio salis vel avenæ pro animalibus | 458=app-bnr-68
+>> 69 Benedictio stabuli equorum, boum aliorumve armentorum | 459=app-bnr-69
+>> 70 Benedictio ad omnia | 460=app-bnr-70
+
+@subtitle Benedictiones reservatæ
+@subtitle I Benedictiones faciendæ ab Ordinario vel ab ejus delegato
+
+>> 1 Benedictio aquæ in Vigilia Epiphaniæ Domini | 461=app-br-1-1
+>> 2 Benedictio sollemnior crucis | 478=app-br-1-2
+>> 3 Benedictio tabernaculi seu ostensorii pro sanctissimo Sacramento fidelium venerationi exponendo | 482=app-br-1-3
+>> 4 Benedictio capsarum pro Reliquiis Sanctorum includendis | 483=app-br-1-4
+>> 5 Benedictio vasorum pro sacris Oleis includendis | 483=app-br-1-5
+>> 6 Benedictio sacrorum vasorum aliorumque ornamentorum in genere | 484=app-br-1-6
+>> 7 Benedictio campanæ, quæ ad usum ecclesiæ benedictæ vel oratorii inserviat | 484=app-br-1-7
+>> 8 Benedictio campanæ, quæ tamen ad usum ecclesiæ vel oratorii non inserviat | 490=app-br-1-8
+>> 9 Benedictio telegraphi | 491=app-br-1-9
+>> 10 Benedictio sollemnior viæ ferreæ et curruum | 494=app-br-1-10
+>> 11 Benedictio machinæ ad excitandam lucem electricam | 496=app-br-1-11
+>> 12 Benedictio deprecatoria contra mures, locustas, bruchos, vermes et alia animalia nociva | 498=app-br-1-12
+>> 13 Benedictio habitus clericalis | 499=app-br-1-13
+
+@subtitle II Benedictiones faciendæ a Sacerdotibus Apostolicum indultum habentibus
+
+>> 1 Benedictio cingulorum in honorem S. Joseph Sponsi B. M. V. | 500=app-br-2-1
+>> 2 Benedictio liliorum in Festo S. Antonii Patavini Conf. | 502=app-br-2-2
+>> 3 Benedictio puerorum et puellarum in Festis piæ Unionis a Sancta Infantia nuncupatæ | 503=app-br-2-3
+>> 4 Formula benedictionis Papalis cum indulgentia plenaria in fine contionum | 504=app-br-2-4
+>> 5 Formula brevior benedictionis Papalis cum indulgentia plenaria pro Tertiariis sæcularibus speciale indultum habentibus | 505=app-br-2-5
+
+@section Benedictiones propriæ
+@subtitle nonnullorum Ordinum Regularium seu Congregationum religiosarum a Sacerdotibus Apostolicum indultum habentibus adhibendæ
+
+>> 1 Ritus erigendi Stationes Viæ Crucis | 506=app-bp-1
+>> 2 Ritus erigendi Stationes Viæ Matris Dolorosæ, seu in honorem Septem Dolorum B. Mariæ Virg. | 512=app-bp-2
+>> 3 Benedictio et impositio scapularis Ssmæ Trinitatis | 517=app-bp-3
+>> 4 Benedictio coronarum seu trisagiorum Ssmæ Trinitatis | 518=app-bp-4
+>> 5 Benedictio et impositio scapularis nigri Ss. Crucis et Pass. Domini nostri Jesu Christi | 519=app-bp-5
+>> 6 Benedictio et impositio scapularis rubri Passionis et Sacratissimi Cordis D. N. J. C. atque Cordis amantissimi et compatientis B. Mariæ Virg. immaculatæ | 521=app-bp-6
+{{607}}>> 7 Benedictio et impositio scapularis cærulei B. Mariæ Virg. immaculatæ | 522=app-bp-7
+>> 8 Benedictio et impositio scapularis nigri Septem Dolorum B. Mariæ Virg. | 524=app-bp-8
+>> 9 Benedictio coronæ Septem Dolorum B. Mariæ Virg. | 525=app-bp-9
+>> 10 Formula brevior benedicendi coronam Septem Dolorum B. Mariæ Virg. | 526=app-bp-10
+>> 11 Benedictio et impositio scapularis B. Mariæ Virg. de Monte Carmelo | 526=app-bp-11
+>> 12 Alia benedictio et impositio scapularis B. Mariæ Virg. de Monte Carmelo | 529=app-bp-12
+>> 13 Formula brevior benedicendi et imponendi scapulare B. Mariæ Virg. de Monte Carmelo | 533=app-bp-13
+>> 14 Formula brevior benedicendi et imponendi quinque scapularia Ssmæ Trinitatis, Passionis D. N. J. C., B. Mariæ Virg. sub respectivo titulo immaculatæ Conceptionis, Septem Dolorum et Montis Carmeli | 534=app-bp-14
+>> 15 Benedictio scapularis pretiosi Sanguinis | 536=app-bp-15
+>> 16 Benedictio funiculorum et vittarum pretiosi Sanguinis | 537=app-bp-16
+>> 17 Benedictio vestis votivæ pretiosi Sanguinis | 538=app-bp-17
+>> 18 Benedictio et impositio scapularis Sacri Cordis Jesu | 539=app-bp-18
+>> 19 Benedictio et impositio scapularis immaculati Cordis B. Mariæ Virg. | 540=app-bp-19
+>> 20 Benedictio et impositio scapularis Sacrorum Cordium Jesu et Mariæ | 541=app-bp-20
+>> 21 Benedictio et impositio scapularis B. Mariæ Virg. de Mercede | 542=app-bp-21
+>> 22 Benedictio ejusdem scapularis sine impositione | 544=app-bp-22
+>> 23 Benedictio et impositio scapularis B. Mariæ Virg. sub titulo „Salus Infirmorum“ | 545=app-bp-23
+>> 24 Benedictio et impositio scapularis B. Mariæ Virg. de Bono Consilio | 548=app-bp-24
+>> 25 Benedictio et impositio scapularis S. Joseph Sponsi B. M. V. | 549=app-bp-25
+>> 26 Benedictio et impositio cincturæ in honorem B. Mariæ Virg. | 550=app-bp-26
+>> 27 Benedictio et impositio chordæ in honorem S. Francisci Assisiensis | 552=app-bp-27
+>> 28 Benedictio et impositio cinguli lanei in honorem S. Francisci de Paula | 553=app-bp-28
+>> 29 Benedictio cingulorum in honorem S. Thomæ Aquinatis ad servandam castitatem | 554=app-bp-29
+>> 30 Benedictio et impositio sacri numismatis B. Mariæ Virg. immaculatæ, vulgo Médaille miraculeuse | 554=app-bp-30
+>> 31 Benedictio numismatum S. Benedicti | 556=app-bp-31
+>> 32 Formula brevior benedicendi numismata S. Benedicti | 558=app-bp-32
+>> 33 Benedictio coronæ Domini | 558=app-bp-33
+>> 34 Benedictio coronarum pretiosissimi Sanguinis | 559=app-bp-34
+>> 35 Benedictio coronarum Sacratissimi Rosarii B. Mariæ Virg. | 560=app-bp-35
+>> 36 Formula brevior benedicendi coronam Sacratissimi Rosarii B. Mariæ Virg. | 561=app-bp-36
+>> 37 Benedictio rosarum Societatis Sacratissimi Rosarii | 561=app-bp-37
+>> 38 Benedictio candelarum Societatis Sacratissimi Rosarii | 562=app-bp-38
+>> 39 Benedictio coronarum S. Birgittæ | 563=app-bp-39
+>> 40 Benedictio coronæ S. Joseph | 564=app-bp-40
+>> 41 Benedictio anuli S. Joseph | 564=app-bp-41
+>> 42 Benedictio infirmorum cum ligno Sanctissimæ Crucis D. N. J. C. seu signum S. Mauri Abbatis | 565=app-bp-42
+{{608}}>> 43 Benedictio aquæ in honorem B. Mariæ Virg. et S. Torelli Conf. pro infirmis | 567=app-bp-43
+>> 44 Benedictio aquæ cum Reliquiis S. Petri Mart. | 567=app-bp-44
+>> 45 Benedictio palmarum vel aliorum ramorum in Festo S. Petri Mart. | 568=app-bp-45
+>> 46 Benedictio aquæ in honorem S. Vincentii Ferrerii pro infirmis | 569=app-bp-46
+>> 47 Benedictio aquæ in honorem S. Raymundi Nonnati pro infirmis | 571=app-bp-47
+>> 48 Benedictio candelarum in honorem S. Raymundi Nonnati quæ præsertim pro felici partu accendi solent | 573=app-bp-48
+>> 49 Benedictio olei in honorem S. Serapionis Mart. | 573=app-bp-49
+>> 50 Benedictio aquæ in honorem S. Alberti Conf. | 575=app-bp-50
+>> 51 Benedictio aquæ in honorem S. Ignatii Conf. | 576=app-bp-51
+>> 52 Benedictio aquæ in honorem S. Vincentii a Paulo pro infirmis | 577=app-bp-52
+
+@section Benedictiones approbatæ pro aliquibus locis
+@subtitle a Sacerdotibus Apostolicum indultum habentibus adhibendæ
+
+>> 1 Benedictio et impositio scapularis S. Michaelis Archangeli | 579=app-bl-1
+>> 2 Benedictio et impositio scapularis S. Joseph Sponsi B. M. V. | 580=app-bl-2
+>> 3 Benedictio cinguli in honorem S. Philumenæ Virg. et Mart. | 581=app-bl-3
+>> 4 Benedictio aquæ in Festo Sacr. Lanceæ et Clavorum Domini | 582=app-bl-4
+>> 5 Benedictio personæ in honorem et cum invocatione B. Mariæ Virg. sub titulo „Auxilium Christianorum“ | 582=app-bl-5
+>> 6 Benedictio aquæ in honorem S. Willibrordi Ep. | 583=app-bl-6
+>> 7 Benedictio aquæ, salis et panis in honorem S. Huberti Ep. contra morsum rabidi canis | 584=app-bl-7
+>> 8 Benedictio panis et aquæ in honorem S. Machuti Ep. | 589=app-bl-8
+>> 9 Benedictio panis et aquæ in honorem S. Adelhaidis Virg. | 591=app-bl-9
+
+---
+
+:short no
+@part III | @part INDEX PSALMORUM NUMERICUS {#index-psalmorum-numericus}
+
+>> 3 Domine, quid multiplicati | 352
+>> 5 Verba mea auribus | 175
+>> 6 Domine, ne in furore tuo … Miserere | 98 177
+>> 7 Domine, Deus meus | 178
+>> 8 Domine, Dominus noster | 22 419
+>> 10 In Domino confido | 353
+>> 12 Usquequo, Domine | 353
+>> 15 Conserva me, Domine | 114
+>> 19 Exaudiat te Dominus | 115
+>> 21 Deus, Deus meus, respice | 351
+>> 22 Dominus regit me | 184 394
+>> 23 Domini est terra | 214 227
+>> 24 Ad te, Domine, levavi | 185
+>> 26 Dominus illuminatio | 186
+>> 28 Afferte Domino | 23 466
+>> 30 In te, Domine, speravi | 350
+>> 31 Beati quorum | 99
+>> 34 Judica, Domine | 348
+>> 37 Domine, ne in furore tuo … Quoniam | 99
+>> 39 Exspectans exspectavi | 191
+{{609}}>> 40 Beatus qui intellegit | 193
+>> 41 Quemadmodum | 23 194
+>> 45 Deus noster refugium | 312 466
+>> 47 Magnus Dominus, et laudabilis nimis | 529
+>> 50 Miserere mei, Deus, secundum magnam misericordiam tuam | 72 100 147 202 266 485
+>> 53 Deus, in nomine tuo salvum me fac | 336 485
+>> 56 Miserere mei, Deus, miserere mei | 486
+>> 62 Deus, Deus meus | 205
+>> 64 Te decet hymnus, Deus, in Sion | 204 403
+>> 65 Jubilate Deo, omnis terra, psalmum | 317 427
+>> 66 Deus misereatur nostri | 306 441 486
+>> 67 Exsurgat Deus | 346
+>> 67 In ecclesiis benedicite | 263
+>> 69 Deus, in adjutorium meum intende | 106 380 487
+>> 78 Deus, venerunt gentes | 313
+>> 80 Exsultate Deo | 318
+>> 83 Quam dilecta | 253
+>> 84 Benedixisti, Domine | 271
+>> 85 Inclina, Domine, aurem tuam | 116 487
+>> 86 Fundamenta ejus | 256
+>> 90 Qui habitat | 118
+>> 94 Venite, exsultemus | 172
+>> 95 Cantate Domino canticum novum: cantate | 319
+>> 96 Dominus regnavit | 496
+>> 99 Jubilate Deo, omnis terra: servite | 319
+>> 101 Domine, exaudi orationem meam: et clamor | 101
+>> 102 Benedic, anima mea, Domino: et omnia | 320
+>> 103 Benedic, anima mea, Domino: Domine, Deus meus | 492
+>> 112 Laudate, pueri, Dominum | 213 443
+>> 114 Dilexi, quoniam | 161
+>> 116 Laudate Dominum, omnes gentes | 321 408
+>> 117 Confitemini Domino … Dicat | 136
+>> 118 Beati immaculati | 137
+>> 119 Ad Dominum | 162 259
+>> 120 Levavi oculos meos | 163 259
+>> 121 Lætatus sum | 260
+>> 126 Nisi Dominus | 255
+>> 127 Beati omnes | 242 383 384
+>> 129 De profundis clamavi ad te, Domine | 102 146 163 210 488
+>> 132 Ecce, quam bonum, et quam jucundum | 530
+>> 137 Confitebor tibi, Domine, in toto corde meo: quoniam | 164
+>> 140 Dirigatur, Domine, oratio mea | 416
+>> 142 Domine, exaudi orationem meam: auribus | 103
+>> 145 Lauda, anima mea | 167
+>> 146 Laudate Dominum quoniam bonus | 304 467
+>> 147 Lauda, Jerusalem | 307
+>> 148 Laudate Dominum de cælis | 216 321
+>> 149 Cantate Domino canticum novum: laus ejus | 321
+>> 150 Laudate Dominum in sanctis ejus | 207 322 406
+
+---
+
+{{610}}@part IV | @part INDEX PSALMORUM ALPHABETICUS {#index-psalmorum-alphabeticus}
+
+>> 119 Ad Dominum | 162 259
+>> 24 Ad te, Domine, levavi | 185
+>> 28 Afferte Domino | 23 466
+
+>> 118 Beati immaculati | 137
+>> 127 Beati omnes | 242 383 384
+>> 31 Beati quorum | 99
+>> 40 Beatus qui intellegit | 193
+>> 103 Benedic, anima mea, Domino: Domine, Deus meus | 492
+>> 102 Benedic, anima mea, Domino: et omnia | 320
+>> 84 Benedixisti, Domine | 271
+
+>> 95 Cantate Domino canticum novum: cantate | 319
+>> 149 Cantate Domino canticum novum: laus ejus | 321
+>> 137 Confitebor tibi, Domine, in toto corde meo: quoniam | 164
+>> 117 Confitemini Domino … Dicat | 136
+>> 15 Conserva me, Domine | 114
+
+>> 129 De profundis clamavi ad te, Domine | 102 146 163 210 488
+>> 62 Deus, Deus meus | 205
+>> 21 Deus, Deus meus, respice | 351
+>> 69 Deus, in adjutorium meum intende | 106 380 487
+>> 53 Deus, in nomine tuo salvum me fac | 336 485
+>> 66 Deus misereatur nostri | 306 441 486
+>> 45 Deus noster refugium | 312 466
+>> 78 Deus, venerunt gentes | 313
+>> 114 Dilexi, quoniam | 161
+>> 140 Dirigatur, Domine, oratio mea | 416
+>> 7 Domine, Deus meus | 178
+>> 8 Domine, Dominus noster | 22 419
+>> 142 Domine, exaudi orationem meam: auribus | 103
+>> 101 Domine, exaudi orationem meam: et clamor | 101
+>> 6 Domine, ne in furore … Miserere | 98 177
+>> 37 Domine, ne in furore … Quoniam | 99
+>> 3 Domine, quid multiplicati | 352
+>> 23 Domini est terra | 214 227
+>> 26 Dominus illuminatio | 186
+>> 22 Dominus regit me | 184 394
+>> 96 Dominus regnavit | 496
+
+>> 132 Ecce, quam bonum, et quam jucundum | 530
+>> 19 Exaudiat te Dominus | 115
+>> 39 Exspectans exspectavi | 191
+>> 80 Exsultate Deo | 318
+>> 67 Exsurgat Deus | 346
+
+>> 86 Fundamenta ejus | 256
+
+>> 85 Inclina, Domine, aurem tuam | 116 487
+>> 10 In Domino confido | 353
+>> 67 In ecclesiis benedicite | 263
+>> 30 In te, Domine, speravi | 350
+
+{{611}}>> 65 Jubilate Deo, omnis terra, psalmum | 317 427
+>> 99 Jubilate Deo, omnis terra: servite | 319
+>> 34 Judica, Domine | 348
+
+>> 121 Lætatus sum | 260
+>> 145 Lauda, anima mea | 167
+>> 147 Lauda, Jerusalem | 307
+>> 148 Laudate Dominum de cælis | 216 321
+>> 150 Laudate Dominum in sanctis ejus | 207 322 406
+>> 116 Laudate Dominum, omnes gentes | 321 408
+>> 146 Laudate Dominum quoniam bonus | 304 467
+>> 112 Laudate, pueri, Dominum | 213 443
+>> 120 Levavi oculos meos | 163 259
+
+>> 47 Magnus Dominus, et laudabilis nimis | 529
+>> 56 Miserere mei, Deus, miserere mei | 486
+>> 50 Miserere mei, Deus, secundum magnam misericordiam tuam | 72 100 147 202 266 485
+
+>> 126 Nisi Dominus | 255
+
+>> 83 Quam dilecta | 253
+>> 41 Quemadmodum | 23 194
+>> 90 Qui habitat | 118
+
+>> 64 Te decet hymnus, Deus, in Sion | 204 403
+
+>> 12 Usquequo, Domine | 353
+
+>> 94 Venite, exsultemus | 172
+>> 5 Verba mea auribus | 175
+
+---
+
+@part V | @part INDEX CANTICORUM {#index-canticorum}
+
+>> Benedicite, omnia opera Domini, Domino. — <Canticum trium puerorum> | 218=benedicite-p218
+>> Benedictus Dominus, Deus Israel. — <Canticum Zachariæ> | 157=benedictus-p157 209=benedictus-p209 469=benedictus-p469 491=benedictus-p491 496=benedictus-p496
+>> Ego dixi: In dimidio dierum meorum. — <Canticum Ezechiæ> | 206=canticum-ezechiae
+>> Magnificat. — <Canticum B. Mariæ Virg.> | 166=magnificat-p166 397=magnificat-p397 470=magnificat-p470
+
+---
+
+@part VI | @part INDEX HYMNORUM {#index-hymnorum}
+
+>> Æterne Rex altissime | 302=aeterne-rex-altissime
+>> Pange, lingua, gloriosi | 298=pange-lingua
+>> Sacris sollemniis | 299=sacris-sollemniis
+>> Salutis humanæ Sator | 301=salutis-humanae-sator
+>> Stabat Mater dolorosa | 510=stabat-mater-p510 514=stabat-mater-p514
+>> Tantum ergo | 303=tantum-ergo-p303
+>> Te Deum laudamus (Hymnus Ambrosianus) | 316=te-deum 473=te-deum-p473 511=te-deum-p511 515=te-deum-p515
+{{612}}>> Ut queant laxis resonare fibris | 401=ut-queant-laxis
+>> Veni, Creator Spiritus | 412=veni-creator-p412 506=veni-creator-p506
+>> Verbum supernum | 300=verbum-supernum
+>> Vexilla Regis prodeunt | 509=vexilla-regis
+
+---
+
+@part VII | @part INDEX SYMBOLORUM {#index-symbolorum}
+
+>> Credo in Deum. — <Symbolum Apostolorum> | 16=credo-parvulorum 36=credo-p36 44=credo-p44 59=credo-supplendi
+>> Quicumque vult salvus esse. — <Symbolum S. Athanasii> | 345=symbolum-athanasianum
+
+---
+
+@part VIII | @part INDEX LITANIARUM {#index-litaniarum}
+
+>> Sanctorum | 104=litaniae-sanctorum 461=litaniae-vigiliae-epiphaniae
+>> Sanctorum in Ordine commendationis animæ | 124=litaniae-commendationis
+>> Sanctorum in Expositione XL Horarum | 377=app-litaniae-xl-horarum
+>> Sanctorum pro benedictione aquæ in Vigilia Epiphaniæ Domini | 461=litaniae-vigiliae-epiphaniae
+>> Sanctissimi Nominis Jesu | 325=t10-c1
+>> De Sacro Corde Jesu | 327=t10-c2
+>> Lauretanæ B. Mariæ Virg. | 329=t10-c3
+>> De S. Joseph | 331=t10-c4
+
+---
+
+@part IX | @part INDEX BENEDICTIONUM ALPHABETICUS {#index-benedictionum-alphabeticus}
+
+<Benedictiones Romano Pontifici reservatæ littera R, benedictiones autem Ordinario reservatæ littera r notantur.>
+
+@section A
+
+>> Absolutio generalis pro Regularibus R | 276=absolutio-generalis-pro-regularibus
+>> Absolutio generalis pro Tertiariis sæcularibus R | 278=benedictio-pro-tertiariis 505=app-br-2-5
+>> Absolutio generalis in articulo mortis | 121=t5-c6 276=t8-c33
+>> Adulti ægrotantis | 436
+>> Adultorum ægrotantium | 437
+>> Aërio itineri destinatæ (machinæ) | 423
+>> Æris pro campana conflanda | 408
+>> Agni | 243
+>> Agrorum et populorum R | 268
+>> Alpium vel camporum vel pascuorum | 432
+>> Altarium exsecratorum consecratio r | 385=app-altaria-exsecrata-1 386=app-altaria-exsecrata-2
+{{613}}>> Animalium | 456
+>> Animalium gravi infirmitate laborantium | 457 458
+>> Animalia nociva (contra) r | 498
+>> Anuli nuptialis | 225=benedictio-anuli-nuptialis
+>> Anuli S. Joseph R | 564
+>> Apostolica benedictio in articulo mortis | 121=t5-c6 276=t8-c33
+>> Apostolica benedictio super populum R | 274=t8-c32 276=t8-c33
+>> Apostolica benedictio in fine contionum | 504
+>> Apum | 454
+>> Aquæ idest Ordo ad faciendam aquam benedictam | 232
+>> Aquæ baptismalis extra pervigilium Paschæ et Pentecostes | 63
+>> Aquæ baptismalis per formulam breviorem R | 367=app-benedictio-fontis
+>> Aquæ in Festo S. Blasii Ep. et Mart. | 400
+>> Aquæ in Festo sacr. Lanceæ et Clavorum Domini R | 582
+>> Aquæ in honorem B. Mariæ Virg. et S. Torelli Conf. R | 567
+>> Aquæ in honorem S. Adelhaidis Virg. R | 591
+>> Aquæ in honorem S. Alberti Conf. R | 575
+>> Aquæ in honorem S. Huberti Ep. R | 584
+>> Aquæ in honorem S. Ignatii Conf. R | 576
+>> Aquæ in honorem S. Machuti Ep. R | 589
+>> Aquæ in honorem S. Petri Mart. R | 567
+>> Aquæ in honorem S. Raymundi Nonnati R | 571
+>> Aquæ in honorem S. Vincentii Ferrerii R | 569
+>> Aquæ in honorem S. Vincentii a Paulo R | 577
+>> Aquæ in honorem S. Willibrordi Ep. R | 583
+>> Aquæ in Vigilia Epiphaniæ Domini r | 461=app-br-1-1
+>> Aquarum inundationes (contra) | 434
+>> Archivi | 411
+>> Armentorum | 455
+>> Auri in Festo Epiphaniæ | 396
+>> Avenæ pro animalibus | 458=app-bnr-68
+
+@section B
+
+>> Bibliothecæ | 410
+>> Bombycum | 455
+>> Bruchos (contra) r | 498
+>> Butyri vel casei | 453
+
+@section C
+
+>> Campanæ, quæ ad usum ecclesiæ benedictæ vel oratorii inserviat r | 484
+>> Campanæ, quæ tamen ad usum ecclesiæ vel oratorii non inserviat r | 490
+>> Camporum vel alpium vel pascuorum | 432
+>> Candelarum | 234
+>> Candelarum in Festo S. Blasii Ep. et Mart. | 399
+>> Candelarum in honorem S. Raymundi Nonnati R | 573
+>> Candelarum Societatis Sacratissimi Rosarii R | 562
+>> Capsarum pro Reliquiis Sanctorum includendis r | 483
+>> Casei vel butyri | 453
+>> Cerevisiæ | 452
+>> Chordæ in honorem S. Francisci Assisiensis R | 552
+>> Cincturæ in honorem B. Mariæ Virg. R | 550
+{{614}}>> Cinguli in honorem Domini nostri Jesu Christi | 449
+>> Cinguli B. Mariæ Virg. vel alicujus Sancti canonizati | 449
+>> Cinguli S. Joseph Sponsi B. Mariæ Virg. R | 500
+>> Cinguli S. Francisci de Paula R | 553
+>> Cinguli S. Philumenæ Virg. et Mart. R | 581
+>> Cinguli S. Thomæ Aquinatis R | 554
+>> Clericalis habitus r | 499
+>> Cœmeterii novi r | 264
+>> Cœmeterii violati reconciliatio | 265
+>> Comestibilis cujuscumque | 245
+>> Conjugum extra Missam R | 383=app-matrimonium-1 384=app-matrimonium-2
+>> Coronæ Domini R | 558
+>> Coronæ Domini pro agonizantibus R | 546=benedictio-coronae-pro-agonizantibus
+>> Coronæ Sacratissimi Rosarii B. Mariæ Virg. R | 560 561
+>> Coronæ B. Mariæ Virg. pro cincturatis R | 551=benedictio-coronae-cincturatorum
+>> Coronæ Septem Dolorum B. Mariæ Virg. R | 525 526
+>> Coronæ S. Birgittæ R | 563
+>> Coronæ S. Joseph R | 564
+>> Coronæ pretiosissimi Sanguinis R | 559
+>> Coronæ Ssmæ Trinitatis R | 518
+>> Corporalis et pallæ r | 249
+>> Cretæ in Festo Epiphaniæ | 397
+>> Crucis r | 250
+>> Crucis per formulam sollemniorem r | 478
+>> Crucium in agris, vineis, etc., plantandarum | 400
+>> Crucium lignearum pro erigendis Stationibus Viæ Crucis R | 508=benedictio-crucium-viae-crucis
+>> Crucium parvarum rubri coloris pro scapularibus R | 545=benedictio-parvarum-crucium
+>> Currus seu vehiculi | 423
+>> Curruum et viæ ferreæ | 422
+>> Curruum et viæ ferreæ per formulam sollemniorem r | 494
+
+@section D
+
+>> Deprecatoria benedictio contra mures, locustas, bruchos, vermes et alia animalia nociva r | 498
+>> Domorum in Festo Epiphaniæ | 397=app-bnr-6
+>> Domorum in Sabbato Sancto et reliquo Tempore Paschali | 235
+>> Domorum extra Tempus Paschale | 236
+>> Domus | 237
+>> Domus scholaris | 411 412
+
+@section E
+
+>> Ecclesiæ novæ r | 257
+>> Ecclesiæ violatæ reconciliatio | 261
+>> Equorum | 456
+>> Esculentorum præsertim in Pascha | 243=t8-c13
+
+@section F
+
+>> Fontis | 425
+>> Fontis seu aquæ baptismalis extra pervigilium Paschæ et Pentec. | 63
+>> Fontis seu aquæ baptismalis per formulam breviorem R | 367=app-benedictio-fontis
+>> Fornacis calcariæ | 430
+>> Fornacis fusoriæ metallicæ vel coctoriæ laterum et tegularum | 431
+{{615}}>> Fructuum novorum | 245
+>> Fructuum in Festo S. Blasii Ep. et Mart. | 400
+>> Frugum et vinearum | 239
+>> Funiculorum et vittarum pretiosi Sanguinis R | 537
+
+@section H
+
+>> Habitus clericalis r | 499
+>> Herbarum in Festo Assumptionis B. Mariæ Virg. | 402
+>> Horrei seu segetum demessarum | 435
+
+@section I
+
+>> Ignis | 426
+>> Imaginis D. N. J. C. vel B. Mariæ Virg. vel alius Sancti r | 251
+>> Imaginum pro Via Crucis R | 508=benedictio-tabularum-viae-crucis
+>> Imaginum pro Via Matris Dolorosæ R | 513=benedictio-tabularum-viae-matris
+>> Indumentorum sacerdotalium r | 247
+>> Infantis | 441
+>> Infirmorum adultorum | 436 437
+>> Infirmorum puerorum | 445
+>> Infirmorum cum ligno S. Crucis seu signum S. Mauri Abb. R | 565
+>> Inundationes aquarum (contra) | 434
+>> Instrumentorum organi in ecclesia | 406
+
+@section L
+
+>> Lapidis primarii pro ecclesia ædificanda r | 252
+>> Lapidis primarii pro quocumque ædificio | 418
+>> Laridi | 453
+>> Lecticæ pro infirmis | 450
+>> Librariæ officinæ et machinæ typographicæ<!-- sic: pag. 623, pro 409 --> | 623=app-bnr-17
+>> Liliorum in Festo S. Antonii Patavini R | 502
+>> Linteaminum altaris r | 248
+>> Linteaminum pro infirmis | 450
+>> Loci | 237
+>> Locustas (contra) r | 498
+
+@section M
+
+>> Machinæ ad excitandam lucem electricam r | 496
+>> Machinæ ad exstinguendum incendium | 427
+>> Machinæ itineri aërio destinatæ | 423
+>> Machinæ typographicæ | 409
+>> Mapparum altaris r | 248
+>> Medicinæ cujuscumque | 452
+>> Metalli pro campana, dum ære conflatur | 408
+>> Mulieris prægnantis in periculis partus | 439
+>> Mulieris post partum | 227
+>> Mures (contra) r | 498
+>> Myrrhæ in Festo Epiphaniæ | 396
+
+@section N
+
+>> Navis | 238
+>> Navis piscatoriæ | 418
+{{616}}>> Numismatis B. Mariæ Virg. immaculatæ, vulgo Médaille miraculeuse R | 554
+>> Numismatum S. Benedicti R | 556 558
+>> Nuptialis extra Missam R | 383=app-matrimonium-1 384=app-matrimonium-2
+
+@section O
+
+>> Officinæ librariæ et machinæ typographicæ | 409
+>> Olei | 246
+>> Olei in honorem S. Serapionis Mart. R | 573
+>> Omnis rei, seu ad omnia | 460
+>> Oratorii publici r | 257
+>> Oratorii privati seu domestici | 408
+>> Organi in ecclesia | 406
+>> Ornamentorum sacrorum in genere r | 484
+>> Ostensorii seu tabernaculi pro Ssmo Sacramento exponendo r | 250 482
+>> Ovorum | 244
+
+@section P
+
+>> Pallæ et corporalis r | 249
+>> Palmarum in Festo S. Petri Mart. R | 568
+>> Panis | 244 245
+>> Panis et placentarum | 452
+>> Panis in Festo S. Blasii Ep. et Mart. | 400
+>> Panis in honorem S. Adelhaidis Virg. R | 591
+>> Panis in honorem S. Huberti Ep. R | 584
+>> Panis in honorem S. Machuti Ep. R | 589
+>> Papalis benedictio in articulo mortis | 121=t5-c6 276=t8-c33
+>> Papalis benedictio super populum R | 274=t8-c32 276=t8-c33
+>> Papalis benedictio in fine contionum R | 504
+>> Papalis benedictio pro Regularibus R | 276=absolutio-generalis-pro-regularibus
+>> Papalis benedictio pro Tertiariis sæcularibus R | 278=benedictio-pro-tertiariis 505=app-br-2-5
+>> Paramentorum sacerdotalium r | 247
+>> Pascuorum vel camporum vel alpium | 432
+>> Pecorum et armentorum | 455
+>> Peregrinorum ad loca sancta prodeuntium | 239
+>> Peregrinorum post reditum | 242
+>> Peregrinorum ægrotantium | 438
+>> Personæ in honorem B. Mariæ Virg. sub tit. „Auxilium Christianorum“ R | 582
+>> Pistrini | 435
+>> Placentarum | 452
+>> Pontis | 425
+>> Populi cum aqua benedicta, diebus Dominicis | 391
+>> Populi apostolica benedictio R | 274=t8-c32 276=t8-c33
+>> Populi apostolica benedictio in fine contionum R | 504
+>> Populorum et agrorum R | 268
+>> Primarii lapidis pro ecclesia ædificanda r | 252
+>> Primarii lapidis pro quocumque ædificio | 418
+>> Pueri ad obtinendam super ipsum misericordiam Dei | 442
+>> Puerorum cum præsertim in ecclesia præsentantur | 443
+>> Puerorum ægrotantium | 445
+>> Puerorum et puellarum in Festis piæ Unionis a S. Infantia nuncupatæ R | 503
+>> Putei | 426
+>> Pyxidis seu vasculi pro Ssma Eucharistia conservanda r | 250
+
+{{617}}@section R
+
+>> Ramorum in Festo S. Petri Mart. R | 568
+>> Reconciliatio cœmeterii violati | 265
+>> Reconciliatio ecclesiæ violatæ | 261
+>> Rei cujuscumque, seu ad omnia | 460
+>> Rogi extra ecclesiam in Vigilia Nativitatis S. Joannis Baptistæ | 401
+>> Rosarum Societatis Sacratissimi Rosarii R | 561
+
+@section S
+
+>> Salis pro animalibus | 458=app-bnr-68
+>> Salis in honorem S. Huberti Ep. R | 584
+>> Scapularis sacri Cordis Jesu R | 539
+>> Scapularis immaculati Cordis B. Mariæ Virg. R | 540
+>> Scapularis sacrorum Cordium Jesu et Mariæ R | 541
+>> Scapularis Crucis et Passionis D. N. J. C. R | 519
+>> Scapularis Passionis et Cordis D. N. J. C. atque Cordis B. Mariæ V. immaculatæ R | 521
+>> Scapularis S. Joseph Sponsi B. Mariæ Virg. R | 549 580
+>> Scapularis B. Mariæ Virg. de Bono Consilio R | 548
+>> Scapularis B. Mariæ Virg. immaculatæ R | 522
+>> Scapularis B. Mariæ Virg. de Mercede R | 542 544
+>> Scapularis B. Mariæ Virg. de Monte Carmelo R | 526 529 533
+>> Scapularis B. Mariæ Virg. sub tit. „Salus infirmorum“ R | 545
+>> Scapularis B. Mariæ Virg. Septem Dolorum R | 524
+>> Scapularis S. Michaelis Archangeli R | 579
+>> Scapularis pretiosi Sanguinis R | 536
+>> Scapularis Ssmæ Trinitatis<!-- sic: pag. 518, pro 517 --> R | 518=app-bp-3
+>> Scapularium quinque Ssmæ Trinitatis, Passionis D. N. J. C., immaculatæ Conceptionis, Septem Dolorum et Montis Carmeli R | 534
+>> Scholaris domus | 411 412
+>> Segetum demessarum | 435
+>> Segetum in Festo Nativitatis B. Mariæ Virg. | 405
+>> Seismographi | 429
+>> Seminum | 431
+>> Seminum in Festo Nativitatis B. Mariæ Virg. | 405
+>> Signum S. Mauri Abbat. | 565
+>> Stabuli equorum, boum aliorumve armentorum | 459
+>> Stationum Viæ Crucis R | 506
+>> Stationum Viæ Matris Dolorosæ R | 512
+
+@section T
+
+>> Tabernaculi seu vasculi pro Ssma Eucharistia conservanda r | 250
+>> Tabernaculi seu ostensorii pro Ssmo Sacramento exponendo r | 250 482
+>> Tabularum pictarum Viæ Crucis R | 508=benedictio-tabularum-viae-crucis
+>> Tabularum pictarum Viæ Matris Dolorosæ R | 513=benedictio-tabularum-viae-matris
+>> Telegraphi r | 491
+>> Thalami | 238
+>> Thuris in Festo Epiphaniæ | 396
+>> Tobalearum altaris r | 248
+>> Trisagiorum Ssmæ Trinitatis R | 518
+>> Typographicæ machinæ et Officinæ librariæ | 409
+
+{{618}}@section U
+
+>> Uvarum | 434
+
+@section V
+
+>> Vasculi pro Ssma Eucharistia conservanda | 250
+>> Vasorum sacrorum in genere r | 484
+>> Vasorum sacrorum pro sacris Oleis includendis r | 483
+>> Vehiculi seu currus | 423
+>> Vermes (contra) r | 498
+>> Vestis clericalis r | 499
+>> Vestis in honorem B. Mariæ Virg. | 448
+>> Vestis in honorem B. Mariæ Virg. vel alicujus Sancti canonizati | 448
+>> Vestis votivæ pretiosi Sanguinis R | 538
+>> Vexilli processionalis cujuslibet Societatis | 407
+>> Viæ Crucis R | 506
+>> Viæ Matris Dolorosæ R | 512
+>> Viæ ferreæ et curruum | 422
+>> Viæ ferreæ et curruum per formulam sollemniorem r | 494
+>> Vinearum et frugum | 239
+>> Vini in Festo S. Blasii Ep. et Mart. | 400
+>> Vini in Festo S. Joannis Ap. et Evang. | 393
+>> Vini pro infirmis | 451
+>> Vittarum et funiculorum pretiosi Sanguinis R | 537
+>> Volucrum | 454
