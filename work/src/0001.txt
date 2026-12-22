@@ -1,0 +1,227 @@
+
+:file 00-praefatio
+
+{{1}}@title RITUALE ROMANUM
+
+{{2}}Significatio libri *non* ligati:
+Rituale 6a
+
+Made in Germany
+
+{{3}}@title RITUALE ROMANUM {#rituale-romanum}
+@subtitle PAULI V PONTIFICIS MAXIMI JUSSU EDITUM
+@subtitle ALIORUMQUE PONTIFICUM CURA RECOGNITUM
+@subtitle ATQUE AUCTORITATE SSMI D. N. PII PAPÆ XI
+@subtitle AD NORMAM CODICIS JURIS CANONICI ACCOMMODATUM
+@edition EDITIO PRIMA JUXTA TYPICAM
+
+!img insigne-pii-xi Insigne Pii Papæ XI
+
+::: center
+1925
+RATISBONÆ
+SUMPTIBUS ET TYPIS FRIDERICI PUSTET
+S. SEDIS APOSTOLICÆ ET S. RITUUM CONGREG. TYPOGRAPHI
+:::
+
+{{4}}@title DECRETUM {#decretum}
+@subtitle NOVAM RITUALIS ROMANI EDITIONEM APPROBANS
+
+^Hanc Ritualis Romani Vaticanam editionem, diligenter revisam, emendatam et auctam ad normam Codicis Juris Canonici, Rubricarum Missalis Romani atque Decretorum Apostolicæ Sedis, Sanctissimus Dominus noster Pius Papa XI, referente infrascripto Cardinali Sacræ Rituum Congregationi Præfecto, ratam habuit et approbavit, atque uti typicam habendam esse decrevit, cui futuræ editiones ejusdem Ritualis Romani conformandæ erunt. Contrariis non obstantibus quibuscumque.
+
+Die 10 Junii 1925
+
+::: right
+✠ A. Card. Vico, Ep. Portuensis et S. Rufinæ,
+S. R. C. Præfectus
+:::
+
+(L. ✠ S.)
+
+::: right
+Alexander Verde, Secretarius.
+:::
+
+{{5}}!img insigne-antonii-ep-ratisbonensis Insigne Antonii Episcopi Ratisbonensis
+
+@title ANTONIUS {#approbatio-ordinarii}
+@subtitle DIVINA MISERATIONE ET SEDIS APOSTOLICÆ GRATIA EPISCOPUS RATISBONENSIS
+@subtitle SS. D. N. PII XI SOLIO PONTIFICIO ASSISTENS COMES ROMANUS
+@subtitle OMNIBUS HAS LITTERAS VISURIS SALUTEM ET BENEDICTIONEM A DOMINO
+
+^Cum censoris Nostri testimonio certiores facti simus, præsentem editionem Ritualis Romani, quam dilectus filius Noster Fridericus Pustet, Sanctæ Sedis Apostolicæ et Sacrorum Rituum Congregationis typographus, in forma, quam vocant 12º, præparavit et nitidissime exornavit, plane concordare cum editione typica Ritualis Romani Vaticana, die 10 Junii 1925 approbata, Nos, ad normam Canonis 1390 Cod. jur. can., hanc editionem primam juxta typicam libentissime adprobamus evulgandique licentiam impertimur.
+
+Ratisbonæ, die 4 Octobris 1925
+
+::: right
+✠ Antonius,
+Episcopus Ratisbonensis. <!-- manu scriptum: facsimile signature -->
+:::
+
+{{6}}@title PAULI PAPÆ V CONSTITUTIO APOSTOLICA {#constitutio-pauli-v}
+@subtitle DE RITUALIS ROMANI EDITIONE
+
+@title PAULUS PAPA V
+@subtitle AD PERPETUAM REI MEMORIAM
+
+^Apostolicæ Sedi per abundantiam Divinæ gratiæ, nullis suffragantibus meritis, præpositi, Nostræ sollicitudinis esse intelligimus, super universam Domum Dei ita invigilando intendere, ut opportunis in dies magis rationibus provideatur, quo sicut admonet Apostolus, omnia in ea honeste, et secundum ordinem fiant, præcipue vero quæ pertinent ad Ecclesiæ Dei Sacramentorum administrationem, in qua religiose observari Apostolicis traditionibus et Ss. Patrum decretis constitutos ritus et cæremonias pro Nostri officii debito curare omnino tenemur. Quamobrem fel. rec. Pius Papa V Prædecessor Noster, hujus Nostri tunc Sui officii memor, ad restituendam sacrorum rituum observationem in sacrosancto Missæ sacrificio, divinoque Officio, et simul ut Catholica Ecclesia in fidei unitate, ac sub uno visibili capite B. Petri successore Romano Pontifice congregata, unum psallendi et orandi ordinem, quantum cum Domino poterit, teneret, Breviarium primum, et deinde Missale Romanum, multo studio et diligentia elaborata, pastorali providentia edenda censuit. Cujus vestigia eodem sapientiæ spiritu secutus similis memoriæ Clemens Papa VIII etiam Prædecessor Noster, non solum Episcopis et inferioribus Ecclesiæ Prælatis accurate restitutum Pontificale dedit, sed etiam complures alias in Cathedralibus et inferioribus Ecclesiis cæremonias promulgato Cæremoniali ordinavit. His ita constitutis, restabat, ut uno etiam volumine comprehensi, sacri et sinceri Catholicæ Ecclesiæ ritus, qui in Sacramentorum administratione, aliisque ecclesiasticis functionibus servari debent ab iis, qui curam animarum gerunt, Apostolicæ Sedis auctoritate prodirent, ad cujus voluminis præscriptum, in tanta Ritualium multitudine, sua illi ministeria tamquam ad publicam et obsignatam normam peragerent, unoque ac fideli ductu inoffenso pede ambularent cum consensu. Quod sane jampridem agitatum negotium, postquam Generalium Conciliorum græce latineque divina gratia editorum opus morari desivit, sollicite urgere Nostri muneris esse existimavimus. Ut autem recte et ordine, ut par erat, res ageretur, {{7}}nonnullis ex Venerabilibus Fratribus Nostris S. R. E. Cardinalibus pietate, doctrina et prudentia præstantibus, eam demandavimus, qui cum consilio eruditorum virorum, variisque præsertim antiquis, et, quæ circumferuntur, Ritualibus consultis, eoque in primis, quod vir singulari pietatis zelo et doctrina bonæ memoriæ Julius Antonius S. R. E. Cardinalis S. Severinæ nuncupatus, longo studio, multaque industria et labore plenissimum composuerat, rebusque omnibus mature consideratis, demum divina aspirante clementia, quanta oportuit brevitate, Rituale confecerunt. In quo cum receptos et approbatos Catholicæ Ecclesiæ ritus suo ordine digestos conspexerimus, illud sub nomine Ritualis Romani merito edendum publico Ecclesiæ Dei bono judicavimus. Quapropter hortamur in Domino Venerabiles Fratres Patriarchas, Archiepiscopos, Episcopos, et dilectos Filios eorum Vicarios, nec non Abbates, Parochos universos, ubique locorum exsistentes, et alios, ad quos spectat, ut in posterum tamquam Ecclesiæ Romanæ filii, ejusdem Ecclesiæ omnium matris et magistræ auctoritate constituto Rituali in sacris functionibus utantur, et in re tanti momenti, quæ Catholica Ecclesia, et ab ea probatus usus antiquitatis statuit, inviolate observent.
+
+Datum Romæ apud S. Mariam Majorem sub Annulo Piscatoris, die XVII Junii MDCXIV, Pontificatus Nostri Anno X.
+
+::: right
+S. Cobellutius.
+:::
+
+{{8}}!img plate-0008 Descensus Spiritus Sancti. Dedit Dñs Moysi duas tabulas testimonii lapideas. Ex. 31, 18. — Ut tempus affuit, quo sol refulsit, accensus est ignis. 2. Mach. 1, 22.
+
+:file 01-titulus-i
+
+{{9}}!img head-0009 Christus Apostolos mittit: Euntes in mundum universum prædicate Evangelium omni creaturæ.
+
+@part RITUALE ROMANUM
+
+@titulus TITULUS I
+@caput CAPUT UNICUM
+@title DE IIS QUÆ IN ADMINISTRATIONE SACRAMENTORUM GENERALITER SERVANDA SUNT
+
+^Ut ea, quæ ex antiquis catholicæ Ecclesiæ institutis, et sacrorum Canonum, Summorumque Pontificum Decretis, de Sacramentorum ritibus ac cæremoniis hoc libro præscribuntur, qua par est diligentia ac religione custodiantur, et ubique fideliter observentur; illud ante omnia scire, et observare convenit, quod Sacrosancta Tridentina Synodus *Sess. VII, Can. XIII,* de iis ritibus decrevit in hæc verba:
+
+2 *Si quis dixerit, receptos et approbatos Ecclesiæ Catholicæ ritus in sollemni Sacramentorum administratione adhiberi consuetos, aut contemni, aut sine peccato a Ministris pro libito omitti, aut in novos alios per quemcumque Ecclesiarum Pastorem mutari posse: anathema sit.*
+
+3 Cum igitur in Ecclesia Dei nihil sanctius, aut utilius, nihilque excellentius, aut magis divinum habeatur, quam Sacramenta ad humani generis salutem a Christo Domino instituta, Parochus, vel quivis alius Sacerdos, ad quem eorum administratio pertinet, meminisse in primis debet, se sancta {{10}}tractare, atque omni fere temporis momento ad tam sanctæ administrationis officium paratum esse oportere.
+
+4 Quamobrem illud perpetuo curabit, ut integre, caste, pieque vitam agat; nam etsi Sacramenta ab impuris coinquinari non possint, neque a pravis Ministris eorum effectus impediri: impure tamen et indigne ea ministrantes, in æternæ mortis reatum incurrunt. Sacerdos ergo, si sit peccati mortalis sibi conscius (quod absit), ad Sacramentorum administrationem ne audeat accedere, nisi prius corde pæniteat; sed si habeat copiam Confessarii, et temporis locique ratio ferat, convenit confiteri.
+
+5 Quacumque diei ac noctis hora ad Sacramenta ministranda vocabitur, nullam officio suo præstando (præsertim si necessitas urgeat) moram interponat. Ac propterea populum sæpe, prout sese offeret occasio, præmonebit, ut, cum sacro ministerio opus erit, se quamprimum advocet, nulla temporis, aut cujuscumque incommodi habita ratione.
+
+6 Ipse vero, antequam ad hujusmodi administrationem accedat, paululum, si opportunitas dabitur, orationi, et sacræ rei, quam acturus est, meditationi vacabit, atque ordinem ministrandi, et cæremonias pro temporis spatio prævidebit et perleget.
+
+7 In omni Sacramentorum administratione superpelliceo sit indutus, et desuper stola ejus coloris, quem Sacramenti ritus exposcit; nisi in Sacramento Pænitentiæ ministrando occasio, vel consuetudo, vel locus interdum aliter suadeat.
+
+8 Adhibebit quoque unum saltem, si habeat, vel plures Clericos, prout loci et Sacramenti ratio postulabit, decenti habitu, et superpelliceo pariter indutos.
+
+9 Curabit etiam, ut sacra supellex, vestes, ornamenta, linteamina, et vasa ministerii integra, nitidaque sint et munda.
+
+10 In Sacramentorum administratione eorum virtutem, usum, ac utilitatem, et cæremoniarum significationes, ut Concilium Tridentinum præcipit, ex sanctorum Patrum et Catechismi Romani doctrina, ubi commode fieri potest, diligenter explicabit.
+
+11 Dum Sacramentum aliquod ministrat, singula verba, quæ ad illius formam et ministerium pertinent, attente, distincte, et pie, atque clara voce pronuntiabit. Similiter et alias orationes et preces devote ac religiose dicet; nec memoriæ, quæ plerumque labitur, facile confidet, sed omnia recitabit ex libro. Reliquas præterea cæremonias ac ritus ita decenter, gravique actione peraget, ut adstantes ad cælestium rerum cogitationem erigat, et attentos reddat.
+
+12 Ad ministrandum procedens, rei, quam tractaturus est, intentus sit, nec de iis, quæ ad ipsam non pertinent, quidquam cum alio colloquatur; in ipsaque administratione actua{{11}}lem attentionem habere studeat, vel saltem virtualem, cum intentione faciendi, quod in eo facit Ecclesia.
+
+13 Illud porro diligenter caveat, ne in Sacramentorum administratione aliquid, quavis de causa vel occasione, directe vel indirecte, exigat, aut petat; sed ea gratis ministret, et ab omni simoniæ, atque avaritiæ suspicione, nedum crimine, longissime absit. Si quid vero nomine eleemosynæ, aut devotionis studio, peracto jam Sacramento, sponte a fidelibus offeratur, id licite pro consuetudine locorum accipere poterit, nisi aliter Episcopo videatur. Licet tamen exigere aut petere oblationes seu taxas quæ a Concilio provinciali aut a conventu Episcoporum provinciæ fuerint præfinitæ et ab Apostolica Sede approbatæ. Gratuitum vero ministerium ne deneget Parochus iis qui solvendo pares non sunt.
+
+14 Vetitum est Sacramenta Ecclesiæ ministrare hæreticis aut schismaticis, etiam bona fide errantibus eaque petentibus, nisi prius, erroribus rejectis, Ecclesiæ reconciliati fuerint.
+
+15 Omnes autem, qui Sacramenta suscipiunt, loco et tempore opportuno monebit, ut, remoto inani colloquio, et habitu actuque indecenti, pie ac devote Sacramentis intersint, et ea, qua par est, reverentia suscipiant.
+
+16 Librum hunc Ritualem (ubi opus erit) semper cum ministrabit, secum habebit, ritusque et cæremonias in eo præscriptas diligenter servabit.
+
+17 Ceterum illorum tantum Sacramentorum, quorum administratio ad Parochos pertinet, ritus hoc opere præscribuntur, cujusmodi sunt Baptismus, Pænitentia, Eucharistia, Extrema Unctio, et Matrimonium. Reliqua vero duo Sacramenta, Confirmationis et Ordinis, cum propria sint Episcoporum, ritus suos habent in Pontificali præscriptos. Et ea, quæ de iis, atque aliis Sacramentis scire, servare, et docere Parochi debent, cum ex aliis libris, tum præcipue ex Catechismo Romano et Codice Juris Canonici sumi possunt. Siquidem hic de iis fere tantum agere instituti operis ratio postulat, quæ ad ipsorum quinque Sacramentorum ritus pertinent.
+
+18 Postremo quisquis Sacramenta administrare tenetur, habeat libros necessarios ad officium suum pertinentes, eosque præsertim, in quibus variarum parochialium functionum notæ ad futuram rei memoriam describuntur, ut {ad finem hujus Ritualis|t12} habetur.
+
+:file 02-titulus-ii
+
+{{12}}!img plate-0012 Baptismus Christi. Faciamus hominem ad imag. et simil. nostr. G. 1. — Sanctus. Is. 6. — Ego sum. Ex. 3. — Ecce Agnus Dei. — Verbo Domini. Ps. 32. — Benedicat. Ps. 66. — Cumque elevasset oculos, apparuerunt ei… Gen. 18.
+
+{{13}}!img head-0013 Baptismus eunuchi a Philippo
+
+@titulus TITULUS II
+@caput CAPUT 1
+@title DE SACRAMENTO BAPTISMI RITE ADMINISTRANDO
+
+^Sacrum Baptisma, christianæ religionis et æternæ vitæ janua, quod inter alia novæ Legis Sacramenta a Christo instituta primum tenet locum, omnibus in re vel saltem in voto necessarium esse ad salutem, ipsa Veritas testatur illis verbis: *Nisi quis renatus fuerit ex aqua et Spiritu Sancto, non potest introire in regnum Dei. (Joann. 3, 5.)* Itaque summa ad illud opportune, riteque administrandum ac suscipiendum diligentia adhibenda est.
+
+2 Cum autem ad hoc Sacramentum conferendum alia sint de jure divino absolute necessaria, ut materia, forma, minister; alia ad illius sollemnitatem pertineant, ut ritus, ac cæremoniæ, quas ex Apostolica et antiquissima traditione acceptas et approbatas, nisi necessitatis causa, omittere non licet; de iis aliqua præmonenda sunt, ut sacrum hoc ministerium rite et sancte peragatur.
+
+3 Cum Baptismus ministratur servatis omnibus ritibus et cæremoniis quæ in hoc Rituali libro præcipiuntur, appellatur *sollemnis;* secus, *non sollemnis* seu *privatus.*
+
+@section De materia Baptismi
+
+4 ^Primum, intellegat Parochus, cum hujus Sacramenti materia sit aqua vera ac naturalis, nullum alium liquorem ad id adhiberi posse.
+
+5 Aqua vero sollemnis Baptismi sit eo anno benedicta in pervigilio Paschatis vel Pentecostes, quæ in fonte mundo nitida {{14}}et pura diligenter conservetur; et hæc, quando nova benedicenda est, in ecclesiæ, vel potius Baptisterii sacrarium effundatur.
+
+6 Si aqua benedicta in Baptisterio adeo sit imminuta, ut minus videatur sufficere, alia non benedicta admisceatur, etiam iterato, minore tamen copia. Si vero corrupta fuerit, aut effluxerit, aut quovis modo defecerit, Parochus in fontem bene mundatum ac nitidum, recentem aquam infundat, eamque benedicat ex formula, quæ {infra præscribitur|t2-c8}.
+
+7 Sed si aqua conglaciata sit, curetur, ut liquefiat: sin autem ex parte congelata sit, aut nimium frigida, poterit parum aquæ naturalis non benedictæ calefacere, et admiscere aquæ baptismali in vasculo ad id parato, et ea tepefacta ad baptizandum uti, ne noceat infantulo.
+
+@section De forma Baptismi
+
+8 ^Quoniam Baptismi forma his verbis expressa: =Ego te baptízo in nómine Patris, et Fílii, et Spíritus Sancti,= omnino necessaria est; ideo eam nullo modo licet mutare, sed eadem verba uno et eodem tempore, quo fit ablutio, pronuntianda sunt.
+
+9 Latinus Presbyter latina forma semper utatur. Cum Baptismum absolute iterare nullo modo liceat, si quis sub condicione (de quo infra) sit baptizandus, ea condicio explicanda est hoc modo: =Si non es baptizátus, ego te baptízo in nómine Patris, etc.= Hac tamen condicionali forma non passim aut leviter uti licet, sed prudenter; et ubi, re diligenter pervestigata, prudens dubium exsistat, num revera vel num valide Sacramentum Baptismi collatum fuerit.
+
+10 Licet Baptismus conferri valide possit aut per infusionem aquæ, aut per immersionem, aut per aspersionem; primus tamen, vel secundus modus, aut mixtus ex utroque, qui magis sit in usu, pro Ecclesiarum consuetudine retineatur; ita ut trina ablutione caput baptizandi perfundatur, vel immergatur in modum crucis uno et eodem tempore, quo verba proferuntur, et idem sit aquam adhibens et verba pronuntians.
+
+11 Ubi vero Baptismus fit per infusionem aquæ, cavendum est, ne aqua ex infantis capite in fontem, sed vel in sacrarium Baptisterii prope ipsum fontem exstructum defluat, aut in aliquo vase ad hunc usum parato recepta, in ipsius Baptisterii, vel in ecclesiæ sacrarium effundatur.
+
+@section De ministro Baptismi
+
+12 ^Minister ordinarius Baptismi sollemnis est Sacerdos; sed ejus collatio reservatur Parocho vel alii Sacerdoti de ejusdem Parochi vel Ordinarii loci licentia, quæ in casu necessitatis legitime præsumitur.
+
+{{15}}Etiam peregrinus a Parocho proprio in sua Parœcia sollemniter baptizetur, si id facile et sine mora fieri potest; secus peregrinum quilibet Parochus in suo territorio potest sollemniter baptizare.
+
+13 In alieno territorio nemini licet, sine debita licentia, Baptismum sollemnem conferre ne sui quidem loci incolis.
+
+14 Ubi parœciæ aut quasi-parœciæ nondum sunt constitutæ, statutorum peculiarium et receptarum consuetudinum ratio habenda est, ut constet cuinam Sacerdoti, præter Ordinarium, in universo territorio vel in ejus parte jus insit baptizandi.
+
+15 Extraordinarius Baptismi sollemnis minister est Diaconus; qui tamen sua potestate ne utatur sine loci Ordinarii vel Parochi licentia, justa de causa concedenda, quæ, ubi necessitas urgeat, legitime præsumitur.
+
+16 Baptismus non sollemnis, in mortis periculo, potest a quovis ministrari, servata debita materia, forma et intentione; quatenus vero fieri potest, adhibeantur duo testes vel saltem unus, quibus baptismi collatio probari possit.
+
+Si tamen adsit Sacerdos, Diacono præferatur, Diaconus Subdiacono, Clericus laico et vir feminæ, nisi pudoris gratia deceat feminam potius quam virum baptizare, vel nisi femina noverit melius formam et modum baptizandi.
+
+Patri aut matri suam prolem baptizare non licet, præterquam in mortis periculo, quando alius præsto non est, qui baptizet.
+
+17 Curet Parochus ut fideles, præsertim obstetrices, medici et chirurgi, rectum baptizandi modum pro casu necessitatis probe ediscant.
+
+18 Adultorum Baptismus, ubi commode fieri possit, ad loci Ordinarium deferatur, ut, si voluerit, ab eo vel ab ejus delegato sollemnius conferatur.
+
+@section De baptizandis parvulis
+
+19 ^Cum agitur de Baptismo:
+
+1º Parvulorum seu infantium nomine veniunt, qui nondum rationis usum adepti sunt, eisdemque accensentur amentes ab infantia, in quavis ætate constituti;
+
+2º Adulti autem censentur, qui rationis usu fruuntur; idque satis est ut suo quisque animi motu Baptismum petat et ad illum admittatur.
+
+20 Nemo in utero matris clausus baptizetur, donec probabilis spes sit ut rite editus baptizari possit.
+
+Si infans caput emiserit et periculum mortis immineat, baptizetur in capite; nec postea, si vivus evaserit, est iterum sub condicione baptizandus.
+
+{{16}}Si aliud membrum emiserit, in illo, si periculum immineat, baptizetur sub condicione; at tunc, si natus vixerit, est rursus sub condicione baptizandus.
+
+Si mater prægnans mortua fuerit, fetus ab iis ad quos spectat extractus, si certo vivat, baptizetur absolute; si dubie, sub condicione.
+
+Fetus, in utero baptizatus, post ortum denuo sub condicione baptizari debet.
+
+21 Curandum ut omnes fetus abortivi, quovis tempore editi, si certo vivant, baptizentur absolute; si dubie, sub condicione.
+
+22 Monstra et ostenta semper baptizentur saltem sub condicione: =Si tu es homo, ego te baptízo, etc.= In dubio autem unusne an plures sint homines, unus absolute baptizetur, ceteri sub condicione: =Si non es baptizátus, ego te baptízo, etc.=
+
+23 Infantes expositi et inventi nisi, re diligenter investigata, de eorum Baptismo constet, sub condicione baptizentur.
+
+24 Infans infidelium, etiam invitis parentibus, licite baptizatur, cum in eo versatur vitæ discrimine, ut prudenter prævideatur moriturus, antequam usum rationis attingat.
+
+Extra mortis periculum, dummodo catholicæ ejus educationi cautum sit, licite baptizatur:
+
+1º Si parentes vel tutores, aut saltem unus eorum, consentiant;
+
+2º Si parentes, idest pater, mater, avus, avia, vel tutores desint, aut jus in eum amiserint, vel illud exercere nullo pacto queant.
+
+25 Circa Baptismum infantium duorum hæreticorum aut schismaticorum, aut duorum catholicorum qui in apostasiam vel hæresim vel schisma prolapsi sint, generatim serventur normæ {in superiore rubrica|t2-c1-n24} constitutæ.
+
+@section De ritibus et cæremoniis Baptismi
+
+26 ^Baptismus sollemniter conferatur, salvo præscripto {rubr. num. 28|t2-c1-n28}.
+
+Loci Ordinarius potest, gravi et rationabili de causa, indulgere ut cæremoniæ præscriptæ pro Baptismo infantium adhibeantur in Baptismo adultorum.
+
+27 Proles ritu parentum baptizari debet.
+
+Si alter parentum pertineat ad ritum latinum, alter ad orientalem, proles ritu patris baptizetur, nisi aliud jure speciali cautum sit.
+
+Si unus tantum sit catholicus, proles hujus ritu baptizanda est.
+
+28 In mortis periculo Baptismum privatim conferre licet; et, si conferatur a ministro qui nec Sacerdos sit nec Diaconus, ea tantum ponantur, quæ sunt ad Baptismi validitatem neces
