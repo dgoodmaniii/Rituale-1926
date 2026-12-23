@@ -129,6 +129,7 @@
 \setlength\columnseprule{.3pt}
 \renewcommand\columnseprulecolor{\color{rubrum}}
 \setlength\multicolsep{2pt plus 1pt}
+\setlength\premulticols{0pt} % else a break between a heading and its psalm
 \NewDocumentEnvironment{psalmus}{}{\begin{multicols}{2}\parindent0pt }{\end{multicols}}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% indices
@@ -144,8 +145,8 @@
 % a plate: a page of its own, on the left, facing the text it belongs to
 \NewDocumentCommand\tabula{mm}{\clearpage
   \ifodd\value{page}\thispagestyle{caput}\ritframefalse\null\clearpage\ritframetrue\fi
-  \thispagestyle{tabula}\vspace*{-9.5mm}\noindent
-  \makebox[\linewidth]{\includegraphics[alt={#2},height=163mm,width=88mm,keepaspectratio]{#1}}\clearpage}
+  \thispagestyle{tabula}\vspace*{65mm}\noindent
+  \makebox[\linewidth]{\raisebox{-.5\height}[0pt][0pt]{\includegraphics[alt={#2},height=159mm,width=87.5mm,keepaspectratio]{#1}}}\clearpage}
 % a headpiece: it opens a page
 \NewDocumentCommand\caputpaginae{mm}{\clearpage\thispagestyle{caput}\vspace*{-9.5mm}\noindent
   \includegraphics[alt={#2},width=\linewidth]{#1}\par\nopagebreak\vspace{2mm}}
@@ -159,6 +160,17 @@
 \usepackage[nevercompile]{gregoriotex}
 \grechangestaffsize{15}
 \gresetlinecolor{black}
+% No hyphen after an initial that is a syllable (A-dórna): for that syllable
+% the space that calls for a hyphen is without limit.
+\makeatletter
+\newif\ifritnodash
+\renewcommand\GreEmptyFirstSyllableHyphen{\ifgre@evaluatingnextsyllable\else
+  \global\let\ritspacewithoutdash\gre@space@dimen@maximumspacewithoutdash
+  \gdef\gre@space@dimen@maximumspacewithoutdash{\maxdimen}\global\ritnodashtrue\fi}
+\AddToHook{cmd/GreSetThisSyllable/before}{\ifritnodash
+  \global\let\gre@space@dimen@maximumspacewithoutdash\ritspacewithoutdash
+  \global\ritnodashfalse\fi}
+\makeatother
 \grechangestyle{initial}{\fontsize{25pt}{25pt}\selectfont\color{rubrum}}
 \grechangestyle{annotation}{\fontsize{8pt}{8.6pt}\selectfont\color{rubrum}}
 \grechangedim{annotationraise}{0mm}{scalable}

@@ -294,13 +294,17 @@ def split_line(l):
         if e['t'] in ('Space', 'SoftBreak') and pos_e == n: return l[:i], l[i+1:]
     return None
 
-GERMAN, ENGLISH, FRENCH = (set(w.split()) for w in ('und der die ich ist mit euch dich das zu', 'the and of you to is with', 'je vous et la le de donne mon en les des pour'))
+# words that Latin does not have (so no "die", "is", "et")
+GERMAN, ENGLISH, FRENCH = (set(w.split()) for w in (
+    'und der ich ist mit euch dich das zu du ihr diese diesen', 'the and of you to with thee', 'je vous le mon votre des pour qui'))
 def language(t):
+    m = re.match(r'\W*(Anglice|Germanice|Gallice|Antw)\b', t)
+    if m: return {'Anglice': 'english', 'Gallice': 'french'}.get(m[1], 'ngerman')
     w = re.findall(r'\w+', t.lower())
     if len(w) < 4: return None
     s = {n: sum(x in L for x in w) / len(w) for n, L in (('ngerman', GERMAN), ('english', ENGLISH), ('french', FRENCH))}
     b = max(s, key=s.get)
-    return b if s[b] > (.12 if b != 'french' else .22) else None
+    return b if s[b] > .1 and len(set(w) & {'ngerman': GERMAN, 'english': ENGLISH, 'french': FRENCH}[b]) > 1 else None
 
 def verses(ls, heading_before, red=False):
     n = len(ls); lit = [split_line(l) for l in ls]; nl = sum(map(bool, lit)); star = sum('*' in text(l) for l in ls)
@@ -475,7 +479,7 @@ def convert(blocks):
             s, has = opening(y, bool(red)); s = s.strip()
             tail = '\\lettrineguard\n\n' if has else '\n\n'
             if has: s = '\\noindent ' * 0 + s
-            out.append('\\begin{rubricae}\n' + s + tail.rstrip('\n') + '\n\\end{rubricae}\n' if red else s + tail)
+            out.append('\\begin{rubricae}\n' + s + tail.rstrip('\n') + '\n\\end{rubricae}\n' + ('\\nopagebreak\n' if s.endswith(':') else '') if red else s + tail)
         after_head = None
     setsmall(False); setlang(None)
     assert used_after == set(AFTER)
