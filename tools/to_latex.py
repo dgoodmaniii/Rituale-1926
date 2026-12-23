@@ -498,7 +498,7 @@ def cohere(body):
     env = []; i = 0; B = []                       # B: (first, last) of plain paragraphs
     for k, l in enumerate(L):
         m = re.match(r'\\(begin|end)\{(\w+)\}', l)
-        if m and m[2] in ('psalmus', 'versus', 'interpretationes', 'tabular', 'ritcenter', 'ritright', 'instructiones'):
+        if m and m[2] in ('psalmus', 'versus', 'interpretationes', 'tabular', 'ritcenter', 'ritright'):
             env.append(m[2]) if m[1] == 'begin' else env and env.pop()
         if env or depth[k] or not vis(l) or l.startswith(('\\ritmarks', '\\versline', '\\rithead', '\\ritline', '\\cantus', '\\oremus', '\\indexitem', '\\tabula', '\\begin', '\\end')): continue
         if B and B[-1][1] == k - 1 and not quiet.match(L[k - 1]): B[-1][1] = k
@@ -521,13 +521,14 @@ def cohere(body):
         ahead = t.endswith('.') and (L[a].startswith('\\rubrica') or L[a - 1].startswith('\\begin{rubricae') or L[b + 1:b + 2] == ['\\end{rubricae}']) \
             and re.search(r'(sequen|dic[aiu]|cant[aeu]|recit|subju|add[iu]|benedic)[^.]*\.$', t) and re.match(r'\\(oremus|cantus|supracantum|initium)', L[k] if k < n else '')
         ahead = ahead or t.endswith('.') and re.search(r'sequen[^.]*\.$', t) and k < n and L[k].startswith('\\rithead{psalm}')
+        ahead = ahead or L[a - 1].startswith('\\begin{rubricae') and re.search(r'(dic|can|recit)\w*$', t) and m
         if not (t.endswith(':') or ahead): continue
         if not m: continue
         if k in need: m = need[k]
         size = lines_of(' '.join(L[a:b + 1]))      # a long one may itself be divided
         need[a] = size + m if size < 5 else 4; out[a] = b, k
     for a, (b, k) in out.items():
-        own = re.search(r'\\(initium|oremus|rithead|supracantum)', L[k]) or k in need
+        own = re.search(r'\\(initium|oremus|rithead|supracantum)', ' '.join(L[k:k + 2]) if L[k].startswith('\\begin{versus}') else L[k]) or k in need
         c = a
         while c and re.match(r'\\begin\{(rubricae|vernacula)', L[c - 1]): c -= 1
         w = need[a]

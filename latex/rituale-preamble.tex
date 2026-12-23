@@ -13,14 +13,40 @@
 %% are printed in black even inside a red rubric.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% page
-\usepackage[paperwidth=110mm, paperheight=180mm,
-            top=17.5mm, bottom=11mm, inner=11mm, outer=9.5mm,
-            headheight=11pt, headsep=2.6mm, footskip=4mm]{geometry}
-\usepackage[fontsize=9.5pt]{fontsize}
+% Two formats: that of the original (110 x 180 mm), and 6 x 9 inches, for
+% which rituale-6x9.tex defines \ritformat: the same type on a larger page,
+% with margins for printing on demand (450-600 pages): the text 1.125 in from
+% the spine, the frame at least .5 in from every edge.  To enlarge type, chant
+% and spaces, change \ritscale, \ritstaff (15 x scale) and the fontsize.
+% \ritpt and \ritmm are the point and the millimetre of the format.
+\newdimen\ritpt \newdimen\ritmm
+\newdimen\ritframeinner \newdimen\ritframeouter \newdimen\ritframemargin % paper to frame
+\newdimen\ritframewidth \newdimen\ritframeheight
+\newdimen\ritplatedrop
+\ifdefined\ritformat
+  \def\ritscale{1}\def\ritstaff{15}
+  \usepackage[paperwidth=6in, paperheight=9in,
+              top=23.3mm, bottom=16.8mm, inner=28.6mm, outer=15.3mm,
+              headheight=11pt, headsep=2.6mm, footskip=4mm]{geometry}
+  \usepackage[fontsize=9.5pt]{fontsize}
+  \ritframeinner=26.1mm \ritframeouter=12.8mm \ritframemargin=12.8mm
+  \ritplatedrop=83.5mm
+\else
+  \def\ritscale{1}\def\ritstaff{15}
+  \usepackage[paperwidth=110mm, paperheight=180mm,
+              top=17.5mm, bottom=11mm, inner=11mm, outer=9.5mm,
+              headheight=11pt, headsep=2.6mm, footskip=4mm]{geometry}
+  \usepackage[fontsize=9.5pt]{fontsize}
+  \ritframeinner=8.5mm \ritframeouter=7mm \ritframemargin=7mm
+  \ritplatedrop=65mm
+\fi
+\ritpt=\ritscale pt \ritmm=\ritscale mm
+\ritframewidth=\dimexpr\paperwidth-\ritframeinner-\ritframeouter\relax
+\ritframeheight=\dimexpr\paperheight-2\ritframemargin\relax
 \linespread{1.0}
 \frenchspacing
 \setlength\parindent{1em}
-\setlength\parskip{0pt plus .5pt}
+\setlength\parskip{0pt plus .5\ritpt}
 \setlength\emergencystretch{1.5em}
 \clubpenalty=10000 \widowpenalty=500
 \makeatletter\@clubpenalty=\clubpenalty\makeatother
@@ -61,16 +87,21 @@
 % show it by its CMYK equivalent.  Everything else is black, in the grey
 % model.  To change the ink, change it here and in tools/latex_images.py
 % (the red of the chant).
-\usepackage{colorspace}
-\definespotcolor{rubrum}{PANTONE 1805 C}[cmyk]{0,.91,1,.23}
+% The 6 x 9 format, for printing on demand, has the same red in plain CMYK.
+\ifdefined\ritformat
+  \definecolor{rubrum}{cmyk}{0,.91,1,.23}
+\else
+  \usepackage{colorspace}
+  \definespotcolor{rubrum}{PANTONE 1805 C}[cmyk]{0,.91,1,.23}
+\fi
 
 % A rubric: red, and a little smaller than what is said
-\newcommand\instructio{\fontsize{8.7pt}{10.4pt}\selectfont}
+\newcommand\instructio{\fontsize{8.7\ritpt}{10.4\ritpt}\selectfont}
 \NewDocumentCommand\rubrica{m}{{\instructiosize\color{rubrum}#1}}
 % short directions within a prayer (N., eam), in the size of the prayer
 \NewDocumentCommand\rubri{m}{{\color{rubrum}#1}}
 \NewDocumentCommand\nigrum{m}{{\color{black}#1}}
-\newcommand\instructiosize{\fontsize{8.7pt}{\baselineskip}\selectfont}
+\newcommand\instructiosize{\fontsize{8.7\ritpt}{\baselineskip}\selectfont}
 % a paragraph that is all rubric (red), or a black instruction
 \NewDocumentEnvironment{rubricae}{}{\par\instructio\color{rubrum}}{\par}
 \NewDocumentEnvironment{instructiones}{}{\par\instructio}{\par}
@@ -97,7 +128,7 @@
   \edef\DefaultLoversize{\fpeval{round((.742-.646)*\fpeval{\csname f@size\endcsname}
      /(\fpeval{\baselineskip/1pt}+.646*\csname f@size\endcsname),3)}}}
 \renewcommand\LettrineTextFont{}
-\setlength\DefaultFindent{.5pt}
+\setlength\DefaultFindent{.5\ritpt}
 \usepackage{needspace}
 % \spatium{n}: n lines must fit on the page, else a new page begins.
 % \cohaeret{n}: before a rubric that introduces something ("... dicit:");
@@ -116,7 +147,7 @@
 \makeatother
 \NewDocumentCommand\initium{}{\spatium{2.8}}
 \NewDocumentCommand\lettrineguard{}{\par\ifnum\prevgraf<2 \vspace{\baselineskip}\fi}
-\NewDocumentCommand\initialis{m}{{\gothfamily\color{rubrum}\fontsize{13pt}{9.5pt}\selectfont #1}}
+\NewDocumentCommand\initialis{m}{{\gothfamily\color{rubrum}\fontsize{13\ritpt}{9.5\ritpt}\selectfont #1}}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% verses
 \NewDocumentEnvironment{versus}{}
@@ -129,24 +160,24 @@
 \NewDocumentEnvironment{ritright}{}{\par\begin{flushright}}{\end{flushright}}
 \NewDocumentCommand\separator{}
   {\par\nopagebreak\vspace{\topsep}\nopagebreak
-   {\centering\rule{.25\linewidth}{.3pt}\par}
+   {\centering\rule{.25\linewidth}{.3\ritpt}\par}
    \nopagebreak\vspace{\topsep}\nopagebreak}
 % "Orémus" at the left, "Oratio" at the right in red, a direction between
 \NewDocumentCommand\oremus{mmm}{\spatium{4.8}\addvspace{.2\baselineskip}\noindent\hspace*{2em}#1\hfill
   \IfBlankTF{#2}{}{#2\hfill}\rubri{#3}\hspace*{2em}\par\nopagebreak}
 % vernacular formulas, printed at the foot of the page in the original
 \NewDocumentEnvironment{interpretationes}{}
-  {\par\addvspace{.5\baselineskip}\instructio\parindent0pt\noindent\rule{\linewidth}{.3pt}\par\nopagebreak}
+  {\par\addvspace{.5\baselineskip}\instructio\parindent0pt\noindent\rule{\linewidth}{.3\ritpt}\par\nopagebreak}
   {\par\addvspace{.5\baselineskip}}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% columns
 \usepackage{multicol}
-\setlength\columnsep{0.12in}
-\setlength\columnseprule{.3pt}
+\setlength\columnsep{\ritscale\dimexpr0.12in\relax}
+\setlength\columnseprule{.3\ritpt}
 \renewcommand\columnseprulecolor{\color{rubrum}}
-\setlength\multicolsep{2pt plus 1pt}
+\setlength\multicolsep{2\ritpt plus 1\ritpt}
 \setlength\premulticols{0pt} % else a break between a heading and its psalm
-\NewDocumentEnvironment{psalmus}{}{\begin{multicols}{2}\parindent0pt }{\end{multicols}}
+\NewDocumentEnvironment{psalmus}{}{\begin{multicols}{2}\raggedcolumns\parindent0pt }{\end{multicols}}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% indices
 % #1 the entry, #2 its pages, with leaders as in the original
@@ -161,12 +192,12 @@
 % a plate: a page of its own, on the left, facing the text it belongs to
 \NewDocumentCommand\tabula{mm}{\clearpage
   \ifodd\value{page}\thispagestyle{caput}\ritframefalse\null\clearpage\ritframetrue\fi
-  \thispagestyle{tabula}\vspace*{65mm}\noindent
-  \makebox[\linewidth]{\raisebox{-.5\height}[0pt][0pt]{\includegraphics[alt={#2},height=159mm,width=87.5mm,keepaspectratio]{#1}}}\clearpage}
+  \thispagestyle{tabula}\vspace*{\ritplatedrop}\noindent
+  \makebox[\linewidth]{\raisebox{-.5\height}[0pt][0pt]{\includegraphics[alt={#2},height=\dimexpr\ritframeheight-7\ritmm\relax,width=\dimexpr\ritframewidth-7\ritmm\relax,keepaspectratio]{#1}}}\clearpage}
 % a headpiece: it opens a page
-\NewDocumentCommand\caputpaginae{mm}{\clearpage\thispagestyle{caput}\vspace*{-9.5mm}\noindent
-  \includegraphics[alt={#2},width=\linewidth]{#1}\par\nopagebreak\vspace{2mm}}
-\NewDocumentCommand\insigne{mm}{\par\begin{center}\includegraphics[alt={#2}]{#1}\end{center}}
+\NewDocumentCommand\caputpaginae{mm}{\clearpage\thispagestyle{caput}\vspace*{-9.5\ritmm}\noindent
+  \includegraphics[alt={#2},width=\linewidth]{#1}\par\nopagebreak\vspace{2\ritmm}}
+\NewDocumentCommand\insigne{mm}{\par\begin{center}\includegraphics[alt={#2},scale=\ritscale]{#1}\end{center}}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% chant
 % The chant is encoded in gabc (latex/chant/).  The program gregorio turns
 % each file into a .gtex file, before LuaLaTeX runs:
@@ -174,7 +205,7 @@
 % GregorioTeX can call gregorio itself (autocompile), but then LuaLaTeX
 % reads parts of rituale.tex twice in the first run.
 \usepackage[nevercompile]{gregoriotex}
-\grechangestaffsize{15}
+\grechangestaffsize{\ritstaff}
 \gresetlinecolor{black}
 % No hyphen after an initial that is a syllable (A-dórna): for that syllable
 % the space that calls for a hyphen is without limit.
@@ -187,8 +218,8 @@
   \global\let\gre@space@dimen@maximumspacewithoutdash\ritspacewithoutdash
   \global\ritnodashfalse\fi}
 \makeatother
-\grechangestyle{initial}{\fontsize{25pt}{25pt}\selectfont\color{rubrum}}
-\grechangestyle{annotation}{\fontsize{8pt}{8.6pt}\selectfont\color{rubrum}}
+\grechangestyle{initial}{\fontsize{25\ritpt}{25\ritpt}\selectfont\color{rubrum}}
+\grechangestyle{annotation}{\fontsize{8\ritpt}{8.6\ritpt}\selectfont\color{rubrum}}
 \grechangedim{annotationraise}{0mm}{scalable}
 % colour in a score (<c>...</c>): the red of the rubrics
 \colorlet{gregoriocolor}{rubrum}
@@ -197,7 +228,7 @@
 % versicles and the antiphons repeated); #3 the words, as alternative text
 \NewDocumentCommand\cantus{mmm}{%
   \par\addvspace{.4\baselineskip}\gresetinitiallines{#2}%
-  \begingroup\parindent0pt\fontsize{9.5pt}{11pt}\selectfont
+  \begingroup\parindent0pt\fontsize{9.5\ritpt}{11\ritpt}\selectfont
   \tagpdfparaOff\tagstructbegin{tag=Figure,alt={#3}}\tagmcbegin{tag=Figure}%
   \gregorioscore{chant/#1.gtex}\par
   \tagmcend\tagstructend\endgroup\addvspace{.3\baselineskip}}
@@ -220,7 +251,7 @@
 \fancyhead[CE]{\footnotesize\color{rubrum}\ritrunninghead{ritl}}
 \fancyhead[CO]{\footnotesize\color{rubrum}\ritrunninghead{ritr}}
 \fancyhead[LE,RO]{\footnotesize\thepage}
-\renewcommand\headrulewidth{.3pt}
+\renewcommand\headrulewidth{.3\ritpt}
 \pagestyle{fancy}
 \fancypagestyle{plain}{\fancyhf{}\renewcommand\headrulewidth{0pt}\fancyhead[LE,RO]{\footnotesize\thepage}}
 \fancypagestyle{caput}{\fancyhf{}\renewcommand\headrulewidth{0pt}}
@@ -229,10 +260,10 @@
 \newif\ifritframe \ritframetrue
 \newlength\ritframeleft
 \AddToHook{shipout/background}{\ifritframe
-  \ifodd\value{page}\setlength\ritframeleft{8.5mm}\else\setlength\ritframeleft{7mm}\fi
-  \put(\ritframeleft,-173mm){\color{rubrum}\linethickness{.6pt}%
-    \put(0pt,0pt){\line(1,0){94.5mm}}\put(0pt,166mm){\line(1,0){94.5mm}}%
-    \put(0pt,0pt){\line(0,1){166mm}}\put(94.5mm,0pt){\line(0,1){166mm}}}\fi}
+  \ritframeleft=\ifodd\value{page}\ritframeinner\else\ritframeouter\fi
+  \put(\ritframeleft,\dimexpr\ritframemargin-\paperheight\relax){\color{rubrum}\linethickness{.6\ritpt}%
+    \put(0pt,0pt){\line(1,0){\ritframewidth}}\put(0pt,\ritframeheight){\line(1,0){\ritframewidth}}%
+    \put(0pt,0pt){\line(0,1){\ritframeheight}}\put(\ritframewidth,0pt){\line(0,1){\ritframeheight}}}\fi}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% headings
 % Every heading is a template heading (\DeclareInstance{heading}...), so that
@@ -260,12 +291,12 @@
 \cs_new_protected:Npn \__rit_linestyle:nn #1 #2
   { \cs_set_protected:cpn { rit@line@#1 } ##1 { { #2 ##1 } } }
 \__rit_linestyle:nn { main }     { }
-\__rit_linestyle:nn { number }   { \normalfont \fontsize{9.5pt}{12pt}\selectfont \scshape }
-\__rit_linestyle:nn { subtitle } { \normalfont \fontsize{9.5pt}{11.5pt}\selectfont \scshape }
-\__rit_linestyle:nn { subpart }  { \fontsize{15.5pt}{18.5pt}\selectfont }
-\__rit_linestyle:nn { approval } { \normalfont \fontsize{8.7pt}{10.4pt}\selectfont \color{rubrum} }
-\__rit_linestyle:nn { citation } { \normalfont \fontsize{8.7pt}{10.4pt}\selectfont \itshape \color{rubrum} }
-\__rit_linestyle:nn { occasion } { \normalfont \fontsize{8.7pt}{10.4pt}\selectfont \color{rubrum} }
+\__rit_linestyle:nn { number }   { \normalfont \fontsize{9.5\ritpt}{12\ritpt}\selectfont \scshape }
+\__rit_linestyle:nn { subtitle } { \normalfont \fontsize{9.5\ritpt}{11.5\ritpt}\selectfont \scshape }
+\__rit_linestyle:nn { subpart }  { \fontsize{15.5\ritpt}{18.5\ritpt}\selectfont }
+\__rit_linestyle:nn { approval } { \normalfont \fontsize{8.7\ritpt}{10.4\ritpt}\selectfont \color{rubrum} }
+\__rit_linestyle:nn { citation } { \normalfont \fontsize{8.7\ritpt}{10.4\ritpt}\selectfont \itshape \color{rubrum} }
+\__rit_linestyle:nn { occasion } { \normalfont \fontsize{8.7\ritpt}{10.4\ritpt}\selectfont \color{rubrum} }
 \DeclareInstance{headformat}{rit-centred}{hang}{ heading-indent = 0pt }
 \cs_new_protected:Npn \__rit_heading:nnnnnn #1 #2 #3 #4 #5 #6
   {
@@ -282,21 +313,21 @@
         , headformat-instance = rit-centred
       }
   }
-\__rit_heading:nnnnnn { part }    { -1 } { 5mm plus 2mm } { 4mm plus 1mm }
-  { \gothfamily \fontsize{20pt}{23pt}\selectfont } { 0 }
-\__rit_heading:nnnnnn { titulus } { 0 } { 4mm plus 2mm minus 1mm } { 2mm plus .5mm }
-  { \gothfamily \fontsize{18pt}{21pt}\selectfont } { 0 }
-\__rit_heading:nnnnnn { title }   { 1 } { 4mm plus 2mm minus 1mm } { 1.5mm plus .5mm }
-  { \gothfamily \fontsize{13.8pt}{16pt}\selectfont } { 1 }
-\__rit_heading:nnnnnn { section } { 2 } { 2.5mm plus 1mm minus .5mm } { 1mm }
-  { \gothfamily \fontsize{11.8pt}{13.6pt}\selectfont } { 2 }
-\__rit_heading:nnnnnn { hour }    { 2 } { 3mm plus 1mm minus .5mm } { 1mm }
-  { \gothfamily \fontsize{12.7pt}{14.7pt}\selectfont } { 2 }
-\__rit_heading:nnnnnn { nocturn } { 3 } { 2mm plus 1mm } { 1mm }
-  { \gothfamily \fontsize{12.1pt}{14.2pt}\selectfont } { 3 }
-\__rit_heading:nnnnnn { psalm }   { 5 } { 1.5mm plus .5mm } { .5mm }
-  { \gothfamily \fontsize{11.6pt}{13.4pt}\selectfont } { 4 }
-\__rit_heading:nnnnnn { minor }   { 5 } { 1.5mm plus .5mm } { .5mm }
+\__rit_heading:nnnnnn { part }    { -1 } { 5\ritmm plus 2\ritmm } { 4\ritmm plus 1\ritmm }
+  { \gothfamily \fontsize{20\ritpt}{23\ritpt}\selectfont } { 0 }
+\__rit_heading:nnnnnn { titulus } { 0 } { 4\ritmm plus 2\ritmm minus 1\ritmm } { 2\ritmm plus .5\ritmm }
+  { \gothfamily \fontsize{18\ritpt}{21\ritpt}\selectfont } { 0 }
+\__rit_heading:nnnnnn { title }   { 1 } { 4\ritmm plus 2\ritmm minus 1\ritmm } { 1.5\ritmm plus .5\ritmm }
+  { \gothfamily \fontsize{13.8\ritpt}{16\ritpt}\selectfont } { 1 }
+\__rit_heading:nnnnnn { section } { 2 } { 2.5\ritmm plus 1\ritmm minus .5\ritmm } { 1\ritmm }
+  { \gothfamily \fontsize{11.8\ritpt}{13.6\ritpt}\selectfont } { 2 }
+\__rit_heading:nnnnnn { hour }    { 2 } { 3\ritmm plus 1\ritmm minus .5\ritmm } { 1\ritmm }
+  { \gothfamily \fontsize{12.7\ritpt}{14.7\ritpt}\selectfont } { 2 }
+\__rit_heading:nnnnnn { nocturn } { 3 } { 2\ritmm plus 1\ritmm } { 1\ritmm }
+  { \gothfamily \fontsize{12.1\ritpt}{14.2\ritpt}\selectfont } { 3 }
+\__rit_heading:nnnnnn { psalm }   { 5 } { 1.5\ritmm plus .5\ritmm } { .5\ritmm }
+  { \gothfamily \fontsize{11.6\ritpt}{13.4\ritpt}\selectfont } { 4 }
+\__rit_heading:nnnnnn { minor }   { 5 } { 1.5\ritmm plus .5\ritmm } { .5\ritmm }
   { \scshape } { 4 }
 \ExplSyntaxOff
 

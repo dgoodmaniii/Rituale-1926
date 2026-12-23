@@ -515,7 +515,8 @@ Pater noster [secreto usque ad]{.rubric} \
 
 [L]{.lettrine}audáte Dóminum quóniam bonus est psalmus: \* Deo nostro sit jucúnda, decóraque laudátio. \
 Ædíficans Jerúsalem Dóminus: \* dispersiónes Israélis congregábit. \
-Qui sanat contrítos corde: \* et álligat contritiónes eórum.<!-- pdf 313 (rit-02.pdf p. 13) = p. 305 -->[]{#pg-305}Qui númerat multitúdinem stellárum: \* et ómnibus eis nómina vocat. \
+Qui sanat contrítos corde: \* et álligat contritiónes eórum. \
+<!-- pdf 313 (rit-02.pdf p. 13) = p. 305 -->[]{#pg-305}Qui númerat multitúdinem stellárum: \* et ómnibus eis nómina vocat. \
 Magnus Dóminus noster, et magna virtus ejus: \* et sapiéntiæ ejus non est númerus. \
 Suscípiens mansuétos Dóminus: \* humílians autem peccatóres usque ad terram. \
 Præcínite Dómino in confessióne: \* psállite Deo nostro in cíthara. \
