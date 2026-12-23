@@ -22,7 +22,8 @@
 \setlength\parindent{1em}
 \setlength\parskip{0pt plus .5pt}
 \setlength\emergencystretch{1.5em}
-\clubpenalty=500 \widowpenalty=500
+\clubpenalty=10000 \widowpenalty=500
+\makeatletter\@clubpenalty=\clubpenalty\makeatother
 \raggedbottom
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% fonts
@@ -98,7 +99,22 @@
 \renewcommand\LettrineTextFont{}
 \setlength\DefaultFindent{.5pt}
 \usepackage{needspace}
-\NewDocumentCommand\initium{}{\par\needspace{2.2\baselineskip}}
+% \spatium{n}: n lines must fit on the page, else a new page begins.
+% \cohaeret{n}: before a rubric that introduces something ("... dicit:");
+% n lines hold it and the beginning of what follows.  \sequitur, after the
+% rubric, forbids a break there; the \spatium that comes next is not needed.
+\newif\ifritsequitur
+% Nor does a page end after a heading (\@nobreak).
+\makeatletter
+\NewDocumentCommand\spatium{m}{\par\ifritsequitur\global\ritsequiturfalse\nopagebreak
+  \else\if@nobreak\nopagebreak\else\needspace{#1\baselineskip}\fi\fi}
+\makeatother
+\NewDocumentCommand\cohaeret{m}{\spatium{#1}}
+\NewDocumentCommand\sequitur{s}{\par\nopagebreak\IfBooleanF{#1}{\global\ritsequiturtrue}}
+\makeatletter % the penalty before a heading
+\newcommand\ritheadpenalty{\@secpenalty=\ifritsequitur 10000 \else\if@nobreak 10000 \else -300 \fi\fi}
+\makeatother
+\NewDocumentCommand\initium{}{\spatium{2.8}}
 \NewDocumentCommand\lettrineguard{}{\par\ifnum\prevgraf<2 \vspace{\baselineskip}\fi}
 \NewDocumentCommand\initialis{m}{{\gothfamily\color{rubrum}\fontsize{13pt}{9.5pt}\selectfont #1}}
 
@@ -116,7 +132,7 @@
    {\centering\rule{.25\linewidth}{.3pt}\par}
    \nopagebreak\vspace{\topsep}\nopagebreak}
 % "Orémus" at the left, "Oratio" at the right in red, a direction between
-\NewDocumentCommand\oremus{mmm}{\par\needspace{4\baselineskip}\addvspace{.2\baselineskip}\noindent\hspace*{2em}#1\hfill
+\NewDocumentCommand\oremus{mmm}{\spatium{4.8}\addvspace{.2\baselineskip}\noindent\hspace*{2em}#1\hfill
   \IfBlankTF{#2}{}{#2\hfill}\rubri{#3}\hspace*{2em}\par\nopagebreak}
 % vernacular formulas, printed at the foot of the page in the original
 \NewDocumentEnvironment{interpretationes}{}
@@ -176,7 +192,7 @@
 \grechangedim{annotationraise}{0mm}{scalable}
 % colour in a score (<c>...</c>): the red of the rubrics
 \colorlet{gregoriocolor}{rubrum}
-\NewDocumentCommand\supracantum{m}{\par\addvspace{.3\baselineskip}{\centering\rubri{#1}\par}\nopagebreak}
+\NewDocumentCommand\supracantum{m}{\spatium{6}\addvspace{.3\baselineskip}{\centering\rubri{#1}\par}\nopagebreak}
 % #1 the file; #2 number of lines the initial takes (0: no initial, as in the
 % versicles and the antiphons repeated); #3 the words, as alternative text
 \NewDocumentCommand\cantus{mmm}{%
@@ -228,7 +244,8 @@
 % \ritline.  \rithead{class}{keys}{title}: keys bookmark=, running=.
 \ExplSyntaxOn
 \NewDocumentCommand \rithead { m m +m }
-  { \par \needspace { \use:c { rit@need@#1 } \baselineskip } \ParseLaTeXeHeading { rit-#1 } { \BooleanTrue } { #2 } { #3 } }
+  { \par \ritheadpenalty
+    \spatium { \use:c { rit@need@#1 } } \ParseLaTeXeHeading { rit-#1 } { \BooleanTrue } { #2 } { #3 } }
 % lines that must fit on the page for the heading to begin on it
 \tl_const:cn { rit@need@part } { 10 }
 \tl_const:cn { rit@need@titulus } { 11 }

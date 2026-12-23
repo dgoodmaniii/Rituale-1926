@@ -268,7 +268,9 @@ def heading(div):
         numtext = titling(text(num)).strip() if num else ''
         # running heads
         whole = ' '.join(plain[1 if num else 0:])
-        if k == 'part' : R.tit = R.cap = R.hour = ''; R.topic = whole; R.part = whole
+        if k == 'part' :
+            if not (R.book == 'Rituale Romanum' and R.tit and whole.startswith('Benedictiones')): R.tit = ''
+            R.cap = R.hour = ''; R.topic = whole; R.part = whole
         elif k == 'titulus': R.book = 'Rituale Romanum'; R.tit = 'Tit. ' + bm.split()[-1]; R.cap = R.topic = R.hour = ''
         elif kind == 'title':
             R.topic = whole; R.hour = ''
@@ -479,14 +481,70 @@ def convert(blocks):
             s, has = opening(y, bool(red)); s = s.strip()
             tail = '\\lettrineguard\n\n' if has else '\n\n'
             if has: s = '\\noindent ' * 0 + s
-            out.append('\\begin{rubricae}\n' + s + tail.rstrip('\n') + '\n\\end{rubricae}\n' + ('\\nopagebreak\n' if s.endswith(':') else '') if red else s + tail)
+            out.append('\\begin{rubricae}\n' + s + tail.rstrip('\n') + '\n\\end{rubricae}\n' if red else s + tail)
         after_head = None
     setsmall(False); setlang(None)
     assert used_after == set(AFTER)
     return ''.join(out)
 
+def cohere(body):
+    """a paragraph that ends with a colon stays with what it introduces"""
+    vis = lambda s: re.sub(r'\\[A-Za-z]+\*?|[{}~]', '', re.sub(r'\\(anchor|label|xref|pgref|fontsize)\{[^}]*\}|(?<!\\)%.*', '', s)).strip()
+    quiet = re.compile(r'\s*(%.*)?$|\\(end|begin)\{(vernacula|rubricae)\}(\{\w+\})?$|\\par$')
+    L = body.split('\n'); n = len(L); need = {}      # paragraph's first line -> (lines, last line)
+    def lines_of(s): return -(-len(vis(s)) // 60)
+    depth = []; d = 0                             # braces open at the start of each line
+    for l in L: depth.append(d); m = re.sub(r'\\\\.|(?<!\\\\)%.*', '', l); d += m.count('{') - m.count('}')
+    env = []; i = 0; B = []                       # B: (first, last) of plain paragraphs
+    for k, l in enumerate(L):
+        m = re.match(r'\\(begin|end)\{(\w+)\}', l)
+        if m and m[2] in ('psalmus', 'versus', 'interpretationes', 'tabular', 'ritcenter', 'ritright', 'instructiones'):
+            env.append(m[2]) if m[1] == 'begin' else env and env.pop()
+        if env or depth[k] or not vis(l) or l.startswith(('\\ritmarks', '\\versline', '\\rithead', '\\ritline', '\\cantus', '\\oremus', '\\indexitem', '\\tabula', '\\begin', '\\end')): continue
+        if B and B[-1][1] == k - 1 and not quiet.match(L[k - 1]): B[-1][1] = k
+        else: B.append([k, k])
+    start = {a: b for a, b in B}
+    def follows(k):
+        """(first line after k that prints, lines it needs)"""
+        while k < n and quiet.match(L[k]) : k += 1
+        l = L[k] if k < n else ''
+        if l.startswith('\\rithead'): return k, {'psalm': 6, 'minor': 6}.get(re.match(r'\\rithead\{(\w+)', l)[1], 9)
+        if l.startswith(('\\cantus', '\\supracantum')): return k, 6
+        if '\\oremus' in l: return k, 6
+        if '\\lettrine' in l: return k, 4
+        if '\\separator' in l or '\\tabula' in l or '\\caputpaginae' in l or not l: return k, 0
+        return k, min(2, max(1, lines_of(l)))
+    out = {}
+    for a, b in reversed(B):
+        t = vis('\n'.join(L[a:b + 1]))
+        k, m = follows(b + 1)
+        ahead = t.endswith('.') and (L[a].startswith('\\rubrica') or L[a - 1].startswith('\\begin{rubricae') or L[b + 1:b + 2] == ['\\end{rubricae}']) \
+            and re.search(r'(sequen|dic[aiu]|cant[aeu]|recit|subju|add[iu]|benedic)[^.]*\.$', t) and re.match(r'\\(oremus|cantus|supracantum|initium)', L[k] if k < n else '')
+        ahead = ahead or t.endswith('.') and re.search(r'sequen[^.]*\.$', t) and k < n and L[k].startswith('\\rithead{psalm}')
+        if not (t.endswith(':') or ahead): continue
+        if not m: continue
+        if k in need: m = need[k]
+        size = lines_of(' '.join(L[a:b + 1]))      # a long one may itself be divided
+        need[a] = size + m if size < 5 else 4; out[a] = b, k
+    for a, (b, k) in out.items():
+        own = re.search(r'\\(initium|oremus|rithead|supracantum)', L[k]) or k in need
+        c = a
+        while c and re.match(r'\\begin\{(rubricae|vernacula)', L[c - 1]): c -= 1
+        w = need[a]
+        while True:                               # a heading above belongs to it
+            h = c - 1
+            while h > 0 and (quiet.match(L[h]) or L[h].startswith('\\ritmarks')): h -= 1
+            while h > 0 and depth[h]: h -= 1
+            if not L[h].startswith('\\rithead'): break
+            c = h; w += 5
+        L[c] = '\\cohaeret{%d}%%\n' % min(w, 24) + L[c]
+        e = b + 1 if b + 1 < n and L[b + 1] == '\\end{rubricae}' else b
+        L[e] += '\n\\sequitur' + ('' if own else '*')
+    print(len(out), 'paragraphs kept with what follows')
+    return '\n'.join(L)
+
 if __name__ == '__main__':
-    body = convert(AST['blocks'])
+    body = cohere(convert(AST['blocks']))
     have = set(re.findall(r'\\anchor\{([^}]*)\}', body)); assert TARGETS <= have, sorted(TARGETS - have)[:10]
     dup = [i for i, n in collections.Counter(re.findall(r'\\anchor\{([^}]*)\}', body)).items() if n > 1]; assert not dup, dup[:5]
     open(OUT, 'w', encoding='utf8').write(
