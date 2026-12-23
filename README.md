@@ -13,6 +13,8 @@ A transcription of the *Rituale Romanum*, "editio prima juxta typicam", Ratisbon
 | `text/15-supplementum.md` | Supplement for the American provinces | (1)–(28) |
 | `text/images/` | Plates, headpieces, arms; `chant/` holds the staves | |
 | `text/rituale.css` | Optional stylesheet | |
+| `latex/` | The LaTeX edition; `chant/` holds the notes in gabc | |
+| `tools/` | The scripts that made the images and the LaTeX | |
 
 To make one HTML page (run it inside `text/`):
 
@@ -41,7 +43,7 @@ Pandoc Markdown. No Markdown headings are used; headings are semantic spans in a
 * Running heads, signatures and catchwords are omitted. So are a former owner's pencil marks.
 * Expanded: responses abbreviated in the litanies ("mis.", "líb."), responses printed once beside a brace, and ditto marks in the indices.
 * Colour is recorded only as `rubric`; stray red punctuation or numerals inside black text are not marked.
-* Chant is given as an image of the staves, followed by its words as text. The notes are not encoded.
+* Chant is given as an image of the staves, followed by its words as text. The notes themselves are encoded in `latex/chant/`.
 
 ## Misprints kept as printed
 
@@ -65,3 +67,29 @@ Also noticed: "ræparáta" for præparáta (p. 484), where the missing p has bee
 ## How it is built
 
 The readings are in `work/src/`, in a compact notation described in `work/CONVENTIONS.md`. `python3 tools/assemble.py` writes `text/*.md` from them and reports broken links, duplicate ids and missing images. Make corrections in `work/src/`, then run it again. `tools/staves.py` and `tools/plates.py` cut the images from 300 dpi page images.
+
+## LaTeX edition
+
+`latex/rituale.tex` is the whole book as one document for LuaLaTeX. It is made from `text/` by `tools/to_latex.py`; do not edit it by hand. The design is in `latex/rituale-preamble.tex` and follows the LaTeX edition of the *Breviarium Romano-Seraphicum*.
+
+    cd latex
+    for f in chant/*.gabc; do gregorio $f; done
+    lualatex rituale.tex     # three times
+
+It needs TeX Live 2025 or later with Gregorio and GregorioTeX, and the font Symbola, which is not in TeX Live (Debian/Ubuntu: `fonts-symbola`).
+
+* The page is small, in one column, with a red frame and a running title, like the original's. Psalms and litanies are in two columns.
+* Page numbers in references and in the indices are those of the new edition (`\pageref`). The original's page numbers stand only in comments in the source.
+* Headings printed in capitals are set in capitals and lower case.
+* The red is a spot colour, PANTONE 1805 C.
+* The PDF is tagged (PDF 2.0, PDF/UA-2) and has bookmarks.
+* Left out: the title page with its blank leaves, and the last leaf.
+
+### Chant
+
+`latex/chant/*.gabc` holds the 128 chants of the book, one file each, named after the page of the PDF and the staves on which the chant begins (`0160-1-8.gabc`: page 160, staves 1 to 8). They were read from the 514 printed staves with the help of a program, engraved again, and compared with the original staff by staff.
+
+* Clefs, flats, bars, quilismata, liquescent notes and the grouping of the notes follow the print. Line ends do not; the custos is set by GregorioTeX.
+* The words have the spelling of the transcription (j, æ, œ).
+* The mode and the kind of piece, printed at the left of the first staff, stand over the initial.
+* Where the print sets several verses under one staff (the litany, p. 462), each verse has its notes written out.

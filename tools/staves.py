@@ -8,6 +8,7 @@ numbered from the top.  Each cutting holds the staves with the words under them.
 """
 import sys, os, re, subprocess
 import numpy as np
+from scipy import ndimage
 from PIL import Image
 from multiprocessing import Pool
 sys.path.insert(0, os.path.dirname(__file__))
@@ -54,13 +55,25 @@ PAL.putpalette([v for c in (_c + [_c[0]] * 240) for v in c])
 def clean(im, top):
     """Whiten the paper and what shows through it; drop scraps of the line of text above."""
     a = np.asarray(im).astype(float)
-    a = np.clip((a - (45, 45, 42)) / (np.array([185, 170, 145]) - (45, 45, 42)), 0, 1)
-    red = (a[:, :, 0] - a[:, :, 1] > .35); g = a.min(2)
-    g = np.where(red, g, np.clip((g - .28) / .46, 0, 1))
-    a = np.where(red[..., None], a, g[..., None])
+    paper = np.array([np.percentile(a[:, :, i], 80) for i in range(3)])
+    a = np.clip((a - (45, 45, 42)) / (paper * .93 - (45, 45, 42)), 0, 1)
+    red = a[:, :, 0] - a[:, :, 1]
+    # faint red letters: weakly red pixels count where they join clearly red ones
+    weak = ndimage.binary_dilation(red > .17, iterations=2)
+    lab, n = ndimage.label(weak)
+    seed = np.bincount(lab[red > .3], minlength=n + 1); seed[0] = 0
+    isred = (seed >= 6)[lab] & (red > .1)
+    # the border of the page
+    for k, s in enumerate(ndimage.find_objects(lab), 1):
+        if s and (s[0].stop - s[0].start > 170 or s[1].stop - s[1].start > 500):
+            a[lab == k] = np.where((a[lab == k].max(1) < .45)[:, None], a[lab == k], 1); isred[lab == k] = False
+        # where the border, or red in the next line, touches the last line of words
+        elif s and s[0].stop == lab.shape[0] and s[0].stop - s[0].start < 25: isred[lab == k] = False
+    g = np.clip((a.min(2) - .25) / .5, 0, 1)
+    a = np.where(isred[..., None], np.dstack([np.ones_like(g), *[np.clip((a[:, :, 1] - .35) / .5, 0, 1)] * 2]), g[..., None])
     a[:max(top - 34, 0)] = 1
-    s = a[:max(top - 14, 0), 110:]; s[red[:max(top - 14, 0), 110:]] = 1
-    return Image.fromarray((a * 210 + 45).astype('uint8'))
+    s = a[:max(top - 14, 0), 110:]; s[isred[:max(top - 14, 0), 110:]] = 1
+    return Image.fromarray((np.where(isred[..., None], a * (50, 195, 215) + (205, 60, 40), a * 210 + 45)).astype('uint8'))
 
 def frame(a):
     """Inner edges of the red border."""
@@ -78,9 +91,10 @@ def cut(job):
     for m in want:
         b = [int(x) for x in m.split('-')]; f, l = b[0]-1, b[-1]-1
         y0 = int(st[f][0]); y0 = y0 - 46 + int(np.argmin(ink[y0-46:y0-26][::1] + np.arange(20)[::-1] * .01))
-        lo = int(st[l][1]) + 52; hi = lo + 32
-        if l + 1 < len(st): hi = min(hi, int(st[l+1][0]) - 26); lo = min(lo, hi - 8)
-        y1 = lo + int(np.argmin(ink[lo:hi])) if hi > lo else hi
+        # the end of the words under the last staff: the first empty rows after them
+        y1 = int(st[l][1]) + 30; end = min([y1 + 90] + [int(s[0]) - 14 for s in st[l+1:l+2]])
+        base = max(range(y1, min(y1 + 45, end)), key=lambda y: ink[y:y+8].sum())
+        y1 = next((y for y in range(base + 8, end) if ink[y:y+3].max() <= 4), base + 8 + int(np.argmin(ink[base+8:max(end, base+20)]))) + 2
         o = f'{ROOT}/text/images/chant/{p:04d}-{m}.png'
         os.makedirs(os.path.dirname(o), exist_ok=True)
         clean(im.crop((x0, y0, x1, y1)), int(st[f][0]) - y0).quantize(palette=PAL, dither=0).save(o, optimize=True)
