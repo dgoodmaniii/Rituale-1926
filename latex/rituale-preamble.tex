@@ -72,7 +72,8 @@
   Ligatures      = {Common},
   RawFeature     = {fallback=ritfallback}]
 % Gothic (blackletter) for the large headings: yfonts' Gothisch, OTF.
-\newfontfamily\gothfamily{ygoth.otf}[RawFeature={fallback=ritgothfallback}]
+% Ligatures (ct) yes; historical ligatures and long s (ss11) no.
+\newfontfamily\gothfamily{ygoth.otf}[RawFeature={+liga;-hlig;-ss11;fallback=ritgothfallback}]
 \newfontfamily\symbolafamily{Symbola}
 
 % The prayers are printed with accents: the liturgical patterns know them.
