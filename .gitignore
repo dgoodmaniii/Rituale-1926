@@ -7,3 +7,4 @@ latex/*.out
 latex/*.pdf
 latex/chant/*.gtex
 latex/chant/*.glog
+build/

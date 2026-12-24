@@ -72,16 +72,18 @@ The readings are in `work/src/`, in a compact notation described in `work/CONVEN
 
 `latex/rituale.tex` is the whole book as one document for LuaLaTeX. It is made from `text/` by `tools/to_latex.py`; do not edit it by hand. The design is in `latex/rituale-preamble.tex` and follows the LaTeX edition of the *Breviarium Romano-Seraphicum*.
 
-    cd latex
-    for f in chant/*.gabc; do gregorio $f; done
-    lualatex rituale.tex     # three times
+    ./build.sh             # 6 x 9 inches, for printing on demand: build/rituale-6x9.pdf
+    ./build.sh pocket      # 110 x 180 mm, like the original: build/rituale.pdf
+    ./build.sh --docker    # with TeX Live in a container
+
+The script turns the chant into `.gtex` files with `gregorio` and runs LuaLaTeX three times; `./build.sh --help` lists its options. `latex/rituale-6x9.tex` only chooses the page size.
 
 It needs TeX Live 2025 or later with Gregorio and GregorioTeX, and the font Symbola, which is not in TeX Live (Debian/Ubuntu: `fonts-symbola`).
 
 * The page is small, in one column, with a red frame and a running title, like the original's. Psalms and litanies are in two columns.
 * Page numbers in references and in the indices are those of the new edition (`\pageref`). The original's page numbers stand only in comments in the source.
 * Headings printed in capitals are set in capitals and lower case.
-* The red is a spot colour, PANTONE 1805 C.
+* The red is a spot colour, PANTONE 1805 C; in the 6 x 9 format it is plain CMYK.
 * The PDF is tagged (PDF 2.0, PDF/UA-2) and has bookmarks.
 * Left out: the title page with its blank leaves, and the last leaf.
 
