@@ -192,7 +192,7 @@
 \graphicspath{{images/}}
 % a plate: a page of its own, on the left, facing the text it belongs to
 \NewDocumentCommand\tabula{mm}{\clearpage
-  \ifodd\value{page}\thispagestyle{caput}\ritframefalse\null\clearpage\ritframetrue\fi
+  \ifodd\value{page}\thispagestyle{vacua}\null\clearpage\fi
   \thispagestyle{tabula}\vspace*{\ritplatedrop}\noindent
   \makebox[\linewidth]{\raisebox{-.5\height}[0pt][0pt]{\includegraphics[alt={#2},height=\dimexpr\ritframeheight-7\ritmm\relax,width=\dimexpr\ritframewidth-7\ritmm\relax,keepaspectratio]{#1}}}\clearpage}
 % a headpiece: it opens a page
@@ -257,8 +257,12 @@
 \fancypagestyle{plain}{\fancyhf{}\renewcommand\headrulewidth{0pt}\fancyhead[LE,RO]{\footnotesize\thepage}}
 \fancypagestyle{caput}{\fancyhf{}\renewcommand\headrulewidth{0pt}}
 \fancypagestyle{tabula}{\fancyhf{}\renewcommand\headrulewidth{0pt}}
-% the red frame of every page
+% the red frame of every page that is not blank
 \newif\ifritframe \ritframetrue
+% blank pages: no running head, no frame
+\makeatletter\def\ps@vacua{\ps@empty\global\ritframefalse}\makeatother
+\AddToHook{shipout/after}{\global\ritframetrue}
+\usepackage[style=vacua]{clrdblpg}
 \newlength\ritframeleft
 \AddToHook{shipout/background}{\ifritframe
   \ritframeleft=\ifodd\value{page}\ritframeinner\else\ritframeouter\fi

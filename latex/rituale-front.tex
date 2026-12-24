@@ -1,0 +1,33 @@
+% rituale-front.tex: half title, title page (title-pages.tex) and its verso.
+\begingroup
+\colorlet{red}{rubrum}% title-pages.tex says "red": the red of this book
+% the title pages count as pages of the front matter
+\renewenvironment{titlepage}{\cleardoublepage\thispagestyle{empty}}{\clearpage}
+% title-pages.tex is made for 6 x 9 inches; smaller on the small page
+\ifdefined\ritformat\else
+  \let\ritfontsize\fontsize
+  \renewcommand\fontsize[2]{\ritfontsize{.82\dimexpr#1\relax}{.82\dimexpr#2\relax}}
+\fi
+\input{title-pages}
+\endgroup
+% the verso of the title page
+\thispagestyle{empty}
+\begingroup
+\centering
+\vspace*{\stretch{1}}
+Hoc opus publici juris est.\\
+Cuivis licet id describere, imprimere, divulgare.\par
+\vspace{.6\baselineskip}
+{\itshape\foreignlanguage{english}{This work is in the public domain.\\
+It may be freely copied, printed, and distributed.}\par}
+\vspace{\stretch{1}}
+\instructio
+Textus hujus libri desumptus est\\
+ex editione prima juxta typicam Ritualis Romani,\\
+quæ una cum Supplemento\\
+pro provinciis Americæ Septentrionalis fœderatæ\\
+Ratisbonæ, sumptibus et typis Friderici Pustet,\\
+S.~Sedis Apostolicæ et S.~Rituum Congregationis typographi,\\
+anno 1925 prodiit.\par
+\endgroup
+\clearpage

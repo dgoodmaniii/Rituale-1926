@@ -85,7 +85,8 @@ It needs TeX Live 2025 or later with Gregorio and GregorioTeX, and the font Symb
 * Headings printed in capitals are set in capitals and lower case.
 * The red is a spot colour, PANTONE 1805 C; in the 6 x 9 format it is plain CMYK.
 * The PDF is tagged (PDF 2.0, PDF/UA-2) and has bookmarks.
-* Left out: the title page with its blank leaves, and the last leaf.
+* The half title and title page are those of the new edition (`latex/title-pages.tex`, brought in by `latex/rituale-front.tex` with the notice on the verso). The front matter has Roman page numbers; page 1 is Titulus I.
+* Left out: the original's title page with its blank leaves, and the last leaf.
 
 ### Chant
 

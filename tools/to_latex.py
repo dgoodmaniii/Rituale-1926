@@ -546,11 +546,16 @@ def cohere(body):
 
 if __name__ == '__main__':
     body = cohere(convert(AST['blocks']))
+    one = '\nDe iis quæ in administratione Sacramentorum generaliter servanda sunt}'; assert body.count(one) == 1
+    body = body.replace(one, one.replace('generaliter servanda sunt', 'generaliter~servanda~sunt'))
+    main = '% pdf 9 = p. 1\n'; assert body.count(main) == 1       # Titulus I
+    body = body.replace(main, '\\mainmatter\n' + main)
     have = set(re.findall(r'\\anchor\{([^}]*)\}', body)); assert TARGETS <= have, sorted(TARGETS - have)[:10]
     dup = [i for i, n in collections.Counter(re.findall(r'\\anchor\{([^}]*)\}', body)).items() if n > 1]; assert not dup, dup[:5]
     open(OUT, 'w', encoding='utf8').write(
         '% rituale.tex: written by tools/to_latex.py from text/*.md; do not edit.\n'
         '% Compile with LuaLaTeX (TeX Live 2025 or later), three times.\n'
         '\\DocumentMetadata{lang=la, pdfversion=2.0, pdfstandard=ua-2, tagging=on}\n'
-        '\\documentclass[twoside]{book}\n\\input{rituale-preamble}\n\\begin{document}\n' + body + '\\end{document}\n')
+        '\\documentclass[twoside]{book}\n\\input{rituale-preamble}\n\\begin{document}\n'
+        '\\frontmatter\\pagenumbering{Roman}\n\\input{rituale-front}\n' + body + '\\end{document}\n')
     print(len(body), 'characters,', len(TARGETS), 'targets,', body.count('\\rithead'), 'headings,', body.count('\\pgref'), 'page references')
